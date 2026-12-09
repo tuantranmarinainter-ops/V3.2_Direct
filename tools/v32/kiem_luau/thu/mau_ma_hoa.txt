@@ -1,0 +1,30 @@
+{
+ "muc": [
+  {
+   "dat": false,
+   "do": null,
+   "nguong": ">= 1",
+   "ten": "Số khối",
+   "thieu": "thiếu a.json (xuất bằng x)"
+  },
+  {
+   "dat": true,
+   "do": {
+    "a": {},
+    "b": [
+     1,
+     2.5,
+     [],
+     null,
+     true
+    ]
+   },
+   "nguong": "x",
+   "ten": "t\"q\\\n\u0001Đ"
+  }
+ ],
+ "nguon_do": {
+  "b1/a.json": "có"
+ },
+ "sinh_boi": "../x/KIEM_B2.luau"
+}

@@ -1,0 +1,210 @@
+{
+ "muc": [
+  {
+   "ten": "cổng kiểm sớm: K1 K2 K3 K4 xanh",
+   "do": [],
+   "nguong": "[]",
+   "dat": true
+  },
+  {
+   "ten": "bằng chứng Play mới hơn lần chốt K4 (chạy lại Play sau khi sửa)",
+   "do": [
+    "b8/console.txt",
+    "b8/do/do_play.json"
+   ],
+   "nguong": "[]",
+   "dat": false
+  },
+  {
+   "ten": "Play thật (b8/console.txt): SHOT in đủ, đúng thứ tự",
+   "do": "15/15",
+   "nguong": "đủ 15/15, đúng thứ tự",
+   "dat": true
+  },
+  {
+   "ten": "Play thật: CUE đạo cụ in console = cue trong dope sheet",
+   "do": "2/2",
+   "nguong": "đủ",
+   "dat": true
+  },
+  {
+   "ten": "Play thật: DONE và 0 dòng lỗi",
+   "do": "True; 0",
+   "nguong": "có; 0",
+   "dat": true
+  },
+  {
+   "ten": "Play phủ 0→30 s (mẫu client, b8/do/do_chay.json)",
+   "do": "600 mẫu; 0.013..29.963; khoảng lớn nhất 0.050",
+   "nguong": ">= 300 mẫu, khoảng <= 0,1 s, phủ 0,1..29.9",
+   "dat": true
+  },
+  {
+   "ten": "chuyển shot trong Play: 15 mốc, lệch lớn nhất (s), thứ tự",
+   "do": "0.013; thứ tự đúng=True",
+   "nguong": "<= 0,1 s và đúng thứ tự",
+   "dat": true
+  },
+  {
+   "ten": "L6 tất định: tua xuôi = tua ngược, Play lần hai khớp, 20 mốc",
+   "do": {
+    "so_moc": 20,
+    "giong": true,
+    "max_lech": 0,
+    "lan2": true
+   },
+   "nguong": ">= 20 mốc, giống, lệch 0",
+   "dat": true
+  },
+  {
+   "ten": "B8.901 mảng chồng cả phim (NẶNG)",
+   "do": {
+    "cap": 1,
+    "trung": 1,
+    "so_part": 3,
+    "luc": null
+   },
+   "nguong": "0 cặp, 0 trùng",
+   "dat": false
+  },
+  {
+   "ten": "B8.901 xuyên vật cả phim: bộ phận diễn viên sâu > 0,25 stud (NẶNG)",
+   "do": {
+    "cap": 1,
+    "so_moc": 3,
+    "sau_nguong": 0.25
+   },
+   "nguong": "0 cặp",
+   "dat": false
+  },
+  {
+   "ten": "không rơi/chìm sàn: bộ phận diễn viên và hạt VFX tâm Y < -0,05",
+   "do": {
+    "bo_phan": 1,
+    "vfx_min": -0.2
+   },
+   "nguong": "0; vfx >= -0,05",
+   "dat": false
+  },
+  {
+   "ten": "thông thủy trên đỉnh đầu mọi vai (stud)",
+   "do": {
+    "Toi": 0.3,
+    "Ban": 2.0,
+    "Xe": 1.0
+   },
+   "nguong": ">= 0,6",
+   "dat": false
+  },
+  {
+   "ten": "đầu/tay/thân không xuyên mái",
+   "do": {
+    "dau": 2
+   },
+   "nguong": "{} (0 lần)",
+   "dat": false
+  },
+  {
+   "ten": "lộ sớm vật bất ngờ (part hiện trước mốc)",
+   "do": {
+    "DUI_som": 0,
+    "lo_som": {
+     "xe": 1
+    },
+    "xe": 1
+   },
+   "nguong": "mọi vật 0",
+   "dat": false
+  },
+  {
+   "ten": "VFX: mọi track của dope_sheet_vfx có hạt hiện lúc Play",
+   "do": {
+    "can": 3,
+    "co": 1,
+    "thieu": [
+     "t2",
+     "t3"
+    ]
+   },
+   "nguong": "thiếu []",
+   "dat": false
+  },
+  {
+   "ten": "ô trống trong vùng quay (ô 20x20 < 3 món)",
+   "do": {
+    "so_o": 10,
+    "o_thieu_mon": 5
+   },
+   "nguong": "<= 25% số ô",
+   "dat": false
+  },
+  {
+   "ten": "lòng đường sạch: món không phải xe/người trong lòng đường",
+   "do": 2,
+   "nguong": "0",
+   "dat": false
+  },
+  {
+   "ten": "B8.902 khung chụp từ Play bằng máy quay thật, mới hơn dữ liệu dope/layout/*Data.luau",
+   "do": {
+    "khung": 5,
+    "moi_hon_du_lieu": 0
+   },
+   "nguong": ">= 5 khung mới hơn",
+   "dat": false
+  },
+  {
+   "ten": "không có shot nghiêng: góc nghiêng máy lớn nhất (độ)",
+   "do": 0.2,
+   "nguong": "<= 1°",
+   "dat": true
+  },
+  {
+   "ten": "bảng Rô: tổng thời lượng (bản THỬ ~30 s)",
+   "do": 30.0,
+   "nguong": "27–33",
+   "dat": true
+  },
+  {
+   "ten": "bảng Rô: shot/phút",
+   "do": 30.0,
+   "nguong": "27,6–47,1",
+   "dat": true
+  },
+  {
+   "ten": "bảng Rô: shot trung bình (s)",
+   "do": 2.0,
+   "nguong": "1,27–2,18",
+   "dat": true
+  },
+  {
+   "ten": "bảng Rô: luật nói xong trước giây 5 (câu 1 hết, s)",
+   "do": 3.5,
+   "nguong": "<= 5",
+   "dat": true
+  },
+  {
+   "ten": "script.txt, shots.json, captions.txt: có trên đĩa (b8/) và khớp StringValue ServerStorage",
+   "do": {
+    "dia": {
+     "script.txt": 20,
+     "shots.json": 20,
+     "captions.txt": 22
+    },
+    "serverstorage": {
+     "script.txt": 1
+    }
+   },
+   "nguong": "3 tệp, cỡ khớp",
+   "dat": false
+  }
+ ],
+ "nguon_do": {
+  "logs/cong.json": "có",
+  "b6/dope_sheet.json": "có",
+  "b8/do/do_chay.json": "có",
+  "b7/tat_dinh.json": "có",
+  "b8/do/do_play.json": "có",
+  "b1/dope_sheet_vfx.json": "có"
+ }
+}

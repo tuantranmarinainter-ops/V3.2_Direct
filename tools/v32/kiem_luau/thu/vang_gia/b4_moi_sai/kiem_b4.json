@@ -1,0 +1,108 @@
+{
+ "muc": [
+  {
+   "ten": "thuộc tính Lighting + hậu kỳ so preset A của prompt (Exposure so mức đã dò)",
+   "do": {
+    "so_khoa": 21,
+    "sai": [
+     "ExposureCompensation: chưa ghi mức đã dò (exposure_do)",
+     "GlobalShadows: False ≠ True",
+     "Ambient: [70, 77, 95] ≠ [70, 75, 95]",
+     "ColorCorrection.Contrast: 0.5 ≠ 0.2",
+     "Bloom.Intensity: thiếu",
+     "Bloom.Threshold: thiếu",
+     "Bloom.Size: thiếu",
+     "SunRays.Intensity: thiếu",
+     "Atmosphere.Haze: thiếu"
+    ]
+   },
+   "nguong": "sai = []",
+   "dat": false
+  },
+  {
+   "ten": "độ cao mặt trời preset A (độ)",
+   "do": 30.0,
+   "nguong": "22–28",
+   "dat": false
+  },
+  {
+   "ten": "LightingStyle",
+   "do": "Future (bản cũ)",
+   "nguong": "Realistic (bản cũ: Technology = Future)",
+   "dat": true
+  },
+  {
+   "ten": "độ sáng 4 góc preset A",
+   "do": null,
+   "nguong": "95–125",
+   "dat": false,
+   "thieu": "thiếu b4/anh/goc_A_*.png (có 2/4) (xuất bằng chụp CN (noi_chung.luau, cho = 5) sau Ap(\"A\"))"
+  },
+  {
+   "ten": "preset B thấp hơn A",
+   "do": null,
+   "nguong": "5–15",
+   "dat": false,
+   "thieu": "thiếu b4/anh/goc_B_*.png (xuất bằng chụp CN sau Ap(\"B\"))"
+  },
+  {
+   "ten": "da mặt người nói (7 ảnh, đo được 7)",
+   "do": {
+    "min": 0.02,
+    "max": 0.922,
+    "ngoai": [
+     "sS1A",
+     "sS2A",
+     "sS3A"
+    ]
+   },
+   "nguong": "[0.40, 0.85]",
+   "dat": false
+  },
+  {
+   "ten": "cháy (kênh >= 250) tỉ lệ khung",
+   "do": 0.0392,
+   "nguong": "< 0.02",
+   "dat": false
+  },
+  {
+   "ten": "đen (L < 8) tỉ lệ khung",
+   "do": 0.96,
+   "nguong": "< 0.05",
+   "dat": false
+  },
+  {
+   "ten": "độ sáng cặp shot liền kề (cuối shot trước ↔ đầu shot sau)",
+   "do": 0.431,
+   "nguong": "<= 0.15",
+   "dat": false
+  },
+  {
+   "ten": "L9: shot chỉnh sáng riêng (khác bộ mẫu chung) / số shot",
+   "do": {
+    "rieng": 2,
+    "shot": 4,
+    "ty_le": 0.5
+   },
+   "nguong": "<= 20%",
+   "dat": false
+  },
+  {
+   "ten": "B4.902 nháy sáng ở chỗ cắt trên video nháp (đỉnh 1–2 khung, 0–255)",
+   "do": {
+    "max": 60.0,
+    "tren_20": {
+     "1.5": 60.0,
+     "3.0": 30.0
+    }
+   },
+   "nguong": "<= 20 (ngưỡng tạm)",
+   "dat": false
+  }
+ ],
+ "nguon_do": {
+  "b4/do/do_anh_sang_A.json": "có",
+  "b4/anh/tho/hop.json": "có",
+  "b4/dieu_chinh.json": "có"
+ }
+}

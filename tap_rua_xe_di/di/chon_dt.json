@@ -1,0 +1,106 @@
+{
+ "lau_xe": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "walk": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "standing_idle": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "looking_around": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "cui_nhin_vai": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "nghieng_dau": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:talking": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "chi_tay": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "tay_vao_tui": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "thinking": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:talking_v2": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "cuoi_dung": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "che_mieng_cuoi": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:shaking_head_no": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "khoanh_tay": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "chap_tay": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:happy_hand_gesture": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "bung_tay": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:bbs_emote_laughing": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "cuoi_ngua_dung": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "chi_nguc": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "thoughtful_head_shake": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:angry_point": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "mixamo42:dismissing_gesture": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "thoughtful_head_nod": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:pointing_forward": {
+  "loai": "mixamo42",
+  "goi_y": []
+ }
+}

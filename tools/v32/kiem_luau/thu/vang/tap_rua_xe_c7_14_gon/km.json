@@ -1,0 +1,960 @@
+{
+ "sinh_boi": "../tools/v32/km/kiem_km.py",
+ "nguon": "km_t1.json",
+ "chi": null,
+ "pham_vi": "S001–S017 (17 shot)",
+ "dem": {
+  "NẶNG": 0,
+  "VỪA": 4,
+  "NHẸ": 1
+ },
+ "nhom": {
+  "anim": {
+   "NẶNG": 0,
+   "VỪA": 3,
+   "NHẸ": 1
+  },
+  "may": {
+   "NẶNG": 0,
+   "VỪA": 1,
+   "NHẸ": 0
+  }
+ },
+ "doi_chung": {
+  "tay che mặt": {
+   "gai_do": true,
+   "bo_xanh": true,
+   "kieu": "du_lieu_gia"
+  },
+  "nhịp dope": {
+   "gai_do": true,
+   "bo_xanh": true,
+   "kieu": "du_lieu_gia"
+  },
+  "đứng đơ": {
+   "gai_do": true,
+   "bo_xanh": true,
+   "kieu": "du_lieu_gia"
+  },
+  "nhảy cóc": {
+   "gai_do": true,
+   "bo_xanh": true,
+   "kieu": "du_lieu_gia"
+  },
+  "chân–sàn": {
+   "gai_do": true,
+   "bo_xanh": true,
+   "kieu": "du_lieu_gia"
+  },
+  "xuyên thân (chỉ báo)": {
+   "gai_do": true,
+   "bo_xanh": true,
+   "kieu": "du_lieu_gia"
+  },
+  "đồ cầm xuyên người (chỉ báo)": {
+   "gai_do": true,
+   "bo_xanh": true,
+   "kieu": "du_lieu_gia"
+  },
+  "nhịp so với lời (chỉ báo)": {
+   "gai_do": true,
+   "bo_xanh": true,
+   "kieu": "du_lieu_gia"
+  }
+ },
+ "vfx": [
+  {
+   "id": "VFX_bot",
+   "shot": "S013",
+   "tu": 21.741,
+   "den": 23.704,
+   "trang_thai": "CHƯA DỰNG"
+  },
+  {
+   "id": "VFX_bot",
+   "shot": "S014",
+   "tu": 23.704,
+   "den": 24.435,
+   "trang_thai": "CHƯA DỰNG"
+  }
+ ],
+ "chan_san": {
+  "trang_thai": "ĐÃ ĐO",
+  "vai_khung": 727
+ },
+ "xuyen_than": {
+  "che_do": "CHỈ BÁO, chưa tính đỏ",
+  "trang_thai": "ĐÃ ĐO",
+  "vai_khung": 727,
+  "phan_bo": {
+   "?": {
+    "vai_khung": 40,
+    "p50": 0.161,
+    "p90": 0.161,
+    "max": 0.161,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 0,
+    "tren_045": 0,
+    "mien_de_xuat": false
+   },
+   "bam_chia": {
+    "vai_khung": 14,
+    "p50": 0.226,
+    "p90": 0.227,
+    "max": 0.285,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 1,
+    "tren_045": 0,
+    "mien_de_xuat": false
+   },
+   "chi_tay": {
+    "vai_khung": 157,
+    "p50": 0.035,
+    "p90": 0.162,
+    "max": 0.189,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 0,
+    "tren_045": 0,
+    "mien_de_xuat": false
+   },
+   "cuoi_dung": {
+    "vai_khung": 8,
+    "p50": 0.695,
+    "p90": 0.858,
+    "max": 0.858,
+    "cap_max": "Right Arm↔Head",
+    "tren_025": 8,
+    "tren_045": 8,
+    "mien_de_xuat": false
+   },
+   "dan_giay": {
+    "vai_khung": 14,
+    "p50": 0.565,
+    "p90": 0.627,
+    "max": 0.666,
+    "cap_max": "Left Arm↔Torso",
+    "tren_025": 14,
+    "tren_045": 14,
+    "mien_de_xuat": false
+   },
+   "dat_tay_noc_xe": {
+    "vai_khung": 16,
+    "p50": 0.125,
+    "p90": 0.129,
+    "max": 0.129,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 0,
+    "tren_045": 0,
+    "mien_de_xuat": false
+   },
+   "gai_dau": {
+    "vai_khung": 79,
+    "p50": 0.585,
+    "p90": 0.986,
+    "max": 0.989,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 76,
+    "tren_045": 74,
+    "mien_de_xuat": true
+   },
+   "gio_tien": {
+    "vai_khung": 5,
+    "p50": 0.329,
+    "p90": 0.329,
+    "max": 0.329,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 5,
+    "tren_045": 0,
+    "mien_de_xuat": false
+   },
+   "hands_forward_gesture": {
+    "vai_khung": 45,
+    "p50": 0.033,
+    "p90": 0.034,
+    "max": 0.035,
+    "cap_max": "Left Arm↔Torso",
+    "tren_025": 0,
+    "tren_045": 0,
+    "mien_de_xuat": false
+   },
+   "khoanh_tay": {
+    "vai_khung": 16,
+    "p50": 0.958,
+    "p90": 0.958,
+    "max": 0.958,
+    "cap_max": "Left Arm↔Torso",
+    "tren_025": 16,
+    "tren_045": 16,
+    "mien_de_xuat": true
+   },
+   "lau_xe": {
+    "vai_khung": 9,
+    "p50": 0.28,
+    "p90": 0.527,
+    "max": 0.527,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 5,
+    "tren_045": 2,
+    "mien_de_xuat": false
+   },
+   "looking_around": {
+    "vai_khung": 13,
+    "p50": 0.081,
+    "p90": 0.081,
+    "max": 0.082,
+    "cap_max": "Left Arm↔Head",
+    "tren_025": 0,
+    "tren_045": 0,
+    "mien_de_xuat": false
+   },
+   "om_hu": {
+    "vai_khung": 36,
+    "p50": 0.63,
+    "p90": 0.63,
+    "max": 0.867,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 34,
+    "tren_045": 34,
+    "mien_de_xuat": false
+   },
+   "standing_idle": {
+    "vai_khung": 224,
+    "p50": 0.033,
+    "p90": 0.034,
+    "max": 0.99,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 9,
+    "tren_045": 7,
+    "mien_de_xuat": false
+   },
+   "thoughtful_head_shake": {
+    "vai_khung": 13,
+    "p50": 0.034,
+    "p90": 0.034,
+    "max": 0.537,
+    "cap_max": "Right Arm↔Torso",
+    "tren_025": 1,
+    "tren_045": 1,
+    "mien_de_xuat": false
+   },
+   "vat_khan": {
+    "vai_khung": 12,
+    "p50": 0.478,
+    "p90": 0.877,
+    "max": 0.923,
+    "cap_max": "Right Arm↔Head",
+    "tren_025": 12,
+    "tren_045": 6,
+    "mien_de_xuat": false
+   },
+   "walk": {
+    "vai_khung": 26,
+    "p50": 0.032,
+    "p90": 0.034,
+    "max": 0.034,
+    "cap_max": "Left Arm↔Torso",
+    "tren_025": 0,
+    "tren_045": 0,
+    "mien_de_xuat": false
+   }
+  },
+  "bao": [
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S001",
+    "t": 0.92,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.974,
+    "khung": 10,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S003",
+    "t": 5.42,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.972,
+    "khung": 7,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S003",
+    "t": 4.75,
+    "vai": "BanGai",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.989,
+    "khung": 21,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S004",
+    "t": 6.58,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.99,
+    "khung": 8,
+    "anim": "standing_idle",
+    "mien_de_xuat": false
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S004",
+    "t": 6.5,
+    "vai": "BanGai",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.627,
+    "khung": 9,
+    "anim": "dan_giay",
+    "mien_de_xuat": false
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S005",
+    "t": 10.25,
+    "vai": "Ti",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.989,
+    "khung": 5,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S005",
+    "t": 9,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.989,
+    "khung": 8,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S006",
+    "t": 11.08,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.63,
+    "khung": 2,
+    "anim": "om_hu",
+    "mien_de_xuat": false
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S009",
+    "t": 15.92,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.989,
+    "khung": 14,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S009",
+    "t": 15.58,
+    "vai": "CoMi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.989,
+    "khung": 7,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S009",
+    "t": 15.17,
+    "vai": "CoMi+No",
+    "cap": "hai vai",
+    "lun": 1.151,
+    "anim": null,
+    "mien_de_xuat": false
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S010",
+    "t": 17.08,
+    "vai": "Toi",
+    "cap": "Left Arm↔Torso",
+    "lun": 0.631,
+    "khung": 10,
+    "anim": "om_hu",
+    "mien_de_xuat": false
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S011",
+    "t": 19.17,
+    "vai": "No",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.986,
+    "khung": 7,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S011",
+    "t": 18.67,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.986,
+    "khung": 13,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S012",
+    "t": 21.25,
+    "vai": "No",
+    "cap": "Left Arm↔Torso",
+    "lun": 0.957,
+    "khung": 6,
+    "anim": "khoanh_tay",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S012",
+    "t": 20.92,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.989,
+    "khung": 10,
+    "anim": "gai_dau",
+    "mien_de_xuat": true
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S013",
+    "t": 22.17,
+    "vai": "Toi",
+    "cap": "Right Arm↔Torso",
+    "lun": 0.527,
+    "khung": 2,
+    "anim": "lau_xe",
+    "mien_de_xuat": false
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S014",
+    "t": 23.92,
+    "vai": "Toi",
+    "cap": "Right Arm↔Head",
+    "lun": 0.923,
+    "khung": 5,
+    "anim": "vat_khan",
+    "mien_de_xuat": false
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S016",
+    "t": 25.75,
+    "vai": "No",
+    "cap": "Left Arm↔Torso",
+    "lun": 0.958,
+    "khung": 10,
+    "anim": "khoanh_tay",
+    "mien_de_xuat": true
+   }
+  ]
+ },
+ "nhip_loi": {
+  "che_do": "CHỈ BÁO, chưa tính đỏ (giờ chữ ước theo vị trí ký tự trong câu)",
+  "trang_thai": "ĐÃ ĐO",
+  "nhip": 27,
+  "bao": [
+   {
+    "shot": "S003",
+    "t": 3.94,
+    "vai": "Gà",
+    "cau": 8,
+    "chu": "cả năm",
+    "anim": "standing_idle",
+    "mat": "00",
+    "tu": 4.32,
+    "den": 5.55,
+    "lech": -0.88,
+    "shot_dung": [
+     "S003"
+    ]
+   },
+   {
+    "shot": "S003",
+    "t": 6.0,
+    "vai": "Bạn gái",
+    "cau": 8,
+    "chu": "ruy băng",
+    "anim": "dan_giay",
+    "mat": "76",
+    "tu": 6.36,
+    "den": 7.7,
+    "lech": -0.87,
+    "shot_dung": [
+     "S004"
+    ]
+   },
+   {
+    "shot": "S005",
+    "t": 7.77,
+    "vai": "Gà",
+    "cau": 9,
+    "chu": "cả phố",
+    "anim": "standing_idle",
+    "mat": "71",
+    "tu": 8.38,
+    "den": 9.6,
+    "lech": -1.11,
+    "shot_dung": [
+     "S005"
+    ]
+   },
+   {
+    "shot": "S009",
+    "t": 15.02,
+    "vai": "Gà",
+    "cau": 11,
+    "chu": "mở hộ",
+    "anim": "standing_idle",
+    "mat": "17",
+    "tu": 15.5,
+    "den": 16.66,
+    "lech": -0.98,
+    "shot_dung": [
+     "S009"
+    ]
+   },
+   {
+    "shot": "S009",
+    "t": 16.56,
+    "vai": "Gà",
+    "cau": 11,
+    "chu": "ôm chùm lông",
+    "anim": "om_hu",
+    "mat": "72",
+    "tu": 16.79,
+    "den": 18.31,
+    "lech": -0.73,
+    "shot_dung": [
+     "S010"
+    ]
+   },
+   {
+    "shot": "S011",
+    "t": 18.62,
+    "vai": "Gà",
+    "cau": 12,
+    "chu": "đầu chổi",
+    "anim": "om_hu",
+    "mat": "08",
+    "tu": 19.2,
+    "den": 20.51,
+    "lech": -1.08,
+    "shot_dung": [
+     "S011"
+    ]
+   },
+   {
+    "shot": "S013",
+    "t": 23.2,
+    "vai": "Gà",
+    "cau": 13,
+    "chu": "bọt biển",
+    "anim": "vat_khan",
+    "mat": "06",
+    "tu": 23.5,
+    "den": 24.79,
+    "lech": -0.8,
+    "shot_dung": [
+     "S014"
+    ]
+   }
+  ],
+  "khong_cham": {
+   "khong_ro_chu": 0,
+   "khong_vao_dope": 0,
+   "khong_doi_hinh": 0,
+   "vai_vang": 0
+  },
+  "lop_khong_ap": 0
+ },
+ "do_cam": {
+  "che_do": "CHỈ BÁO, chưa tính đỏ",
+  "trang_thai": "ĐÃ ĐO",
+  "vat_khung": 3059,
+  "bao": [
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S001",
+    "t": 1,
+    "vai": "Toi",
+    "vat": "BOT",
+    "trung": "Toi",
+    "cho": "đầu",
+    "lun": 0.59,
+    "khung": 9
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S003",
+    "t": 5.5,
+    "vai": "Toi",
+    "vat": "BOT",
+    "trung": "Toi",
+    "cho": "đầu",
+    "lun": 0.886,
+    "khung": 6
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S004",
+    "t": 6.67,
+    "vai": "Toi",
+    "vat": "BOT",
+    "trung": "Toi",
+    "cho": "đầu",
+    "lun": 0.57,
+    "khung": 6
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S005",
+    "t": 9.17,
+    "vai": "Toi",
+    "vat": "BOT",
+    "trung": "Toi",
+    "cho": "đầu",
+    "lun": 0.817,
+    "khung": 5
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S009",
+    "t": 16,
+    "vai": "Toi",
+    "vat": "BOT",
+    "trung": "Toi",
+    "cho": "đầu",
+    "lun": 0.934,
+    "khung": 7
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S011",
+    "t": 19.33,
+    "vai": "No",
+    "vat": "DUI",
+    "trung": "No",
+    "cho": "đầu",
+    "lun": 0.741,
+    "khung": 5
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S011",
+    "t": 19.33,
+    "vai": "Toi",
+    "vat": "BOT",
+    "trung": "Toi",
+    "cho": "đầu",
+    "lun": 0.78,
+    "khung": 5
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S012",
+    "t": 21.42,
+    "vai": "Toi",
+    "vat": "BOT",
+    "trung": "Toi",
+    "cho": "đầu",
+    "lun": 0.961,
+    "khung": 4
+   },
+   {
+    "muc_du_kien": "NẶNG",
+    "shot": "S014",
+    "t": 24,
+    "vai": "Toi",
+    "vat": "BOT",
+    "trung": "Toi",
+    "cho": "đầu",
+    "lun": 1.017,
+    "khung": 3
+   }
+  ]
+ },
+ "ghi_chu": [],
+ "loi": [
+  {
+   "muc": "VỪA",
+   "shot": "S003",
+   "t": 6.33,
+   "luat": "tay che mặt",
+   "do": "BanGai: 2 khung liền ≥ 3/15 điểm mặt, tay của chính nó (RX_DIEN_VIEN.BanGai.Left Arm)",
+   "nhom": "anim"
+  },
+  {
+   "muc": "VỪA",
+   "shot": "S004",
+   "t": 6.67,
+   "luat": "tay che mặt",
+   "do": "BanGai: 6 khung liền ≥ 3/15 điểm mặt, tay của chính nó (RX_DIEN_VIEN.BanGai.Left Arm)",
+   "nhom": "anim"
+  },
+  {
+   "muc": "VỪA",
+   "shot": "S009",
+   "t": 15.75,
+   "luat": "tay che mặt",
+   "do": "CoMi: 4 khung liền ≥ 3/15 điểm mặt, tay của chính nó (RX_DIEN_VIEN.CoMi.Right Arm)",
+   "nhom": "anim"
+  },
+  {
+   "muc": "NHẸ",
+   "shot": "S014",
+   "t": 24,
+   "luat": "mặt chủ thể bị che > 35 %",
+   "do": "1/12 khung liền bởi RX_DIEN_VIEN.Toi.Right Arm",
+   "nhom": "anim"
+  },
+  {
+   "muc": "VỪA",
+   "shot": "S011",
+   "t": 18.62,
+   "luat": "vượt trục 180°",
+   "do": "S010→S011, hai người cách 3.9 stud",
+   "nhom": "may"
+  }
+ ],
+ "shot": [
+  {
+   "shot": "S001",
+   "khung": 30,
+   "vat": "SIEU_XE",
+   "vat_co": 0.422,
+   "vat_che": 0,
+   "mat_lech_dope_khung": 1
+  },
+  {
+   "shot": "S002",
+   "khung": 18,
+   "vat": "O_CUA_XE",
+   "vat_co": 1,
+   "vat_che": 0.2,
+   "mat_lech_dope_khung": 0
+  },
+  {
+   "shot": "S003",
+   "khung": 30,
+   "dung_yen_s": 0.67,
+   "che_max": 0.267,
+   "cao_dau": 0.202,
+   "mat_lech_dope_khung": 4
+  },
+  {
+   "shot": "S004",
+   "khung": 16,
+   "dung_yen_s": 0.58,
+   "che_max": 0.267,
+   "cao_dau": 0.341,
+   "mat_lech_dope_khung": 0
+  },
+  {
+   "shot": "S005",
+   "khung": 34,
+   "dung_yen_s": 0.33,
+   "che_max": 0.067,
+   "cao_dau": 0.138,
+   "mat_lech_dope_khung": 2
+  },
+  {
+   "shot": "S006",
+   "khung": 14,
+   "dung_yen_s": 0.25,
+   "che_max": 0.0,
+   "cao_dau": 0.336,
+   "mat_lech_dope_khung": 2
+  },
+  {
+   "shot": "S007",
+   "khung": 20,
+   "dung_yen_s": 0.08,
+   "che_max": 0.0,
+   "cao_dau": 0.156,
+   "mat_lech_dope_khung": 0
+  },
+  {
+   "shot": "S008",
+   "khung": 19,
+   "dung_yen_s": 0.42,
+   "che_max": 0.0,
+   "cao_dau": 0.507,
+   "mat_lech_dope_khung": 1
+  },
+  {
+   "shot": "S009",
+   "khung": 24,
+   "dung_yen_s": 0.42,
+   "che_max": 0.333,
+   "cao_dau": 0.116,
+   "mat_lech_dope_khung": 1
+  },
+  {
+   "shot": "S010",
+   "khung": 19,
+   "dung_yen_s": 0.58,
+   "che_max": 0.0,
+   "cao_dau": 0.765,
+   "mat_lech_dope_khung": 1
+  },
+  {
+   "shot": "S011",
+   "khung": 25,
+   "dung_yen_s": 0.42,
+   "che_max": 0.2,
+   "cao_dau": 0.167,
+   "mat_lech_dope_khung": 0
+  },
+  {
+   "shot": "S012",
+   "khung": 12,
+   "dung_yen_s": 0.25,
+   "che_max": 0.0,
+   "cao_dau": 0.365,
+   "mat_lech_dope_khung": 2
+  },
+  {
+   "shot": "S013",
+   "khung": 24,
+   "dung_yen_s": 0.67,
+   "che_max": 0.333,
+   "cao_dau": 0.179,
+   "mat_lech_dope_khung": 1
+  },
+  {
+   "shot": "S014",
+   "khung": 12,
+   "dung_yen_s": 0.42,
+   "che_max": 0.4,
+   "cao_dau": 0.331,
+   "mat_lech_dope_khung": 0
+  },
+  {
+   "shot": "S015",
+   "khung": 12,
+   "vat": "PT_PHANH_TAY",
+   "vat_co": 0.346,
+   "vat_che": 0,
+   "mat_lech_dope_khung": 0
+  },
+  {
+   "shot": "S016",
+   "khung": 10,
+   "dung_yen_s": 0.25,
+   "che_max": 0.0,
+   "cao_dau": 0.165,
+   "mat_lech_dope_khung": 0
+  },
+  {
+   "shot": "S017",
+   "khung": 12,
+   "dung_yen_s": 0.33,
+   "che_max": 0.067,
+   "cao_dau": 0.246,
+   "mat_lech_dope_khung": 1
+  }
+ ],
+ "t23": [
+  {
+   "shot": "S002",
+   "chu_xanh": 0.0,
+   "vat_vang": 0.655,
+   "sat_may": 0.0
+  },
+  {
+   "shot": "S004",
+   "chu_xanh": 0.416,
+   "vat_vang": 0.0,
+   "sat_may": 0.0
+  },
+  {
+   "shot": "S006",
+   "chu_xanh": 0.533,
+   "vat_vang": 0.0,
+   "sat_may": 0.0
+  },
+  {
+   "shot": "S008",
+   "chu_xanh": 0.731,
+   "vat_vang": 0.0,
+   "sat_may": 0.0
+  },
+  {
+   "shot": "S010",
+   "chu_xanh": 0.677,
+   "vat_vang": 0.0,
+   "sat_may": 0.0
+  },
+  {
+   "shot": "S012",
+   "chu_xanh": 0.479,
+   "vat_vang": 0.0,
+   "sat_may": 0.0
+  },
+  {
+   "shot": "S014",
+   "chu_xanh": 0.434,
+   "vat_vang": 0.0,
+   "sat_may": 0.0
+  },
+  {
+   "shot": "S015",
+   "chu_xanh": 0.0,
+   "vat_vang": 0.303,
+   "sat_may": 0.0
+  }
+ ],
+ "muc": [
+  {
+   "ten": "T1 đủ shot trong phạm vi",
+   "do": "17 shot, 331 khung",
+   "nguong": "17 shot",
+   "dat": true
+  },
+  {
+   "ten": "lỗi nặng T1/T2/T3",
+   "do": 0,
+   "nguong": "0",
+   "dat": true
+  },
+  {
+   "ten": "lỗi vừa",
+   "do": 4,
+   "nguong": "≤ 10",
+   "dat": true
+  },
+  {
+   "ten": "T1 đo che mặt thấy cả tay/tóc của chính vai (bản 2)",
+   "do": "0 khung bản cũ",
+   "nguong": "0 khung",
+   "dat": true
+  },
+  {
+   "ten": "luật máy diễn qua thử đối chứng",
+   "do": "8/8",
+   "nguong": "8/8",
+   "dat": true
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "loai": "am_tu_gan",
+ "phien_ban": 2,
+ "muc": [
+  {
+   "id": "lenh:Hien=>noi_chim_se",
+   "kich_hoat": "lenh:Hien",
+   "am": "noi_chim_se",
+   "so_mau": 2,
+   "tap": {
+    "gio_ngu": 2
+   },
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 2278
+   },
+   "so_shot": 2,
+   "mau": [
+    {
+     "shot": 33,
+     "t": 0.0,
+     "am": "(nối) chim sẻ"
+    },
+    {
+     "shot": 36,
+     "t": 0.0,
+     "am": "(nối) chim sẻ"
+    }
+   ],
+   "tu_gan": true,
+   "nhan": {
+    "theo_hanh_dong": false,
+    "theo_vat": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "lenh:LatThe=>noi_chim_se",
+   "kich_hoat": "lenh:LatThe",
+   "am": "noi_chim_se",
+   "so_mau": 3,
+   "tap": {
+    "gio_ngu": 3
+   },
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 1022
+   },
+   "so_shot": 3,
+   "mau": [
+    {
+     "shot": 28,
+     "t": 0.0,
+     "am": "(nối) chim sẻ"
+    },
+    {
+     "shot": 33,
+     "t": 0.0,
+     "am": "(nối) chim sẻ"
+    }
+   ],
+   "tu_gan": true,
+   "nhan": {
+    "theo_hanh_dong": false,
+    "theo_vat": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "lenh:Len=>te",
+   "kich_hoat": "lenh:Len",
+   "am": "te",
+   "so_mau": 2,
+   "tap": {
+    "vua_cau_ca": 2
+   },
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 4537
+   },
+   "so_shot": 2,
+   "mau": [
+    {
+     "shot": "24.1",
+     "t": 1.01,
+     "am": "\"tè\""
+    },
+    {
+     "shot": "25.1",
+     "t": 0.93,
+     "am": "\"tè\""
+    }
+   ],
+   "tu_gan": true,
+   "nhan": {
+    "theo_hanh_dong": false,
+    "theo_vat": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "lenh:TatMay=>noi_chim_se",
+   "kich_hoat": "lenh:TatMay",
+   "am": "noi_chim_se",
+   "so_mau": 2,
+   "tap": {
+    "gio_ngu": 2
+   },
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 2278
+   },
+   "so_shot": 2,
+   "mau": [
+    {
+     "shot": 33,
+     "t": 0.0,
+     "am": "(nối) chim sẻ"
+    },
+    {
+     "shot": 36,
+     "t": 0.0,
+     "am": "(nối) chim sẻ"
+    }
+   ],
+   "tu_gan": true,
+   "nhan": {
+    "theo_hanh_dong": false,
+    "theo_vat": true
+   },
+   "trang_thai": "chua_duyet"
+  }
+ ],
+ "so_muc": 4
+}

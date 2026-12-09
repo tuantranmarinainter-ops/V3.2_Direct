@@ -1,0 +1,19 @@
+{
+ "xuyen_vao": "{\"kieu\":\"xuyen\",\"xuyen\":{\"Zeta\":{\"sau\":0.5,\"n\":3,\"t0\":1,\"t1\":2},\"Alpha\":{\"sau\":1.25,\"n\":2,\"t0\":0.5,\"t1\":0.75},\"Mid\":{\"sau\":2,\"n\":1,\"t0\":3,\"t1\":4}},\"so_moc\":9,\"cfg\":{\"sau\":0.25}}",
+ "vung_vao": "{\"kieu\":\"vung\",\"vung\":{\"tong\":7,\"trong\":{\"Zed\":[\"a\",\"b\",\"c\",\"d\"],\"Abc\":[\"x\"],\"Mm\":[]}}}",
+ "chong_vao": "{\"kieu\":\"chong\",\"cap\":[{\"a\":\"Z\",\"b\":\"Y\",\"s\":1.5,\"d\":0,\"c\":[1,2.5]},{\"a\":\"A\",\"b\":\"B\",\"s\":2,\"d\":0.1,\"c\":\"x\"}],\"trung\":[{\"a\":\"P\",\"b\":\"Q\"}],\"so_part\":3,\"luc\":5}",
+ "xuyen_loi": [
+  "NẶNG B8.901: xuyên vật Zeta sâu 0.5 stud, 3 mốc, 1..2 s",
+  "NẶNG B8.901: xuyên vật Alpha sâu 1.25 stud, 2 mốc, 0.5..0.75 s",
+  "NẶNG B8.901: xuyên vật Mid sâu 2 stud, 1 mốc, 3..4 s"
+ ],
+ "vung_loi": [
+  "NẶNG luật dự án: 4 part trong vùng cấm Zed, ví dụ ['a', 'b', 'c']",
+  "NẶNG luật dự án: 1 part trong vùng cấm Abc, ví dụ ['x']"
+ ],
+ "chong_loi": [
+  "NẶNG LUẬT 29/11 ý 1 (cuối B2): mảng chồng Z ↔ Y (1.5 stud², cách 0) tại [1, 2.5]",
+  "NẶNG LUẬT 29/11 ý 1 (cuối B2): mảng chồng A ↔ B (2 stud², cách 0.1) tại x",
+  "NẶNG LUẬT 29/11 ý 1 (cuối B2): trùng tên trùng chỗ P ↔ Q"
+ ]
+}

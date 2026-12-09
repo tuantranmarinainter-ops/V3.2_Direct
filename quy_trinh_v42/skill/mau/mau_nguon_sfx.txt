@@ -1,0 +1,28 @@
+# MẪU kịch bản tiếng (khâu 2.4, khuôn chung). Chép về <tập>/am_vfx/nguon_sfx.txt rồi viết lại cho tập.
+# Chạy: python -I -X utf8 -B tools/phim/am_vfx.py --tap <tập>   (đọc cả nguon_vfx.txt; thoát 1 = còn LỖI hoặc đối chứng không bắt)
+# Luật: md 06 mục 5 (VX-059…072). Một dòng một tiếng:
+#   câu|từ chữ|tới chữ|loại|mô tả Việt|từ khoá tiếng Anh (chữ thường)|độ to 0..1|gần/vừa/xa|vật phát|của ai (MÃ vai hoặc "không")|vì sao
+#   "từ chữ": dau hoặc chữ NGUYÊN VĂN đầu đoạn trong lời câu đó · "tới chữ": chữ cuối đoạn, het, +giây, hoặc c<câu>:dau / c<câu>:het
+#   loại: nen (không khí, chạy suốt không hở) · nhac (chia khúc theo đường cảm xúc) · sfx · foley (vật chạm) · tho (giọng người không lời) · lang (khoảng lặng có chủ ý, độ to 0)
+# Mọi track VFX trong nguon_vfx.txt phải có một tiếng trong cửa sổ của nó; câu có ghi âm ở Phân vai (dòng A) phải có tiếng.
+# Giờ lúc này là giờ ƯỚC theo câu; dope (4.5) đổi sang giờ thật, không sửa tay ở đây.
+# --- VÍ DỤ (tập thử chung thu_chung_01, 8 câu). Xoá hết phần dưới, viết cho tập của bạn. ---
+# NỀN chạy suốt, không hở
+1|dau|c5:het|nen|Cổng chợ ồn nhẹ, tiếng người mua bán xa xa|distant market crowd ambience|0.12|xa|không khí chợ|không|Cho biết đang ở cổng chợ
+6|dau|c8:het|nen|Chợ vãn bớt ồn, gió thưa|market quieter afternoon breeze|0.08|xa|không khí chợ|không|Chợ lắng xuống khi ông về
+# NHẠC
+1|dau|c4:het|nhac|Nhạc gảy vui, nhẹ như trò nghịch|light playful ukulele|0.14|xa|nhạc nền|không|Cảnh tinh nghịch của bé
+5|dau|c8:het|nhac|Đàn ấm, chậm dần|warm slow gentle guitar|0.12|xa|nhạc nền|không|Chuyển sang ấm áp ông cháu
+# TIẾNG
+1|chùm bóng|het|sfx|Chùm bóng cao su cọ nhau lạo xạo trên sào|rubber balloons squeaking rubbing|0.20|vừa|chùm bóng trên sào|không|Cho thấy chùm bóng to, nhiều
+2|ông chỉ cười|lắc đầu|tho|Ông cười khẽ trong cổ họng|old man soft chuckle|0.30|vừa|ông nội|ONG|Ông thương nhưng không cho
+3|ôm cây sào|het|foley|Sào tre cọ đất, bước chân lén lút|bamboo pole dragging footsteps|0.28|gần|cây sào tre|TOI|Bé lén kéo sào ra sân
+4|Gió thổi|một cái|sfx|Gió vù qua sân chợ|short gust of wind|0.30|vừa|gió|không|Gió làm tuột dây
+4|bay vút lên trời|het|sfx|Chùm bóng vút lên, tiếng dây quất|balloons whoosh rising|0.34|vừa|chùm bóng|không|Bóng bay mất
+5|cả ngày bán của ông đó con|het|tho|Cô bán rau nói, giọng thương hại|woman scolding gently|0.32|vừa|cô bán rau|CO_RAU|Cô nhắc bé là bóng của ông
+6|ông về tới|thấy|foley|Bước chân ông về tới, dép lẹt xẹt|slow sandal footsteps arriving|0.24|vừa|ông nội|ONG|Ông về, chưa biết chuyện
+6|đứng lặng|het|lang|Ông đứng lặng, chợ cũng như lắng|silence|0|gần|không|không|Khoảng lặng cho ông nhìn sào trống
+7|ngồi xuống|cạnh tôi|foley|Ông ngồi xuống, đầu gối khẽ kêu|old man sitting down creak|0.26|gần|ông nội|ONG|Ông hạ mình ngang bé
+7|con coi|kìa|tho|Ông nói nhỏ, giọng ấm|warm old man whisper|0.32|gần|ông nội|ONG|Lời dạy bằng nụ cười
+8|buộc lại|đỏ|foley|Dây thun siết quanh trái bóng|balloon string tying|0.24|gần|trái bóng đỏ|ONG|Ông buộc lại một trái
+8|đặt sợi dây|tay tôi|foley|Sợi dây chạm vào lòng bàn tay|string placed in hand soft|0.20|gần|sợi dây|ONG|Ông trao dây cho bé

@@ -1,0 +1,642 @@
+{
+ "vat": "tàng hình",
+ "ten": "Nín thở bốn phút",
+ "giay": 90,
+ "toc_do": 4.9,
+ "kieu_mo": "A",
+ "insight": "Điều mình bị chê vì ồn, vì yếu, có khi lại là thứ giúp người thương mình tìm đường về. Có người chỉ yên tâm khi còn nghe mình thở.",
+ "ba_dong": {
+  "de_doa": "Chị Mận ngất trong khói mà còn ngậm hơi, nên vô hình với mọi người đi cứu.",
+  "dung_luot": "Câu 1 cho một năng lực ai cũng muốn, câu 2 cho cái giá rất nhỏ và buồn cười.",
+  "xem_het": "Cách cứu thông thường tự làm người cứu biến mất. Người xem chờ xem thứ bị chê nào sẽ thắng."
+ },
+ "phuong_an": [
+  {
+   "y": "Nín thở thì tàng hình; người cứu hoả ngất trong khói còn ngậm hơi",
+   "diem": 9,
+   "vi_sao": "luật tự sinh ra nguy hiểm, điểm yếu tự thành lời giải, quay được trên cạn bằng kho động tác"
+  },
+  {
+   "y": "Ai nói dối thì tàng hình tới khi nói thật",
+   "diem": 6,
+   "vi_sao": "lời giải phải nói ra bằng lời, dễ thành bài học"
+  },
+  {
+   "y": "Áo mưa tàng hình, dính nước thì hiện",
+   "diem": 5,
+   "vi_sao": "vật có sẵn trong nhiều truyện, cái giá mờ"
+  }
+ ],
+ "luat": {
+  "don_vi": "Huy hiệu tròn trên ngực trái ghi số giây nín thở dài nhất, kiểu phút:giây. Khoai 0:03, Mận 4:00, cuối phim Mận 0:02.",
+  "tang_giam": "Nín thở là mất hình ngay, cả quần áo và huy hiệu. Thở ra là hiện lại nguyên vẹn. Số chỉ đổi khi phổi đổi.",
+  "gioi_han": "Hết hơi thì buộc phải thở. Ngất mà còn ngậm hơi thì vẫn vô hình cho tới khi thở lại.",
+  "ai_thay": "Không ai thấy người đang nín thở, nhưng vẫn nghe và đụng trúng họ.",
+  "gia": [
+   "trốn rửa chén một phút đổi lấy một cái hắt hơi",
+   "trốn tiền điện thì cả phố phải nín cùng lúc",
+   "ngất khi ngậm hơi thì không ai thấy mà cứu"
+  ],
+  "mau_thuan": "Đã đọc lại 38 câu với sáu mục trên: 0 mâu thuẫn."
+ },
+ "co_che": "Muốn vào khói phải nín thở, mà nín thở thì cả người cứu lẫn người cần cứu đều vô hình. Chỉ đứa không nín nổi mới thở thành tiếng được; phổi chị đã quen chạy theo tiếng thở ấy.",
+ "gai": [
+  {
+   "id": "G1",
+   "chi_tiet": "Đừng nín tới lúc ngất, chẳng ai thấy mà cứu",
+   "gai": 5,
+   "kich_hoat": 15,
+   "tra": 21,
+   "nghia_moi": "lời dặn đùa thành tai nạn thật",
+   "tu_gai": "ngất",
+   "tu_tra": "ngất"
+  },
+  {
+   "id": "G2",
+   "chi_tiet": "Khoai khò khè như ấm nước, bị gọi là cái loa",
+   "gai": 7,
+   "kich_hoat": 23,
+   "tra": 34,
+   "nghia_moi": "tên chê thành tên thương",
+   "tu_gai": "cái loa",
+   "tu_tra": "cái loa"
+  },
+  {
+   "id": "G3",
+   "chi_tiet": "Hít hai, thở bốn",
+   "gai": 9,
+   "kich_hoat": 28,
+   "tra": 37,
+   "nghia_moi": "người được dỗ thành người dỗ",
+   "tu_gai": "Hít hai, thở bốn",
+   "tu_tra": "Hít hai, thở bốn"
+  },
+  {
+   "id": "G4",
+   "chi_tiet": "Hai cái quạt cắm chung một ổ, phổi chị tự chạy theo",
+   "gai": 10,
+   "kich_hoat": 25,
+   "tra": 31,
+   "nghia_moi": "câu đùa thành cách gọi chị về",
+   "tu_gai": "thở theo",
+   "tu_tra": "thở theo"
+  },
+  {
+   "id": "G5",
+   "chi_tiet": "Huy hiệu bốn phút và ba giây",
+   "gai": 8,
+   "kich_hoat": 17,
+   "tra": 36,
+   "nghia_moi": "người giỏi nhất mất đúng cái giỏi nhất",
+   "tu_gai": "bốn phút",
+   "tu_tra": "hai giây"
+  },
+  {
+   "id": "G6",
+   "chi_tiet": "Ở phố tôi, ai nín thở là tàng hình",
+   "gai": 1,
+   "kich_hoat": 18,
+   "tra": 38,
+   "nghia_moi": "năng lực ai cũng muốn thành thứ không còn cần",
+   "tu_gai": "tàng hình",
+   "tu_tra": "tàng hình"
+  }
+ ],
+ "nhip": {
+  "1": "Hook",
+  "2": "Đời thường + hài",
+  "3": "Điểm yếu",
+  "4": "Gài bí mật",
+  "5": "Leo thang",
+  "6": "Đáy",
+  "7": "Manh mối",
+  "8": "TWIST",
+  "9": "Giải quyết",
+  "10": "Cao trào cảm xúc",
+  "11": "Kết"
+ },
+ "vai": [
+  {
+   "ma": "KHOAI",
+   "ten": "Khoai",
+   "ke": true,
+   "dang": "tre_em",
+   "nhom_tuoi": "tre-em",
+   "tuoi": 9,
+   "mau": "e8a13a",
+   "huy_hieu": "0:03",
+   "muon": "được tàng hình như tụi bạn; về sau: tìm ra chị",
+   "so": "lên cơn hen trước mặt người khác",
+   "thiet": "hen, không nín nổi quá ba giây, luôn bị bắt đầu tiên",
+   "bi_mat": "thích lên cơn ban đêm vì lúc đó chị ngồi cạnh",
+   "dang_di": "vai so, hơi chồm tới trước, tay hay chạm ngực",
+   "mat_net": "mắt to, hay rén; khi quyết thì nhìn thẳng",
+   "giong": "trẻ con, hơi khàn, hụt hơi ở cuối câu dài",
+   "thoi_quen": "chạm tay lên ngực trước khi nói",
+   "quan_he": {
+    "MAN": "chị ruột, người dỗ thở",
+    "BA": "ba, thương nhưng nóng",
+    "BAN": "bạn chơi, người đặt tên cái loa"
+   },
+   "bien_doi": "từ đứa ồn ào làm hỏng cuộc chơi thành tiếng thở duy nhất gọi được chị"
+  },
+  {
+   "ma": "MAN",
+   "ten": "Mận",
+   "dang": "chuan",
+   "nhom_tuoi": "nguoi-tre",
+   "tuoi": 22,
+   "mau": "c8473f",
+   "huy_hieu": "4:00",
+   "muon": "không bỏ ai lại trong khói",
+   "so": "một đêm không nghe em thở",
+   "thiet": "quen gồng, không biết kêu cứu",
+   "bi_mat": "tập nín bốn phút là để dành hơi cho người khác",
+   "dang_di": "thẳng lưng, bước dài",
+   "mat_net": "cười nửa miệng, ít lộ lo",
+   "giong": "trầm, tỉnh, hay nói giỡn lúc căng",
+   "thoi_quen": "đặt tay lên lưng em rồi mới nói",
+   "quan_he": {
+    "KHOAI": "em trai",
+    "DOI_TRUONG": "cấp trên",
+    "BA_SAU": "hàng xóm được cứu"
+   },
+   "bien_doi": "từ người cứu thành người được cứu; mất bốn phút, còn hai giây"
+  },
+  {
+   "ma": "BA",
+   "ten": "Ba Tư",
+   "dang": "chuan",
+   "nhom_tuoi": "trung-nien",
+   "tuoi": 48,
+   "mau": "4f6f9a",
+   "huy_hieu": "1:00",
+   "muon": "cả nhà đủ người",
+   "so": "mất con",
+   "thiet": "chỉ biết quát khi sợ",
+   "bi_mat": "đêm nào cũng đứng ngoài cửa nghe hai con thở",
+   "dang_di": "to, vai xuôi",
+   "mat_net": "cau mày khi lo",
+   "giong": "khàn, to",
+   "thoi_quen": "vung tay khi nói",
+   "quan_he": {
+    "KHOAI": "con trai",
+    "MAN": "con gái"
+   },
+   "bien_doi": "từ bắt con nín thành người khóc thở to nhất"
+  },
+  {
+   "ma": "BA_SAU",
+   "ten": "Bà Sáu",
+   "dang": "nguoi_gia",
+   "nhom_tuoi": "cao-tuoi",
+   "tuoi": 68,
+   "mau": "8d6aa8",
+   "huy_hieu": "0:20",
+   "muon": "giữ lò bánh",
+   "so": "liên luỵ người khác",
+   "thiet": "chân chậm",
+   "bi_mat": "quên tắt lò vì mải để phần bánh cho Khoai",
+   "dang_di": "lom khom",
+   "mat_net": "hiền, dễ khóc",
+   "giong": "run, nhỏ",
+   "thoi_quen": "chắp tay trước bụng",
+   "quan_he": {
+    "MAN": "ân nhân"
+   },
+   "bien_doi": "từ mừng thoát sang ân hận rồi nhẹ lòng"
+  },
+  {
+   "ma": "DOI_TRUONG",
+   "ten": "Đội trưởng",
+   "dang": "chuan",
+   "nhom_tuoi": "trung-nien",
+   "tuoi": 45,
+   "mau": "d9822b",
+   "huy_hieu": "2:30",
+   "muon": "đưa đủ quân về",
+   "so": "ra lệnh sai",
+   "thiet": "chỉ biết cách vẫn làm",
+   "bi_mat": "từng mất một người lính trong khói",
+   "dang_di": "đứng vững, tay chỉ gọn",
+   "mat_net": "lạnh, nén",
+   "giong": "chắc, cụt",
+   "thoi_quen": "nhìn đồng hồ",
+   "quan_he": {
+    "MAN": "lính giỏi nhất"
+   },
+   "bien_doi": "từ ra lệnh nín thở sang cởi mũ khóc"
+  },
+  {
+   "ma": "LINH_1",
+   "ten": "Lính Một",
+   "dang": "chuan",
+   "nhom_tuoi": "nguoi-tre",
+   "tuoi": 25,
+   "mau": "b5772f",
+   "huy_hieu": "1:40",
+   "muon": "kéo được chị Mận ra",
+   "so": "lạc trong khói",
+   "thiet": "nín thở giỏi nên không ai thấy mình",
+   "bi_mat": "vào nghề vì chị Mận",
+   "dang_di": "lao nhanh",
+   "mat_net": "căng",
+   "giong": "không có lời",
+   "thoi_quen": "xoa trán",
+   "quan_he": {
+    "MAN": "đồng đội"
+   },
+   "bien_doi": "từ hăng sang bất lực"
+  },
+  {
+   "ma": "LINH_2",
+   "ten": "Lính Hai",
+   "dang": "chuan",
+   "nhom_tuoi": "nguoi-tre",
+   "tuoi": 24,
+   "mau": "9c8a3c",
+   "huy_hieu": "1:30",
+   "muon": "theo kịp Lính Một",
+   "so": "đụng trúng người mình không thấy",
+   "thiet": "vụng",
+   "bi_mat": "sợ bóng tối",
+   "dang_di": "chúi đầu",
+   "mat_net": "ngơ",
+   "giong": "không có lời",
+   "thoi_quen": "quơ tay",
+   "quan_he": {
+    "LINH_1": "bạn cặp"
+   },
+   "bien_doi": "từ hăng sang choáng"
+  },
+  {
+   "ma": "BAN",
+   "ten": "Bạn Tép",
+   "dang": "tre_em",
+   "nhom_tuoi": "tre-em",
+   "tuoi": 9,
+   "mau": "57a773",
+   "huy_hieu": "0:25",
+   "muon": "thắng trốn tìm",
+   "so": "bị mắng",
+   "thiet": "ham vui nên lỡ lời",
+   "bi_mat": "hay thua nếu không có Khoai bị bắt trước",
+   "dang_di": "nhún nhảy",
+   "mat_net": "cười răng thỏ",
+   "giong": "không có lời",
+   "thoi_quen": "che miệng cười",
+   "quan_he": {
+    "KHOAI": "bạn chơi"
+   },
+   "bien_doi": "từ chọc sang mong chờ tiếng thở của Khoai"
+  },
+  {
+   "ma": "THU",
+   "ten": "Người thu tiền",
+   "dang": "chuan",
+   "nhom_tuoi": "trung-nien",
+   "tuoi": 40,
+   "mau": "77808c",
+   "huy_hieu": "0:10",
+   "muon": "thu đủ tiền điện",
+   "so": "về tay không",
+   "thiet": "tới đâu cũng vắng",
+   "bi_mat": "nghe được tiếng bụng sôi của người trốn",
+   "dang_di": "mỏi, kẹp sổ",
+   "mat_net": "chán",
+   "giong": "không có lời",
+   "thoi_quen": "gãi đầu",
+   "quan_he": {
+    "BA": "chủ hộ hay trốn"
+   },
+   "bien_doi": "từ người bị trốn thành người đứng khóc chung"
+  }
+ ],
+ "dinh_nghia_ngoai_kho": {
+  "hắt hơi": "mượn ho_gap (kho chung)",
+  "trùm khăn": "mượn vat_khan (kho chung)",
+  "nín thở": "mượn chi_nguc, mặt 38",
+  "đẩy ra": "mượn hands_forward_gesture"
+ },
+ "noi": {
+  "9": "MAN",
+  "11": "KHOAI",
+  "12": "MAN",
+  "17": "DOI_TRUONG",
+  "24": "BA",
+  "28": "KHOAI",
+  "33": "KHOAI",
+  "34": "MAN",
+  "37": "KHOAI"
+ },
+ "chu_tren_vat": {
+  "BIEN_TIEM": [
+   [
+    1,
+    "",
+    "TIỆM BÁNH BÀ SÁU"
+   ]
+  ],
+  "BIEN_CAM": [
+   [
+    1,
+    "",
+    "ĐỪNG NÍN TỚI NGẤT"
+   ]
+  ],
+  "DONG_HO": [
+   [
+    1,
+    "",
+    "7:00"
+   ],
+   [
+    14,
+    "",
+    "4:00"
+   ],
+   [
+    16,
+    "",
+    "3:00"
+   ],
+   [
+    16,
+    "hai phút",
+    "2:00"
+   ],
+   [
+    16,
+    "rồi ba",
+    "1:00"
+   ],
+   [
+    22,
+    "",
+    "0:30"
+   ],
+   [
+    34,
+    "",
+    "0:00"
+   ]
+  ]
+ },
+ "huy_hieu_doi": [
+  [
+   36,
+   "MAN",
+   "0:02"
+  ]
+ ],
+ "vat_luat": "đồng hồ, tàng hình",
+ "dao_cu": [
+  {
+   "ten": "đồng hồ",
+   "khoi": 2
+  },
+  {
+   "ten": "biển tiệm",
+   "khoi": 2
+  },
+  {
+   "ten": "biển cấm",
+   "khoi": 2
+  }
+ ],
+ "canh": [
+  "phố",
+  "tiệm bánh"
+ ],
+ "cau": [
+  [
+   1,
+   1,
+   2,
+   "Ở phố tôi, ai *nín thở* là lập tức tàng hình, cả quần áo mất theo."
+  ],
+  [
+   2,
+   1,
+   1,
+   "Nhưng hễ thở ra một cái là hiện lại nguyên, nên ai cũng đeo *huy hiệu* ghi mình nín được mấy giây."
+  ],
+  [
+   3,
+   2,
+   2,
+   "Người thu tiền điện vừa tới, *cả phố* biến mất."
+  ],
+  [
+   4,
+   2,
+   3,
+   "Ba tôi trốn rửa chén đúng một phút, rồi hắt hơi."
+  ],
+  [
+   5,
+   2,
+   -1,
+   "Cấm nhất một điều: đừng nín tới lúc *ngất*, vì chẳng ai thấy bạn mà cứu."
+  ],
+  [
+   6,
+   3,
+   -1,
+   "Còn tôi, Khoai, bị hen, huy hiệu của tôi ghi *ba giây*."
+  ],
+  [
+   7,
+   3,
+   -2,
+   "Chơi trốn tìm, tôi vừa mất hình đã khò khè như ấm nước sôi, tụi nó gọi tôi là *cái loa*."
+  ],
+  [
+   8,
+   3,
+   2,
+   "Chị Mận ngược lại: lính cứu hoả, nín thở *bốn phút*, giỏi nhất phố."
+  ],
+  [
+   9,
+   4,
+   -2,
+   "Đêm qua tôi lên cơn, chị đặt tay lên lưng tôi, đếm: \"Hít hai, *thở bốn*.\""
+  ],
+  [
+   10,
+   4,
+   2,
+   "Chị thở theo tôi, y như hai cái quạt cắm *chung một ổ*."
+  ],
+  [
+   11,
+   4,
+   1,
+   "Tôi hỏi: \"Sao chị cũng phải thở?\""
+  ],
+  [
+   12,
+   4,
+   3,
+   "Chị ngáp: \"Nghe em khò khè, phổi chị *tự chạy theo*, chị cản không nổi.\""
+  ],
+  [
+   13,
+   5,
+   -2,
+   "Sáng nay, tiệm bánh bà Sáu bốc khói."
+  ],
+  [
+   14,
+   5,
+   1,
+   "Chị Mận hít một hơi, tàng hình, lao vào, đẩy bà Sáu ra ngoài."
+  ],
+  [
+   15,
+   5,
+   -2,
+   "Nhưng kệ bánh đổ, chị *không ra*."
+  ],
+  [
+   16,
+   5,
+   -3,
+   "Một phút, hai phút, rồi ba phút."
+  ],
+  [
+   17,
+   5,
+   -3,
+   "Đội trưởng nhìn đồng hồ: \"Mận chỉ còn hơi cho một phút nữa thôi.\""
+  ],
+  [
+   18,
+   5,
+   -2,
+   "Hai chú lính nín thở xông vào, và thế là cũng *tàng hình* luôn."
+  ],
+  [
+   19,
+   5,
+   -3,
+   "Trong khói, người không thấy đi tìm người không thấy, cụng đầu nhau bôm bốp."
+  ],
+  [
+   20,
+   6,
+   -4,
+   "Ba tôi gọi khản cổ, không ai trả lời."
+  ],
+  [
+   21,
+   6,
+   -5,
+   "Tôi hiểu rồi: chị *ngất*, mà vẫn còn ngậm hơi."
+  ],
+  [
+   22,
+   6,
+   -5,
+   "Đồng hồ còn ba mươi giây."
+  ],
+  [
+   23,
+   7,
+   -4,
+   "Tôi sợ quá, lại khò khè."
+  ],
+  [
+   24,
+   7,
+   -5,
+   "Ba quát: \"Nín đi con, để ba nghe chị!\""
+  ],
+  [
+   25,
+   7,
+   1,
+   "Nhưng tôi chợt nhớ hai cái quạt cắm chung một ổ."
+  ],
+  [
+   26,
+   8,
+   3,
+   "Cả phố phải nín thở mới vào được, còn thứ gọi được chị ra lại là *tiếng thở* của tôi."
+  ],
+  [
+   27,
+   9,
+   1,
+   "Tôi bịt khăn ướt, bò sát sàn, chỗ khói chưa xuống tới."
+  ],
+  [
+   28,
+   9,
+   2,
+   "Rồi tôi thở thật to, thật xấu, thật khò khè: \"Hít hai, thở bốn.\""
+  ],
+  [
+   29,
+   9,
+   -2,
+   "Lần một, im lặng."
+  ],
+  [
+   30,
+   9,
+   -4,
+   "Lần hai, vẫn im."
+  ],
+  [
+   31,
+   9,
+   3,
+   "Lần ba, góc lò có tiếng ai *thở theo*."
+  ],
+  [
+   32,
+   9,
+   5,
+   "Chị Mận *hiện ra*, ngay cạnh tay tôi."
+  ],
+  [
+   33,
+   9,
+   4,
+   "Tôi hét: \"Ba ơi, ở đây!\", và lần này ai cũng thấy."
+  ],
+  [
+   34,
+   10,
+   4,
+   "Ngoài phố, chị mở mắt: \"Ồn chết đi được, *cái loa* của chị.\""
+  ],
+  [
+   35,
+   10,
+   5,
+   "Cả phố oà khóc, thở rõ to, không ai chịu tàng hình nữa."
+  ],
+  [
+   36,
+   11,
+   -1,
+   "Phổi chị giờ yếu, huy hiệu chỉ còn *hai giây*, thua cả tôi."
+  ],
+  [
+   37,
+   11,
+   3,
+   "Đêm nay tới lượt tôi đặt tay lên lưng chị, đếm: \"Hít hai, thở bốn.\""
+  ],
+  [
+   38,
+   11,
+   4,
+   "Ở phố tôi, ai nín thở là tàng hình, nhưng nhà tôi có hai người thích được nhìn thấy."
+  ]
+ ],
+ "bo_do_vat": "(Ít nhất 12 từ: bỏ đồ vật ra thì truyện gãy ở câu nào, vì sao. Nếu truyện vẫn chạy thì viết lại.)"
+}

@@ -1,0 +1,28 @@
+{
+  "ghi_chu": "Mã mặt TFE bị CẤM, dùng chung: tools/kho_kit/mat_cam.py (đọc) -> kiem_b5.py, kiem_b1.py, kiem_kich_ban.py; nap_mat.luau nhận cùng dữ liệu này qua MAT.datBangCam(JSONDecode(nội dung file)), không giữ danh sách riêng. Nguồn: logs/toi_uu_v4_kit/KE_HOACH_MAT.md mục CẬP NHẬT 29/11 (64 69 74 không có trong kit; 25 28 29 người dùng bỏ 24/11 theo quyet-dinh.json của Tuan Emotion Face → bộ chính thức 105 mã × 4 tuổi). Nhóm tuổi chưa biết thì coi là nhom_mac_dinh.",
+  "nhom_mac_dinh": "nguoi-tre",
+  "moi_tuoi": [
+    "25",
+    "28",
+    "29",
+    "64",
+    "69",
+    "74"
+  ],
+  "theo_nhom": {},
+  "chi_can_canh": [
+    "88"
+  ],
+  "dang_tuoi": {
+    "tre_em": ["tre-em"],
+    "hoc_sinh": ["nguoi-tre"],
+    "chuan": ["nguoi-tre", "trung-nien"],
+    "nguoi_gia": ["cao-tuoi"]
+  },
+  "nhom_tuoi": [
+    "tre-em",
+    "nguoi-tre",
+    "trung-nien",
+    "cao-tuoi"
+  ]
+}

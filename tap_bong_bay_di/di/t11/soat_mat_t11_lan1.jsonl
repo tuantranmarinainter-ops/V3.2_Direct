@@ -1,0 +1,29 @@
+S01 | 1 đọc ra hành động | NHẸ | 8760
+S01 | 4 bụi cây tròn che đáy khung | NHẸ | 8760
+S01 | 8 bóng trắng và bóng xám có mặt | NHẸ | 8995
+S02 | 1 bắt tay đọc được | NHẸ | 7cb9
+S02 | 3 A cười, B quay lưng | NHẸ | 7cb9
+S02 | 7 biển bị cắt chữ | NHẸ | 2f21
+S02 | 8 bóng trắng không vào khung, chỉ thấy dây đỏ đi lên | VỪA | 4314
+S03 | 1 A đi, B bị dây kéo đọc được | NHẸ | e43a
+S03 | 6 cỡ trung toàn đúng | NHẸ | 3289
+S04 | 1 Ken nói với Su đọc được | NHẸ | df46
+S04 | 8 không thấy bút trong khung | VỪA | 7203
+S05 | 2 tư thế như lơ lửng, không chạm đất | VỪA | eae7
+S05 | 3 mặt quá nhỏ, không đọc được bực | VỪA | 8433
+S06 | 1 trao sách, bóng bay đọc được | NHẸ | f71d
+S06 | 7 biển bị đầu che một phần | NHẸ | bf21
+S07 | 1 B khom dưới bóng xám đọc được | NHẸ | 6db6
+S07 | 6 cỡ cận hơn ý đồ trung | VỪA | 2819
+S08 | 1 không thấy dây, không thấy B kéo | NẶNG | 503a
+S08 | 3 B quay lưng, không thấy mặt bất lực | VỪA | bf25
+S08 | 8 dây bóng xám không thấy | VỪA | bf25
+S09 | 1 A vẫy tay không rõ, chỉ thấy bóng và mặt cười | VỪA | 15a2
+S09 | 3 mặt cười khớp | NHẸ | 5549
+S10 | 1 Ken không thấy gãi đầu | VỪA | 46da
+S10 | 3 mặt thấy, chột dạ đọc được | NHẸ | 834e
+S11 | 1 Ken khom, Su bị kéo đọc được | NHẸ | 5903
+S11 | 3 mặt thấy, khổ sở khớp | NHẸ | c3e9
+S12 | 1 chú bảo vệ lết qua cổng đọc được | NHẸ | f16b
+S12 | 4 đám xám phủ gần hết khung và mặt chú ở ô cuối | VỪA | cf0c
+S12 | 6 toàn rồi trung đúng | NHẸ | 859f

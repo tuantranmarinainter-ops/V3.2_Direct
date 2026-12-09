@@ -1,0 +1,48 @@
+{"shot": "S12", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "8051", "mo_ta": ""}
+{"shot": "S13", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "daa9", "mo_ta": ""}
+{"shot": "S14", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "70f7", "mo_ta": ""}
+{"shot": "S14b", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "732d", "mo_ta": ""}
+{"shot": "S16", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "b46a", "mo_ta": ""}
+{"shot": "S16b", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "841d", "mo_ta": ""}
+{"shot": "S19", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "eb88", "mo_ta": ""}
+{"shot": "S3", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "590f", "mo_ta": ""}
+{"shot": "S3b", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "1d48", "mo_ta": ""}
+{"shot": "S5", "giay": null, "muc": 1, "mucdo": "VỪA", "nguon": "soat", "ma_o": "5667", "mo_ta": ""}
+{"shot": "S7", "giay": null, "muc": 2, "mucdo": "VỪA", "nguon": "soat", "ma_o": "08a2", "mo_ta": ""}
+{"shot": "S12", "giay": null, "muc": 3, "mucdo": "VỪA", "nguon": "soat", "ma_o": "8440", "mo_ta": ""}
+{"shot": "S15", "giay": null, "muc": 3, "mucdo": "VỪA", "nguon": "soat", "ma_o": "7aa3", "mo_ta": ""}
+{"shot": "S17", "giay": null, "muc": 3, "mucdo": "VỪA", "nguon": "soat", "ma_o": "bdce", "mo_ta": ""}
+{"shot": "S2", "giay": null, "muc": 3, "mucdo": "VỪA", "nguon": "soat", "ma_o": "f6bc", "mo_ta": ""}
+{"shot": "S5", "giay": null, "muc": 3, "mucdo": "VỪA", "nguon": "soat", "ma_o": "afc5", "mo_ta": ""}
+{"shot": "S9", "giay": null, "muc": 3, "mucdo": "VỪA", "nguon": "soat", "ma_o": "11b7", "mo_ta": ""}
+{"shot": "S19", "giay": null, "muc": 4, "mucdo": "VỪA", "nguon": "soat", "ma_o": "c787", "mo_ta": ""}
+{"shot": "S3", "giay": null, "muc": 4, "mucdo": "VỪA", "nguon": "soat", "ma_o": "c663", "mo_ta": ""}
+{"shot": "S5", "giay": null, "muc": 4, "mucdo": "VỪA", "nguon": "soat", "ma_o": "4aaf", "mo_ta": ""}
+{"shot": "S6", "giay": null, "muc": 4, "mucdo": "VỪA", "nguon": "soat", "ma_o": "cebe", "mo_ta": ""}
+{"shot": "S14", "giay": null, "muc": 6, "mucdo": "VỪA", "nguon": "soat", "ma_o": "70f7", "mo_ta": ""}
+{"shot": "S1", "giay": 1, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "Toi", "mo_ta": "A2 Toi đo 0.28878673911094666, ngưỡng 0.15"}
+{"shot": "S10", "giay": 16.6, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "Toi", "mo_ta": "A2 Toi đo 0.9308464527130127, ngưỡng 0.15"}
+{"shot": "S11", "giay": 17.61, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "BanGai", "mo_ta": "A2 BanGai đo 1.0293023586273193, ngưỡng 0.15"}
+{"shot": "S12", "giay": 18.75, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 1.0940715074539185, ngưỡng 0.15"}
+{"shot": "S13", "giay": 21.87, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "BanGai", "mo_ta": "A2 BanGai đo 0.8935511112213135, ngưỡng 0.15"}
+{"shot": "S13", "giay": 21.87, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 0.9865518808364868, ngưỡng 0.15"}
+{"shot": "S15", "giay": 23.91, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "Toi", "mo_ta": "A2 Toi đo 0.8820525407791138, ngưỡng 0.15"}
+{"shot": "S16", "giay": 26.85, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 0.1533588021993637, ngưỡng 0.15"}
+{"shot": "S16b", "giay": 27.36, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 1.0027514696121216, ngưỡng 0.15"}
+{"shot": "S2", "giay": 2.34, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "BanGai", "mo_ta": "A2 BanGai đo 0.9221580624580383, ngưỡng 0.15"}
+{"shot": "S2", "giay": 2.34, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 0.9234512448310852, ngưỡng 0.15"}
+{"shot": "S2", "giay": 2.49, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "Toi", "mo_ta": "A2 Toi đo 0.32331976294517517, ngưỡng 0.15"}
+{"shot": "S3", "giay": 3.35, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 0.9119642972946167, ngưỡng 0.15"}
+{"shot": "S3", "giay": 3.5, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "Toi", "mo_ta": "A2 Toi đo 0.1877719610929489, ngưỡng 0.15"}
+{"shot": "S3", "giay": 3.8000000000000003, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "BanGai", "mo_ta": "A2 BanGai đo 0.9423882961273193, ngưỡng 0.15"}
+{"shot": "S3b", "giay": 4.3, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "BanGai", "mo_ta": "A2 BanGai đo 0.8863580226898193, ngưỡng 0.15"}
+{"shot": "S3b", "giay": 4.3, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 0.9147545695304871, ngưỡng 0.15"}
+{"shot": "S4", "giay": 6.35, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 0.8841426968574524, ngưỡng 0.15"}
+{"shot": "S4", "giay": 6.6, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "BanGai", "mo_ta": "A2 BanGai đo 0.8459429740905762, ngưỡng 0.15"}
+{"shot": "S5", "giay": 7.05, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 0.9498408436775208, ngưỡng 0.15"}
+{"shot": "S5", "giay": 7.5, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "BanGai", "mo_ta": "A2 BanGai đo 0.8856033682823181, ngưỡng 0.15"}
+{"shot": "S6", "giay": 9.690000000000001, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 0.8466627597808838, ngưỡng 0.15"}
+{"shot": "S7", "giay": 11.55, "muc": 2, "mucdo": "NHẸ", "nguon": "do", "ma": "A2", "vai": "No", "mo_ta": "A2 No đo 1.0328892469406128, ngưỡng 0.15"}
+{"shot": "S3", "giay": 2.95, "muc": 3, "mucdo": "NHẸ", "nguon": "do", "ma": "F2", "vai": "Toi", "mo_ta": "F2 Toi đo 143.85603694535936, ngưỡng 110"}
+{"shot": "S3b", "giay": 3.9, "muc": 3, "mucdo": "NHẸ", "nguon": "do", "ma": "F2", "vai": "Toi", "mo_ta": "F2 Toi đo 112.02240825799603, ngưỡng 110"}
+{"shot": "S3b", "giay": 4.5, "muc": 3, "mucdo": "NHẸ", "nguon": "do", "ma": "F2", "vai": "Toi", "mo_ta": "F2 Toi đo 123.97487928392232, ngưỡng 110"}

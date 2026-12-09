@@ -1,0 +1,25 @@
+# MẪU mặt bằng các nơi (khâu 3.1, khuôn chung). Chép về <tập>/nguon/mat_bang.txt rồi viết lại cho tập. phan_vai.py đọc ra tap/nguon/canh.json.
+# Đơn vị stud (R6 cao 5), y là chiều cao, máy quay ở phía +z. Mỗi nơi để x cách nhau ≥ 180 nếu nhiều nơi. Một nguồn toạ độ (VD-095): chỗ đứng chỉ khai ở dòng M.
+# @ MÃ | tên nơi | hộp x0 x1 z0 z1 | trục (chữ tả trục và phía máy) | phia_z số       mở một nơi
+# K TÊN | loại nen/cung/vat/xa/nuoc | x0 x1 y0 y1 z0 z1 | màu hex     khối của nơi (tên HOA, trùng tên khối ở P: của phan_vai.txt và món trong dao_cu.json)
+# M mốc | x z hướng_x hướng_z                                         chỗ đứng (hai người cách ≥ 1,6 stud)
+# S giờ | ánh sáng của giờ đó                                         (mọi giờ dùng ở dòng C của phan_vai.txt)
+# Luật: md 04 mục 6 (chỗ đứng), 11 (cú pháp canh.json). Có ảnh tham chiếu thì bối cảnh three.js dựng ở khâu 3.2 bằng skill dung-boi-canh-tu-anh; file này vẫn là mặt bằng chỗ đứng.
+# --- VÍ DỤ (tập thử chung thu_chung_01, 1 nơi). Xoá phần dưới, viết cho tập của bạn. ---
+@ CHO | Sân chợ | hộp -20 20 -12 12 | trục 180° chạy dọc trục x; mọi máy ở phía z > 2.5 | phia_z 2.5
+K SAN_CHO | nen | -20 20 -1 0 -12 12
+K LEU | cung | -12 -4 0 4 -6 -2 | 8a6f4a
+K SAO_TRE | vat | -7.2 -6.8 0 9 -3.2 -2.8 | b08850
+K CHUM_BONG | vat | -8.2 -5.8 9 11 -3.6 -2.4 | e8584a
+K BONG_DO | vat | -7.6 -6.4 9 10 -3.4 -2.6 | d63a3a
+K TROI | xa | -4 4 14 16 -11.5 -11 | 8ab4d8
+K SAP_RAU | cung | 6 11 0 1.6 -5 -2 | 5a8a4a
+K COT_CONG | xa | -16 -15.4 0 6 -4 -3.4 | 6a5a4a
+M leu | -8 -1 0.6 0.8
+M sao_t | -6 0.5 0.6 0.8
+M san | -2 1.5 0 1
+M san_o | -6 2 0 1
+M cong | -14 1.5 0.9 0.4
+M rau | 8 -1 -0.6 0.8
+S sáng | nắng sớm xiên, vàng nhạt, bóng dài
+S chiều | nắng chiều xiên, cam dịu

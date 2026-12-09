@@ -1,0 +1,96 @@
+S01 | 1 B và chùm xám quá nhỏ ở góc phải trên | VỪA | a399
+S01 | 2 A đi tự nhiên | NHẸ | ffd1
+S01 | 3 mặt A không thấy, tò mò không đọc được | VỪA | 4b17
+S01 | 4 bụi cây che góc dưới phải | NHẸ | ffd1
+S01 | 5 nối S02 ổn | NHẸ | a399
+S01 | 6 cỡ toàn đúng | NHẸ | 4b17
+S01 | 7 không có chữ | NHẸ | 4b17
+S01 | 8 chùm xám của B không rõ, 1 quả ở mép phải | VỪA | a399
+S02 | 1 bắt tay đọc rõ | NHẸ | 3338
+S02 | 2 tay bắt tự nhiên | NHẸ | 3338
+S02 | 3 hớn hở đạt | NHẸ | 3338
+S02 | 4 không bị che | NHẸ | b5c4
+S02 | 5 giữ trục | NHẸ | b5c4
+S02 | 6 tóc B bị mép phải cắt | VỪA | af3d
+S02 | 7 chữ bảng cắt nhẹ | NHẸ | b5c4
+S02 | 8 đỉnh bóng trắng sát mép trên, bị cắt | VỪA | 3338
+S03 | 1 B không vào khung, chỉ dây đỏ ra mép phải, không đọc ra dắt | NẶNG | e51e
+S03 | 2 A bước tự nhiên | NHẸ | c37a
+S03 | 3 mặt A nhỏ, hơi cười | NHẸ | c37a
+S03 | 4 không bị che | NHẸ | dced
+S03 | 5 nối S02 ổn | NHẸ | dced
+S03 | 6 cỡ trung toàn đúng | NHẸ | dced
+S03 | 7 chữ bảng cắt mép phải | NHẸ | dced
+S03 | 8 đầu dây phía B ngoài khung | VỪA | dced
+S04 | 1 bút không rõ | VỪA | 8683
+S04 | 2 tay Ken hơi cứng | NHẸ | 8683
+S04 | 3 Su cau mặt rõ | NHẸ | 5288
+S04 | 4 tay Ken che một phần mặt Su | VỪA | 8683
+S04 | 5 đúng trục | NHẸ | 5288
+S04 | 6 Su hơi cắt mép phải | NHẸ | 5288
+S04 | 7 không chữ lỗi | NHẸ | 5288
+S04 | 8 đỉnh bóng bị mép trên cắt | VỪA | 1073
+S05 | 1 Ken đi, Su bị kéo, đọc ra | NHẸ | f160
+S05 | 2 dáng tự nhiên | NHẸ | f160
+S05 | 3 mặt quá nhỏ | VỪA | f160
+S05 | 4 khung sáng | NHẸ | 49a1
+S05 | 5 nối S04 ổn | NHẸ | 49a1
+S05 | 6 cỡ toàn đúng | NHẸ | 49a1
+S05 | 7 chữ bảng cắt mép trái | NHẸ | 49a1
+S05 | 8 bóng và dây trong khung | NHẸ | 629e
+S06 | 1 trao sách và bóng bay lên đọc ra | NHẸ | 77bc
+S06 | 2 tay A hơi cứng | NHẸ | 63af
+S06 | 3 mặt A bị tay che, A bị mép trái cắt | VỪA | 63af
+S06 | 4 bóng lớn bị mép trên cắt | VỪA | 63af
+S06 | 5 chuyển ngửa nối ổn | NHẸ | 7e34
+S06 | 6 cỡ đúng ý đồ | NHẸ | 7e34
+S06 | 7 chữ bảng bị cắt | NHẸ | 77bc
+S06 | 8 bóng trắng trong khung cuối | NHẸ | 7e34
+S07 | 1 bóng thành xám, B khom đọc ra | NHẸ | 9ab7
+S07 | 2 dáng tự nhiên | NHẸ | 10f0
+S07 | 3 nặng nề đạt | NHẸ | 10f0
+S07 | 4 khung sáng | NHẸ | f6de
+S07 | 5 nối ổn | NHẸ | f6de
+S07 | 6 thân B cắt mép dưới ở cuối | NHẸ | 9ab7
+S07 | 7 chữ bảng cắt | NHẸ | 10f0
+S07 | 8 bóng đổi xám trong khung | NHẸ | 9ab7
+S08 | 1 không thấy dây xám, tay vắt ngang mặt | VỪA | e117
+S08 | 2 tay vắt cứng | NHẸ | b967
+S08 | 3 tay B che mặt 2/3 khung | NẶNG | b967
+S08 | 4 khung sáng | NHẸ | e56f
+S08 | 5 nối ổn | NHẸ | e56f
+S08 | 6 cỡ đúng | NHẸ | e56f
+S08 | 7 chữ bảng cắt | NHẸ | e117
+S08 | 8 dây xám không thấy | VỪA | e56f
+S09 | 1 vẫy tay không rõ | VỪA | 04f6
+S09 | 2 ít chuyển động | NHẸ | 04f6
+S09 | 3 vui đạt | NHẸ | 04f6
+S09 | 4 khung sáng | NHẸ | cf5d
+S09 | 5 trục ổn | NHẸ | cf5d
+S09 | 6 cỡ đúng | NHẸ | 04f6
+S09 | 7 không lỗi | NHẸ | cf5d
+S09 | 8 bóng ra khung trên 2/3 khung | VỪA | 082e
+S10 | 1 gãi đầu không thấy | VỪA | fd5a
+S10 | 2 hơi cứng | NHẸ | fd5a
+S10 | 3 chột dạ khá đạt | NHẸ | 29ef
+S10 | 4 khung sáng | NHẸ | d9d7
+S10 | 5 nối ổn | NHẸ | d9d7
+S10 | 6 đầu Su bị mép phải cắt | VỪA | 29ef
+S10 | 7 chữ bảng cắt | NHẸ | fd5a
+S10 | 8 đỉnh bóng bị cắt | VỪA | d9d7
+S11 | 1 Ken khom, Su theo, đọc ra | NHẸ | 3910
+S11 | 2 khom tự nhiên | NHẸ | 3910
+S11 | 3 mặt Ken bị che, Su nhỏ | VỪA | 3910
+S11 | 4 khung sáng | NHẸ | a2f4
+S11 | 5 nối ổn | NHẸ | a2f4
+S11 | 6 cỡ đúng | NHẸ | 3910
+S11 | 7 chữ bảng cắt | NHẸ | a2f4
+S11 | 8 bóng xám bị mép trên cắt | VỪA | f440
+S12 | 1 bảo vệ lết đọc ra | NHẸ | 19c1
+S12 | 2 lết tự nhiên | NHẸ | 19c1
+S12 | 3 mặt quá nhỏ | VỪA | 3b0d
+S12 | 4 khung sáng | NHẸ | 3b0d
+S12 | 5 nối ổn | NHẸ | 3b0d
+S12 | 6 chưa chuyển sang trung | NHẸ | ca8b
+S12 | 7 chữ CỔNG TRƯỜNG bị cắt | VỪA | ca8b
+S12 | 8 chùm xám dính khối, bị mép phải cắt | VỪA | ca8b

@@ -1,0 +1,1658 @@
+{
+ "ghi": "Kho template bố cục nhân vật khung dọc 9:16 (I.1.2.t, 05/12). Mỗi vai: x = tâm đầu trong khung (-1..1), sau = stud dọc trục máy, goc = độ (0 mặt nhìn máy, + quay về phải khung, 180 lưng), cao = tâm đầu (mặc định 4,35). Vai đầu là chủ thể chính (neo). chu_the=false: người phụ/lưng, không đòi thấy mặt; tien_canh=true: vai/gáy tiền cảnh OTS, được ra mép khung, chiếm <= 1/3 bề ngang. cu_ly = [min, max] stud tâm-tâm riêng mẫu (ghi đè sàn phan_vai.gian_cach 4,3 khi kiểm tay không lồng). so_do do bo_cuc.py --sinh tính lại, đừng sửa tay. v2 (05/12): thêm BC-106/215/216, che_y (mẫu che cố ý), truc (4 trục vượt Rô).",
+ "tu_khoa": {
+  "chan_duong": [
+   "chặn",
+   "chắn",
+   "dang tay",
+   "cản"
+  ],
+  "dua_do": [
+   "đưa",
+   "trao",
+   "chìa",
+   "nhận lấy",
+   "dúi"
+  ],
+  "an_ui": [
+   "an ủi",
+   "ôm",
+   "vỗ vai",
+   "dỗ",
+   "xoa đầu"
+  ],
+  "doi_dau": [
+   "cãi",
+   "gằn",
+   "quát",
+   "đối mặt",
+   "trừng",
+   "giành"
+  ],
+  "quyen_luc": [
+   "ra lệnh",
+   "dọa",
+   "bắt nạt",
+   "mắng",
+   "cúi đầu"
+  ],
+  "nhin_theo": [
+   "nhìn theo",
+   "dõi theo",
+   "ngó theo",
+   "lén nhìn"
+  ],
+  "chia_tay": [
+   "bỏ đi",
+   "quay đi",
+   "rời đi",
+   "đi mất"
+  ],
+  "di_canh": [
+   "đi cạnh",
+   "sóng bước",
+   "cùng đi",
+   "đi bên"
+  ],
+  "vay": [
+   "vây",
+   "xúm",
+   "bu quanh"
+  ],
+  "ngoi": [
+   "ngồi"
+  ],
+  "dam_dong": [
+   "đám đông",
+   "cả phố",
+   "mọi người"
+  ],
+  "noi_chuyen": [
+   "nói",
+   "hỏi",
+   "đáp",
+   "kể",
+   "bảo"
+  ],
+  "pov": [
+   "nhìn qua mắt",
+   "góc nhìn"
+  ],
+  "cho": [
+   "chờ",
+   "đợi",
+   "đứng ở cửa"
+  ],
+  "rinh": [
+   "rình",
+   "nhìn trộm",
+   "nấp"
+  ]
+ },
+ "mau": [
+  {
+   "ma": "BC-101",
+   "ten": "Single trung chừa chỗ nhìn",
+   "so_nguoi": 1,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "mac_dinh",
+    "noi_chuyen",
+    "nghi"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.22,
+     "sau": 12,
+     "goc": 40
+    }
+   ],
+   "y": "Mặt ở 1/3 trái, nhìn chéo sang phải: chừa nose room về phía người đối thoại ngoài khung.",
+   "so_do": {
+    "cu_ly_stud": {},
+    "khoang_ngang_W": {},
+    "co_dau_H": {
+     "A": 0.121
+    },
+    "may_cach_chu_the": 12.02,
+    "so_chu_the": 1,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-102",
+   "ten": "Single cận",
+   "so_nguoi": 1,
+   "co": [
+    "can",
+    "dac_ta"
+   ],
+   "tuong_tac": [
+    "mac_dinh",
+    "cam_xuc",
+    "noi_chuyen"
+   ],
+   "may": {
+    "fov": 30,
+    "cao": 4.4
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.15,
+     "sau": 9,
+     "goc": 25
+    }
+   ],
+   "y": "Đầu chiếm ~25 % chiều cao, mắt gần đường 1/3 trên; cắt luân phiên thay cho two-shot khi thoại dài.",
+   "so_do": {
+    "cu_ly_stud": {},
+    "khoang_ngang_W": {},
+    "co_dau_H": {
+     "A": 0.249
+    },
+    "may_cach_chu_the": 9.0,
+    "so_chu_the": 1,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-103",
+   "ten": "Single đi ngang chừa đường",
+   "so_nguoi": 1,
+   "co": [
+    "trung",
+    "toan"
+   ],
+   "tuong_tac": [
+    "di",
+    "chay"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.4,
+     "sau": 13,
+     "goc": 70
+    }
+   ],
+   "y": "Lead room: người đặt sau, khoảng trống phía trước hướng đi.",
+   "so_do": {
+    "cu_ly_stud": {},
+    "khoang_ngang_W": {},
+    "co_dau_H": {
+     "A": 0.111
+    },
+    "may_cach_chu_the": 13.06,
+    "so_chu_the": 1,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-104",
+   "ten": "Single toàn trong bối cảnh",
+   "so_nguoi": 1,
+   "co": [
+    "toan",
+    "rong"
+   ],
+   "tuong_tac": [
+    "mac_dinh",
+    "gioi_thieu"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 5.5
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": 0.1,
+     "sau": 22,
+     "goc": 20
+    }
+   ],
+   "y": "Người nhỏ, bối cảnh kể chuyện; đầu ~7 % chiều cao.",
+   "so_do": {
+    "cu_ly_stud": {},
+    "khoang_ngang_W": {},
+    "co_dau_H": {
+     "A": 0.066
+    },
+    "may_cach_chu_the": 22.04,
+    "so_chu_the": 1,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-201",
+   "ten": "Two-shot 3/4 ngang",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "mac_dinh",
+    "noi_chuyen"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.42,
+     "sau": 12,
+     "goc": 40
+    },
+    {
+     "ma": "B",
+     "x": 0.42,
+     "sau": 12.5,
+     "goc": -40
+    }
+   ],
+   "y": "Hai người nghiêng 3/4 vào nhau, mắt cùng đường ngang; máy vuông góc đường nối.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.45
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.42
+    },
+    "co_dau_H": {
+     "A": 0.121,
+     "B": 0.116
+    },
+    "may_cach_chu_the": 12.06,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-202",
+   "ten": "Two-shot chéo sâu 9:16",
+   "so_nguoi": 2,
+   "co": [
+    "trung",
+    "toan"
+   ],
+   "tuong_tac": [
+    "noi_chuyen",
+    "nghe",
+    "mac_dinh"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.36,
+     "sau": 10,
+     "goc": 35
+    },
+    {
+     "ma": "B",
+     "x": 0.32,
+     "sau": 14,
+     "goc": -25
+    }
+   ],
+   "y": "Kiểu riêng cho khung dọc: người chính gần máy thấp-lớn, người kia xa cao-nhỏ, lệch cả ngang lẫn sâu (SM-031).",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 4.42
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.34
+    },
+    "co_dau_H": {
+     "A": 0.145,
+     "B": 0.104
+    },
+    "may_cach_chu_the": 10.04,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-203",
+   "ten": "50/50 đối mặt nghiêng",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "doi_dau",
+    "noi_chuyen"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.46,
+     "sau": 12,
+     "goc": 80
+    },
+    {
+     "ma": "B",
+     "x": 0.46,
+     "sau": 12,
+     "goc": -80
+    }
+   ],
+   "y": "Hai mặt nghiêng gần hẳn, cân quyền lực; dùng ngắn vì mặt lệch máy (M3).",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.57
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.46
+    },
+    "co_dau_H": {
+     "A": 0.121,
+     "B": 0.121
+    },
+    "may_cach_chu_the": 12.07,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-204",
+   "ten": "OTS qua vai trái",
+   "so_nguoi": 2,
+   "co": [
+    "can",
+    "trung"
+   ],
+   "tuong_tac": [
+    "noi_chuyen",
+    "nghe",
+    "phan_ung"
+   ],
+   "cu_ly": [
+    1.6,
+    6.5
+   ],
+   "may": {
+    "fov": 30,
+    "cao": 4.5
+   },
+   "vai": [
+    {
+     "ma": "B",
+     "x": 0.28,
+     "sau": 9,
+     "goc": -25
+    },
+    {
+     "ma": "A",
+     "x": -2.9,
+     "sau": 5,
+     "goc": 150,
+     "chu_the": false,
+     "tien_canh": true
+    }
+   ],
+   "y": "Vai/gáy A ở mép trái chiếm <= 1/3 bề ngang, mặt B ở 1/3 phải (SM-045).",
+   "so_do": {
+    "cu_ly_stud": {
+     "B-A": 4.75
+    },
+    "khoang_ngang_W": {
+     "B-A": 1.59
+    },
+    "co_dau_H": {
+     "B": 0.249,
+     "A": 0.448
+    },
+    "may_cach_chu_the": 9.01,
+    "so_chu_the": 1,
+    "loi": []
+   },
+   "che_y": true
+  },
+  {
+   "ma": "BC-205",
+   "ten": "OTS qua vai phải",
+   "so_nguoi": 2,
+   "co": [
+    "can",
+    "trung"
+   ],
+   "tuong_tac": [
+    "noi_chuyen",
+    "nghe",
+    "phan_ung"
+   ],
+   "cu_ly": [
+    1.6,
+    6.5
+   ],
+   "may": {
+    "fov": 30,
+    "cao": 4.5
+   },
+   "vai": [
+    {
+     "ma": "B",
+     "x": -0.28,
+     "sau": 9,
+     "goc": 25
+    },
+    {
+     "ma": "A",
+     "x": 2.9,
+     "sau": 5,
+     "goc": -150,
+     "chu_the": false,
+     "tien_canh": true
+    }
+   ],
+   "y": "Đối xứng BC-204, dùng cho người bên kia trục.",
+   "so_do": {
+    "cu_ly_stud": {
+     "B-A": 4.75
+    },
+    "khoang_ngang_W": {
+     "B-A": 1.59
+    },
+    "co_dau_H": {
+     "B": 0.249,
+     "A": 0.448
+    },
+    "may_cach_chu_the": 9.01,
+    "so_chu_the": 1,
+    "loi": []
+   },
+   "che_y": true
+  },
+  {
+   "ma": "BC-206",
+   "ten": "Đối đầu gần chéo",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "doi_dau",
+    "chan_duong"
+   ],
+   "cu_ly": [
+    1.6,
+    3.5
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.34,
+     "sau": 11,
+     "goc": 65
+    },
+    {
+     "ma": "B",
+     "x": 0.36,
+     "sau": 12.5,
+     "goc": -65
+    }
+   ],
+   "y": "Sát, đối diện, lệch sâu 1,5 stud để hai mặt không chồng.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.44
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.35
+    },
+    "co_dau_H": {
+     "A": 0.132,
+     "B": 0.116
+    },
+    "may_cach_chu_the": 11.03,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-207",
+   "ten": "An ủi sát vai",
+   "so_nguoi": 2,
+   "co": [
+    "trung",
+    "can"
+   ],
+   "tuong_tac": [
+    "an_ui"
+   ],
+   "cu_ly": [
+    1.2,
+    2.8
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.24,
+     "sau": 11,
+     "goc": 20
+    },
+    {
+     "ma": "B",
+     "x": 0.24,
+     "sau": 11.6,
+     "goc": -10
+    }
+   ],
+   "y": "Cự ly thân mật (~1,3 stud), cùng hướng; được sát hơn sàn 4,3 stud vì là chạm cố ý.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 1.4
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.24
+    },
+    "co_dau_H": {
+     "A": 0.132,
+     "B": 0.125
+    },
+    "may_cach_chu_the": 11.02,
+    "so_chu_the": 2,
+    "loi": []
+   },
+   "che_y": true
+  },
+  {
+   "ma": "BC-208",
+   "ten": "Đưa đồ tầm tay",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "dua_do"
+   ],
+   "cu_ly": [
+    1.6,
+    3.2
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.0
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.4,
+     "sau": 11,
+     "goc": 60
+    },
+    {
+     "ma": "B",
+     "x": 0.4,
+     "sau": 11.5,
+     "goc": -60
+    }
+   ],
+   "y": "Hai người trong tầm tay ~2 stud, vật ở dải giữa khung; máy hơi thấp để thấy tay.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.16
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.4
+    },
+    "co_dau_H": {
+     "A": 0.132,
+     "B": 0.126
+    },
+    "may_cach_chu_the": 11.05,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-209",
+   "ten": "Đi cạnh nhau",
+   "so_nguoi": 2,
+   "co": [
+    "trung",
+    "toan"
+   ],
+   "tuong_tac": [
+    "di_canh",
+    "di"
+   ],
+   "cu_ly": [
+    1.6,
+    3.5
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.26,
+     "sau": 13,
+     "goc": 35
+    },
+    {
+     "ma": "B",
+     "x": 0.3,
+     "sau": 14.5,
+     "goc": 35
+    }
+   ],
+   "y": "Song song, máy chéo phía trước, chừa đường đi; người sau lệch sâu 1,5 stud.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.34
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.28
+    },
+    "co_dau_H": {
+     "A": 0.111,
+     "B": 0.1
+    },
+    "may_cach_chu_the": 13.02,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-210",
+   "ten": "Nhìn theo (lưng tiền cảnh)",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "nhin_theo",
+    "phan_ung"
+   ],
+   "cu_ly": [
+    1.6,
+    9
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.4
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": 0.3,
+     "sau": 15,
+     "goc": -15
+    },
+    {
+     "ma": "B",
+     "x": -0.55,
+     "sau": 8,
+     "goc": 140,
+     "chu_the": false
+    }
+   ],
+   "y": "Người được nhìn ở hậu cảnh mặt hướng máy; người nhìn 3/4 lưng ở tiền cảnh, không che mặt người kia.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 7.3
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.425
+    },
+    "co_dau_H": {
+     "A": 0.097,
+     "B": 0.181
+    },
+    "may_cach_chu_the": 15.04,
+    "so_chu_the": 1,
+    "loi": []
+   },
+   "che_y": true
+  },
+  {
+   "ma": "BC-211",
+   "ten": "Chặn đường chéo 45°",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "chan_duong",
+    "doi_dau"
+   ],
+   "cu_ly": [
+    1.6,
+    4
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.36,
+     "sau": 13,
+     "goc": 55
+    },
+    {
+     "ma": "B",
+     "x": 0.38,
+     "sau": 11,
+     "goc": -60
+    }
+   ],
+   "y": "Người chặn gần máy hơn nhưng lệch ngang; máy không bao giờ đứng dọc đường nối hai người (lỗi shot 62, 73 tập Cây).",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.87
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.37
+    },
+    "co_dau_H": {
+     "A": 0.111,
+     "B": 0.132
+    },
+    "may_cach_chu_the": 13.05,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-212",
+   "ten": "Lớn–nhỏ quyền lực",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "quyen_luc"
+   ],
+   "cu_ly": [
+    1.6,
+    8
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 3.4,
+    "ngam_y": 4.2
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.3,
+     "sau": 9,
+     "goc": 40
+    },
+    {
+     "ma": "B",
+     "x": 0.5,
+     "sau": 15,
+     "goc": -30
+    }
+   ],
+   "y": "Người mạnh tiền cảnh to, máy thấp nhìn lên; người yếu xa, nhỏ.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 6.45
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.399
+    },
+    "co_dau_H": {
+     "A": 0.159,
+     "B": 0.096
+    },
+    "may_cach_chu_the": 9.07,
+    "so_chu_the": 2,
+    "loi": []
+   },
+   "che_y": true
+  },
+  {
+   "ma": "BC-213",
+   "ten": "Quay lưng bỏ đi",
+   "so_nguoi": 2,
+   "co": [
+    "toan",
+    "trung"
+   ],
+   "tuong_tac": [
+    "chia_tay"
+   ],
+   "cu_ly": [
+    1.6,
+    14
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.6
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.3,
+     "sau": 12,
+     "goc": 30
+    },
+    {
+     "ma": "B",
+     "x": 0.35,
+     "sau": 22,
+     "goc": 170,
+     "chu_the": false
+    }
+   ],
+   "y": "Người ở lại gần máy thấy mặt, người đi xa quay lưng; khoảng sâu lớn kể sự xa cách.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 10.34
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.325
+    },
+    "co_dau_H": {
+     "A": 0.121,
+     "B": 0.066
+    },
+    "may_cach_chu_the": 12.03,
+    "so_chu_the": 1,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-214",
+   "ten": "Một ngồi một đứng",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "ngoi"
+   ],
+   "cu_ly": [
+    1.6,
+    4
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 3.8
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.26,
+     "sau": 11,
+     "goc": 30,
+     "cao": 2.6
+    },
+    {
+     "ma": "B",
+     "x": 0.34,
+     "sau": 12.5,
+     "goc": -35
+    }
+   ],
+   "y": "Hai đầu ở hai độ cao, tạo đường chéo trong khung dọc.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.23
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.3
+    },
+    "co_dau_H": {
+     "A": 0.132,
+     "B": 0.116
+    },
+    "may_cach_chu_the": 11.09,
+    "so_chu_the": 2,
+    "loi": [
+     "BC6_dai_chu"
+    ]
+   },
+   "chap_nhan": [
+    "BC6_dai_chu"
+   ]
+  },
+  {
+   "ma": "BC-301",
+   "ten": "Tam giác thấp ba người",
+   "so_nguoi": 3,
+   "co": [
+    "trung",
+    "toan"
+   ],
+   "tuong_tac": [
+    "mac_dinh",
+    "noi_chuyen"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.2
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": 0,
+     "sau": 13,
+     "goc": 0
+    },
+    {
+     "ma": "B",
+     "x": -0.55,
+     "sau": 15,
+     "goc": 30
+    },
+    {
+     "ma": "C",
+     "x": 0.55,
+     "sau": 15.5,
+     "goc": -30
+    }
+   ],
+   "y": "SM-046: chủ thể giữa gần máy, hai người hai bên lùi sâu, ba đầu ba độ cao, lệch ngang ~1,5 đầu.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.77,
+     "A-C": 3.19,
+     "B-C": 3.94
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.275,
+     "A-C": 0.275,
+     "B-C": 0.55
+    },
+    "co_dau_H": {
+     "A": 0.111,
+     "B": 0.097,
+     "C": 0.093
+    },
+    "may_cach_chu_the": 13.0,
+    "so_chu_the": 3,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-302",
+   "ten": "Hàng chéo sâu",
+   "so_nguoi": 3,
+   "co": [
+    "toan",
+    "trung"
+   ],
+   "tuong_tac": [
+    "di",
+    "di_canh"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.6
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.35,
+     "sau": 14,
+     "goc": 30
+    },
+    {
+     "ma": "B",
+     "x": 0.1,
+     "sau": 18,
+     "goc": 30
+    },
+    {
+     "ma": "C",
+     "x": 0.5,
+     "sau": 22,
+     "goc": 30
+    }
+   ],
+   "y": "Đường chéo từ gần-trái tới xa-phải, dẫn mắt theo chiều sâu khung dọc.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 4.29,
+     "A-C": 8.82,
+     "B-C": 4.54
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.225,
+     "A-C": 0.425,
+     "B-C": 0.2
+    },
+    "co_dau_H": {
+     "A": 0.103,
+     "B": 0.081,
+     "C": 0.066
+    },
+    "may_cach_chu_the": 14.05,
+    "so_chu_the": 3,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-303",
+   "ten": "Hai người nói, một người nghe",
+   "so_nguoi": 3,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "noi_chuyen",
+    "nghe"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.52,
+     "sau": 11,
+     "goc": 60
+    },
+    {
+     "ma": "B",
+     "x": 0.52,
+     "sau": 11.5,
+     "goc": -60
+    },
+    {
+     "ma": "C",
+     "x": 0.0,
+     "sau": 18,
+     "goc": 0
+    }
+   ],
+   "y": "Người nghe ở đỉnh tam giác phía sau, lọt khe giữa hai người (thân bị hai người trước che là đúng ý).",
+   "chap_nhan": [
+    "BC1b_che_than"
+   ],
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.77,
+     "A-C": 7.13,
+     "B-C": 6.65
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.52,
+     "A-C": 0.26,
+     "B-C": 0.26
+    },
+    "co_dau_H": {
+     "A": 0.132,
+     "B": 0.126,
+     "C": 0.081
+    },
+    "may_cach_chu_the": 11.08,
+    "so_chu_the": 3,
+    "loi": [
+     "BC1b_che_than"
+    ]
+   }
+  },
+  {
+   "ma": "BC-304",
+   "ten": "Vây quanh một người",
+   "so_nguoi": 4,
+   "co": [
+    "toan"
+   ],
+   "tuong_tac": [
+    "vay",
+    "quyen_luc"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 5.0
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": 0,
+     "sau": 18,
+     "goc": 0
+    },
+    {
+     "ma": "B",
+     "x": -0.6,
+     "sau": 14,
+     "goc": 130,
+     "chu_the": false
+    },
+    {
+     "ma": "C",
+     "x": 0.6,
+     "sau": 14,
+     "goc": -130,
+     "chu_the": false
+    },
+    {
+     "ma": "D",
+     "x": 0.35,
+     "sau": 22,
+     "goc": -150,
+     "chu_the": false
+    }
+   ],
+   "y": "Hai người lưng/3/4 ở hai mép tiền cảnh làm khung, người bị vây giữa mặt hướng máy.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 4.45,
+     "A-C": 4.45,
+     "A-D": 4.38,
+     "B-C": 3.91,
+     "B-D": 8.84,
+     "C-D": 8.0
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.3,
+     "A-C": 0.3,
+     "A-D": 0.175,
+     "B-C": 0.599,
+     "B-D": 0.475,
+     "C-D": 0.125
+    },
+    "co_dau_H": {
+     "A": 0.08,
+     "B": 0.103,
+     "C": 0.103,
+     "D": 0.066
+    },
+    "may_cach_chu_the": 18.01,
+    "so_chu_the": 1,
+    "loi": []
+   },
+   "che_y": true
+  },
+  {
+   "ma": "BC-305",
+   "ten": "Chủ thể tiền cảnh, hai người nền",
+   "so_nguoi": 3,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "cam_xuc",
+    "mac_dinh"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.3
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": 0.1,
+     "sau": 10,
+     "goc": 10
+    },
+    {
+     "ma": "B",
+     "x": -0.5,
+     "sau": 20,
+     "goc": 20,
+     "chu_the": false
+    },
+    {
+     "ma": "C",
+     "x": 0.55,
+     "sau": 21,
+     "goc": -20,
+     "chu_the": false
+    }
+   ],
+   "y": "Một người cảm xúc gần máy, người nền nhỏ ở hai bên, không chồng đầu.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 10.32,
+     "A-C": 11.27,
+     "B-C": 5.12
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.3,
+     "A-C": 0.225,
+     "B-C": 0.525
+    },
+    "co_dau_H": {
+     "A": 0.145,
+     "B": 0.072,
+     "C": 0.069
+    },
+    "may_cach_chu_the": 10.0,
+    "so_chu_the": 1,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-306",
+   "ten": "Đám đông nền rộng",
+   "so_nguoi": 5,
+   "co": [
+    "rong"
+   ],
+   "tuong_tac": [
+    "dam_dong",
+    "gioi_thieu"
+   ],
+   "may": {
+    "fov": 65,
+    "cao": 7.0,
+    "ngam_y": 3.5
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": 0,
+     "sau": 25,
+     "goc": 10
+    },
+    {
+     "ma": "B",
+     "x": -0.5,
+     "sau": 30,
+     "goc": 30,
+     "chu_the": false
+    },
+    {
+     "ma": "C",
+     "x": 0.45,
+     "sau": 33,
+     "goc": -20,
+     "chu_the": false
+    },
+    {
+     "ma": "D",
+     "x": -0.15,
+     "sau": 38,
+     "goc": 90,
+     "chu_the": false
+    },
+    {
+     "ma": "E",
+     "x": 0.7,
+     "sau": 28,
+     "goc": -60,
+     "chu_the": false
+    }
+   ],
+   "y": "Chủ thể gần trục giữa, đám đông rải lệch sâu và lệch ngang.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 7.34,
+     "A-C": 9.61,
+     "A-D": 13.16,
+     "A-E": 7.64,
+     "B-C": 11.11,
+     "B-D": 8.67,
+     "B-E": 12.56,
+     "C-D": 8.9,
+     "C-E": 5.28,
+     "D-E": 13.5
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.249,
+     "A-C": 0.225,
+     "A-D": 0.075,
+     "A-E": 0.349,
+     "B-C": 0.474,
+     "B-D": 0.174,
+     "B-E": 0.598,
+     "C-D": 0.3,
+     "C-E": 0.124,
+     "D-E": 0.424
+    },
+    "co_dau_H": {
+     "A": 0.037,
+     "B": 0.031,
+     "C": 0.028,
+     "D": 0.025,
+     "E": 0.033
+    },
+    "may_cach_chu_the": 25.14,
+    "so_chu_the": 1,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-106",
+   "ten": "Góc nhìn nhân vật (POV, tay ở đáy)",
+   "so_nguoi": 1,
+   "co": [
+    "can"
+   ],
+   "tuong_tac": [
+    "dua_do",
+    "pov"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 4.35,
+    "ngam_y": 4.0
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": 0,
+     "sau": 5,
+     "goc": 0
+    }
+   ],
+   "y": "Máy ở mắt nhân vật nhìn; vai kia nhìn thẳng máy; tay của nhân vật nhìn (vai POV) ở đáy khung. Rô chưa dùng.",
+   "so_do": {
+    "cu_ly_stud": {},
+    "khoang_ngang_W": {},
+    "co_dau_H": {
+     "A": 0.291
+    },
+    "may_cach_chu_the": 5.0,
+    "so_chu_the": 1,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-215",
+   "ten": "Hai người toàn cạnh nhau (kiểu Rô)",
+   "so_nguoi": 2,
+   "co": [
+    "toan"
+   ],
+   "tuong_tac": [
+    "mac_dinh",
+    "di_canh",
+    "gioi_thieu"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 3.4,
+    "ngam_y": 2.8
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.36,
+     "sau": 10,
+     "goc": 35
+    },
+    {
+     "ma": "B",
+     "x": 0.36,
+     "sau": 10.5,
+     "goc": -35
+    }
+   ],
+   "cu_ly": [
+    1.6,
+    6
+   ],
+   "y": "Cỡ toàn: hai người cùng tầng, quay vào nhau 35°; Rô dùng nhiều ở cảnh rộng (R7/R8).",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 1.79
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.363
+    },
+    "co_dau_H": {
+     "A": 0.147,
+     "B": 0.14
+    },
+    "may_cach_chu_the": 10.08,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  },
+  {
+   "ma": "BC-216",
+   "ten": "Khung trong khung: hai người ở cửa",
+   "so_nguoi": 2,
+   "co": [
+    "trung"
+   ],
+   "tuong_tac": [
+    "cho",
+    "chia_tay",
+    "rinh"
+   ],
+   "may": {
+    "fov": 45,
+    "cao": 3.8,
+    "ngam_y": 3.4
+   },
+   "vai": [
+    {
+     "ma": "A",
+     "x": -0.24,
+     "sau": 8,
+     "goc": 50
+    },
+    {
+     "ma": "B",
+     "x": 0.3,
+     "sau": 10,
+     "goc": -50
+    }
+   ],
+   "cu_ly": [
+    1.6,
+    5
+   ],
+   "khung_phu": "cua",
+   "y": "Máy đứng ngoài cửa/cửa sổ, viền cửa làm khung phụ; cần vật khung (cửa) trong cảnh. Rô chưa dùng.",
+   "so_do": {
+    "cu_ly_stud": {
+     "A-B": 2.31
+    },
+    "khoang_ngang_W": {
+     "A-B": 0.271
+    },
+    "co_dau_H": {
+     "A": 0.183,
+     "B": 0.146
+    },
+    "may_cach_chu_the": 8.03,
+    "so_chu_the": 2,
+    "loi": []
+   }
+  }
+ ],
+ "truc": {
+  "ghi": "Đề xuất vượt Rô (I.1.2.t 05/12, logs/bo_cuc_916/hoi_dong/VUOT_RO.md): mỗi shot = cỡ × quan hệ (mẫu BC) × góc × chuyển động. Máy chọn theo nhịp cảm xúc; kiểm cả tập ở kiem_bo_cuc --ca-tap.",
+  "co": {
+   "C1": {
+    "ten": "Toàn cảnh rộng (ELS)",
+    "co": "rong",
+    "dau_H": [
+     0,
+     3
+    ],
+    "dich": 5
+   },
+   "C2": {
+    "ten": "Toàn (LS)",
+    "co": "toan",
+    "dau_H": [
+     6,
+     9
+    ],
+    "dich": 12
+   },
+   "C3": {
+    "ten": "Trung toàn (gối)",
+    "co": "toan",
+    "dau_H": [
+     10,
+     13
+    ],
+    "dich": 10
+   },
+   "C4": {
+    "ten": "Trung (eo)",
+    "co": "trung",
+    "dau_H": [
+     13,
+     18
+    ],
+    "dich": 18
+   },
+   "C5": {
+    "ten": "Trung cận (ngực)",
+    "co": "trung",
+    "dau_H": [
+     18,
+     25
+    ],
+    "dich": 20
+   },
+   "C6": {
+    "ten": "Cận (CU)",
+    "co": "can",
+    "dau_H": [
+     28,
+     38
+    ],
+    "dich": 15
+   },
+   "C7": {
+    "ten": "Cận lớn (BCU)",
+    "co": "dac_ta",
+    "dau_H": [
+     45,
+     60
+    ],
+    "dich": 5
+   },
+   "C8": {
+    "ten": "Đặc tả (ECU, mắt/tay/đồ vật)",
+    "co": "dac_ta",
+    "dau_H": null,
+    "dich": 15
+   }
+  },
+  "thu_tu_co": [
+   "rong",
+   "toan",
+   "trung",
+   "can",
+   "dac_ta"
+  ],
+  "goc": {
+   "G1": {
+    "ten": "Ngang tầm mắt",
+    "cao_may": "tầm mắt ±0,5",
+    "co_vi": "front-medium",
+    "dung": "mặc định"
+   },
+   "G2": {
+    "ten": "Cao nhìn xuống",
+    "cao_may": "+3..+6 trên đầu",
+    "co_vi": "top-wide",
+    "dung": "yếu, nhỏ bé"
+   },
+   "G3": {
+    "ten": "Thẳng từ trên xuống",
+    "cao_may": "+8 trở lên, nhìn đứng",
+    "co_vi": "bird-eye",
+    "dung": "bản đồ, người nằm, đồ trên bàn"
+   },
+   "G4": {
+    "ten": "Thấp ngước lên",
+    "cao_may": "0,5..1,5 trên sàn",
+    "co_vi": "low-angle",
+    "dung": "mạnh, đe doạ"
+   },
+   "G5": {
+    "ten": "Tầm mắt trẻ (thấp)",
+    "cao_may": "2..2,8",
+    "co_vi": "low-wide",
+    "dung": "thế giới trẻ con"
+   },
+   "NG": {
+    "ten": "Nghiêng (dutch)",
+    "co_vi": "dutch",
+    "dung": "hoảng, sai lệch"
+   }
+  },
+  "chuyen_dong": {
+   "tinh": "static_shot",
+   "day_vao": "dolly_in",
+   "keo_ra": "pull_away",
+   "lia_doc_len": "tilt_up",
+   "lia_doc_xuong": "tilt_down",
+   "bam_theo": "follow_tracking",
+   "vong_quanh": "arc",
+   "lia_gat": "whip_pan",
+   "zoom_giat": "crash_zoom",
+   "rung": "handheld_shot",
+   "vong_180": "orbit_180"
+  },
+  "nhip_s": {
+   "cang": [
+    0.8,
+    1.5
+   ],
+   "thuong": [
+    1.5,
+    2.5
+   ],
+   "cam_xuc": [
+    3,
+    5
+   ]
+  },
+  "ro_ti_le_nguoi": {
+   "1": 48,
+   "2": 21,
+   "3+": 11,
+   "0": 20
+  },
+  "the_b": {
+   "B01": "BC-104",
+   "B02": "BC-101",
+   "B03": "BC-102",
+   "B04": "BC-215",
+   "B05": "BC-202",
+   "B06": "BC-205",
+   "B07": "BC-207",
+   "B08": "BC-214",
+   "B09": "BC-212",
+   "B10": "BC-106",
+   "B11": "BC-301",
+   "B12": "BC-306",
+   "B13": "BC-304",
+   "B14": "BC-216"
+  }
+ }
+}

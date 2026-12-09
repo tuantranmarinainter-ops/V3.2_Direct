@@ -1,0 +1,64 @@
+{
+ "sinh_boi": "../tools/v32/kiem/kiem_b4.py",
+ "muc": [
+  {
+   "ten": "thuộc tính Lighting + hậu kỳ so preset A của prompt (Exposure so mức đã dò)",
+   "do": {
+    "so_khoa": 21,
+    "sai": []
+   },
+   "nguong": "sai = []",
+   "dat": true
+  },
+  {
+   "ten": "độ cao mặt trời preset A (độ)",
+   "do": 23.3,
+   "nguong": "22–28",
+   "dat": true
+  },
+  {
+   "ten": "LightingStyle",
+   "do": "Realistic",
+   "nguong": "Realistic (bản cũ: Technology = Future)",
+   "dat": true
+  },
+  {
+   "ten": "độ sáng 4 góc preset A (PIL kênh L, trung bình)",
+   "do": {
+    "tb": 106.8,
+    "tung_goc": [
+     108.9,
+     109.4,
+     86.8,
+     122.2
+    ]
+   },
+   "nguong": "95–125 (4 góc)",
+   "dat": true
+  },
+  {
+   "ten": "preset B thấp hơn A",
+   "do": 7.7,
+   "nguong": "5–15",
+   "dat": true
+  },
+  {
+   "ten": "L9: shot chỉnh sáng riêng",
+   "do": "không có b4/dieu_chinh.json (0 shot chỉnh riêng)",
+   "nguong": "<= 20%",
+   "dat": true
+  },
+  {
+   "ten": "B4.902 nháy sáng ở chỗ cắt trên video nháp (đỉnh 1–2 khung, 0–255)",
+   "do": {
+    "max": 4.5,
+    "tren_20": {}
+   },
+   "nguong": "<= 20 (ngưỡng tạm)",
+   "dat": true
+  }
+ ],
+ "nguon_do": {
+  "b4/do/do_anh_sang_A.json": "có"
+ }
+}

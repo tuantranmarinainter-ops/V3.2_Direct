@@ -1,0 +1,8 @@
+{
+ "b2": 0,
+ "b3": 1,
+ "b5": 0,
+ "km": 1,
+ "km_cfg_muon": "tap_rua_xe_c7_14_gon/km/cfg_km.json",
+ "km_khong_cfg": 2
+}

@@ -1,0 +1,132 @@
+# MẪU nguồn Phân vai (khâu 3.1, khuôn chung). Chép về <tập>/nguon/phan_vai.txt rồi viết lại cho tập.
+# Chạy: python -I -X utf8 -B tools/phim/phan_vai.py --tap <tập> rồi tools/phim/phan_vai_the.py --tap <tập> (cùng tiền tố; thoát 1 = còn LỖI).
+#   Ra tap/nguon/{truyen.json, canh.json, dien.txt, phan_vai_day.json}: file sinh, không sửa tay. Cần thêm nguon/phan_vai_tay.txt, nguon/mat_bang.txt,
+#   nguon/cam_xuc.txt, nguon/dong_tac.txt (mặt và động tác đọc thẳng từ đó, không chép lại), nguon/ho_so.json.
+# Luật: md 04 mục 3 (dàn vai), 6 (chỗ đứng), 11 (cú pháp canh/dien); md 03 mục 4–5 (phân cảnh, phân vai theo câu).
+# Đầu file: GIAY n (tổng giây ước) · DOAN a-b c-d (các đoạn câu để duyệt) · "= MÃ | tên gọi trong lời" cho mọi vai và mọi khối có tên trong lời
+#   · "N câu VAI" = vai nhép miệng nói lời của câu đó (câu thoại thành tiếng).
+# Mỗi câu một khối, cách nhau một dòng trống:
+#   C câu NƠI giờ                (NƠI = mã @ trong mat_bang.txt; giờ có chữ khớp dòng S của mat_bang: sáng, chiều, đêm…)
+#   H: cụm lời = hình chứng minh; …   (từ đỏ của câu phải có trong H)
+#   P: đạo cụ trong khung (tên khối viết HOA như mat_bang)   A: âm   C: nối cảnh   T: trạng thái trước → sau   R: từ đỏ = đỉnh hình
+#   S ["neo"] cỡ chủ_thể góc cao chuyển | lý do     (cỡ dac_ta|can|trung|rong; chủ thể MÃ, A+B, vat:KHỐI; góc ±độ; cao −1..2; chuyển dung|day|keo|lia|theo)
+#   V VAI mốc[>mốc] | @nhìn; "chữ" @nhìn | ý đồ diễn   (mốc = dòng M của mat_bang; có ">" thì động tác câu đó phải có đi)
+#   G VAI từ_đóng               (tuỳ chọn, ô giu) từ đóng của nhịp giữ khi chạy `phan_vai.py --tho` (khâu 2.1 chia_shot, trước dải 3): dung|ngoi|cam|nam|di. Không ghi thì máy suy từ dòng V (đi, nằm, ngồi), không có thì dung.
+# Shot 0,6–3,5 giây (khoảng 4 chữ trở lên). Vai không có mặt ở câu thì không có dòng V.
+# SỐ DÒNG S MỖI CÂU (md 05 SM-130, SM-136, SM-137, SM-084; chốt 07/12/2026, hội đồng ép nhịp): số dòng S của câu = ⌈giây câu / 1,7⌉, tối thiểu 1
+#   (câu dưới 1,7 s được 1 shot; câu 4 s = 3 shot; câu 5,2 s = 4 shot). KHÔNG còn "2 shot mỗi câu". Giây câu = số từ / 4,9 (giờ ước) hoặc giờ giọng thật.
+#   Mỗi shot 0,6–3,5 s (shot > 3,5 s phải có "tĩnh:" ở lý do). Đoạn dưới 60 s: trung vị ≤ 1,65 s, ≥ 33 shot/phút, ≤ 1 shot > 3 s (cổng `nhip_doan` ở animatic).
+#   Các cú cắt giữa câu đặt vào chữ neo (từ đỏ, động từ hành động, danh từ vật). Thiếu shot là LỖI NẶNG (`SO_SHOT`).
+#   Ví dụ dưới: 27 giây / 8 câu → 22 shot, mỗi câu 2–3 dòng S (câu ~4 s = 3 S, câu ~3 s = 2 S), trung bình ~1,2–1,6 s/shot.
+# --- VÍ DỤ (tập thử chung thu_chung_01, 8 câu). Xoá hết phần dưới, viết cho tập của bạn. ---
+GIAY 27
+DOAN 1-4 5-8
+= TOI | Tôi
+= ONG | ông
+= CO_RAU | cô bán rau
+= CHUM_BONG | chùm bóng
+= SAO_TRE | cây sào tre
+= BONG_DO | trái bóng đỏ
+= LEU | lều
+= RAU | sạp rau
+N 5 CO_RAU
+N 7 ONG
+
+C 1 CHO sáng
+H: ông nội = ông đứng cạnh cây sào tre; bán bóng bay = chùm bóng nhiều màu buộc trên ngọn sào; cổng chợ = hàng cột gỗ phía sau lưng ông; cao hơn cả mái lều = ngọn sào vượt khỏi mái tranh
+P: SAO_TRE dựng cạnh ông, CHUM_BONG buộc trên ngọn sào, LEU phía sau, không ai khác trong khung
+A: tiếng chợ ồn nhỏ, dây bóng cọ vào nhau kẽo kẹt
+C: mở phim, cắt vào cận chùm bóng
+T: chợ sớm vắng → chùm bóng đung đưa trên sào
+R: bán bóng bay = chùm bóng đủ màu đung đưa
+S dac_ta vat:CHUM_BONG 0 0 day | mở phim bằng chính chùm bóng
+S "bóng bay" trung ONG 10 0 dung | ông cạnh cây sào, chùm bóng trên ngọn
+S "cổng chợ" rong ONG 10 1 dung | ông nhỏ dưới chùm bóng cao
+V ONG leu | @CHUM_BONG; "cổng chợ" @LEU | Đứng bán quen tay, ngước nhìn chùm bóng như nhìn thứ quý nhất của mình.
+
+C 2 CHO sáng
+H: sáng nào = nắng sớm xiên qua mái lều; xin ông cầm sào = bé đứng sát cây sào, chắp tay ngước lên; cười = ông cười hiền nhìn xuống; lắc đầu = ông lắc nhẹ, tay vẫn nắm sào
+P: SAO_TRE trong tay ông, CHUM_BONG trên ngọn, bé tay không, LEU phía sau
+A: tiếng chợ nhỏ, tiếng bé nài nỉ khe khẽ, dây bóng kẽo kẹt
+C: cắt thẳng, cùng nơi
+T: bé xin → ông cười → ông lắc đầu, sào vẫn ở tay ông
+R: lắc đầu = cái lắc đầu chậm của ông
+S trung TOI 15 0 dung | bé ngước xin ông
+S "ông chỉ" trung ONG -15 0 dung | ông cười rồi lắc đầu
+V ONG leu | @TOI; "lắc đầu" @CHUM_BONG | Thương cháu nhưng sợ sào kéo ngã cháu, nên cười mà không buông tay.
+V TOI sao_t | @ONG; "lắc đầu" @SAO_TRE | Xin bằng cả người, bị từ chối thì tủi, vẫn đứng sát cây sào.
+
+C 3 CHO sáng
+H: ông đi mua ổ bánh mì = chỗ ông đứng đã trống; lén = bé nhón chân, liếc quanh; ôm cây sào = hai tay bé ôm cây tre lệch; giữa sân chợ = bé ra giữa khoảng trống, chùm bóng lắc lư
+P: SAO_TRE trong hai tay bé, CHUM_BONG lắc trên ngọn, LEU trống không ông
+A: tiếng chợ ồn, tiếng chân nhón, dây bóng kẽo kẹt mạnh dần
+C: cắt thẳng, cùng nơi, bé bước vào khung
+T: lều vắng ông → bé ôm sào ra sân, bóng lắc lư
+R: lén = bé liếc về lều ông
+S can TOI 15 0 dung | bé liếc quanh, lén lấy sào
+S "ôm cây sào" dac_ta vat:SAO_TRE 0 0 dung | hai tay bé ôm cây tre lệch
+S "ra giữa" trung TOI 20 1 theo | bé ôm sào đi ra sân chợ
+V TOI sao_t>san | @LEU; "ra giữa" @SAO_TRE | Lén mà vẫn mong được thử, bước nhón lệch người vì cây sào quá nặng.
+
+C 4 CHO sáng
+H: gió thổi = lá và vải bạt phấp phới; dây tuột = sợi dây trượt khỏi bàn tay bé; bóng bay vút = chùm bóng bay thẳng lên khỏi khung; trời = khoảng trời trống sau chùm bóng
+P: CHUM_BONG rời khỏi tay bé, dây dài buông rơi, SAO_TRE nghiêng đổ, không ai khác trong khung
+A: gió ù ù, tiếng dây xoẹt khỏi tay, bóng bay xa dần
+C: cắt thẳng, cùng nơi
+T: bé ôm sào → dây tuột → chùm bóng bay mất
+R: vút lên trời = chùm bóng ra khỏi khung hình
+S can TOI 15 0 dung | mặt bé lúc dây tuột
+S "cả chùm" dac_ta vat:CHUM_BONG 0 0 day | dây tuột, chùm bóng rời tay
+S "vút lên trời" rong TOI 5 1 dung | bé nhỏ giữa sân, bóng bay mất
+V TOI san | @CHUM_BONG; "vút lên trời" @TROI | Bất lực đứng nhìn, hai tay còn giơ lên như muốn níu lại.
+
+C 5 CHO sáng
+H: cô bán rau nhìn lên = cô đứng sau sạp rau, mặt ngước; nhìn tôi = cô quay sang bé; lắc đầu = cô lắc đầu từ tốn; của ông = bó rau muống trên tay cô là dấu cô đứng ở chợ
+P: sạp RAU của cô, bó rau muống trên tay phải cô, bé đứng xa giữa sân tay không
+A: tiếng chợ lắng xuống, giọng cô thẳng và không giận
+C: cắt thẳng, cùng nơi
+T: bóng bay mất → cô nói thẳng → bé quê đỏ mặt
+R: cả ngày bán = câu nói nặng nhất của cả truyện
+S can CO_RAU 15 0 dung | cô nhìn lên rồi nhìn bé
+S "lắc đầu" can CO_RAU 15 0 dung | cô lắc đầu nói thẳng
+S "Cả ngày" can TOI -15 0 dung | bé nghe câu nói thẳng
+V CO_RAU rau | @TROI; "nhìn tôi" @TOI | Nói đúng điều đang thấy, không trách nhưng cũng không dỗ dành bé.
+V TOI san | @CO_RAU; "Cả ngày" @SAN_CHO | Quê đỏ mặt, hiểu mình đã làm mất cả buổi bán của ông.
+
+C 6 CHO chiều
+H: ông về tới = bóng ông kéo dài từ cổng vào; sào trống trơn = cây sào tre chỉ còn dây đứt; đứng lặng = ông đứng yên nhìn ngọn sào; hồi lâu = bé cúi mặt đứng sau lưng ông
+P: SAO_TRE nằm nghiêng trên đất, sợi dây đứt buông rơi, ông tay không, bé tay không
+A: tiếng chợ thưa dần, bước chân ông chậm lại rồi dừng
+C: cắt chiều, ông bước vào khung
+T: ông vắng mặt → ông về thấy sào trống → cả hai đứng lặng
+R: đứng lặng = ông đứng yên nhìn ngọn sào trống
+S can ONG 15 0 dung | ông bước vào, thấy sào trống
+S "ông đứng lặng" trung TOI -15 0 dung | bé cúi mặt chờ ông lên tiếng
+V ONG cong>san_o | @SAO_TRE; "ông đứng lặng" @SAO_TRE | Buồn nhưng nuốt vào trong, im lặng còn nặng hơn một câu trách.
+V TOI san | @ONG; "một hồi" @SAN_CHO | Chờ tiếng la mà không có, càng không biết phải nói gì với ông.
+
+C 7 CHO chiều
+H: ông ngồi xuống = ông hạ thấp người ngang tầm bé; chỉ lên trời = bàn tay ông chỉ lên khoảng trời trống; cả chợ ngước lên = người trong chợ nhìn lên, chấm nhỏ cuối khung; bóng của ông = một chấm màu xa trên trời
+P: không đạo cụ, SAO_TRE nằm trên đất, chấm bóng xa trên trời
+A: giọng ông trầm ấm, tiếng chợ xa, gió nhẹ
+C: cắt thẳng, cùng nơi
+T: im lặng → ông ngồi xuống chỉ trời → bé ngẩng nhìn
+R: cả chợ đang ngước lên = ông chỉ tay lên trời
+S trung ONG 15 0 dung | ông ngồi xuống cạnh bé
+S "chỉ lên trời" trung TOI -15 0 dung | bé ngước theo tay ông
+S "cả chợ" rong ONG 10 1 lia | ông và bé ngồi nhỏ giữa chợ, ngước lên
+V ONG san_o | @TOI; "chỉ lên trời" @TROI | Dỗ cháu bằng cách chỉ cho cháu thấy cả chợ đang ngước nhìn.
+V TOI san | @ONG; "chỉ lên trời" @TROI | Từ cúi mặt chuyển sang ngước nhìn, bắt đầu hiểu lời ông.
+
+C 8 CHO chiều
+H: ông buộc lại một trái bóng đỏ = ông thắt sợi dây vào trái bóng nhỏ; duy nhất = trái bóng đỏ một mình trên sào; đặt sợi dây vào tay = ông nâng bàn tay bé nắm lấy dây; chiều đó = nắng cam xiên dài
+P: SAO_TRE dựng lại, một BONG_DO duy nhất buộc dây, sợi dây trong tay bé
+A: tiếng gió nhẹ, sợi dây khẽ kêu, tiếng chợ chiều
+C: cắt thẳng, cùng nơi
+T: sào trống → trái bóng đỏ được buộc → dây trao vào tay bé
+R: đặt sợi dây = ông đặt dây vào tay bé
+S can ONG 15 0 dung | ông thắt dây cho trái bóng đỏ
+S "trái bóng đỏ" dac_ta vat:BONG_DO 0 0 dung | một trái bóng đỏ duy nhất
+S "đặt sợi dây" dac_ta TOI 0 0 day | bàn tay bé nắm lấy sợi dây
+V ONG san_o | @BONG_DO; "đặt sợi dây" @TOI | Tin cháu thêm một lần, đặt dây vào tay cháu và giữ bàn tay đó một nhịp.
+V TOI san | @BONG_DO; "đặt sợi dây" @ONG | Vừa mừng vừa run, nắm dây thật chặt như không dám thở.

@@ -1,0 +1,66 @@
+{
+ "muc": [
+  {
+   "ten": "thuộc tính Lighting + hậu kỳ (b4/anh/tho/thuoc_tinh.json, tập cũ: cờ đúng/sai, không có số để so preset A)",
+   "do": {
+    "sai": [
+     "Bloom",
+     "LightingStyle",
+     "SunRays"
+    ]
+   },
+   "nguong": "sai = []",
+   "dat": false
+  },
+  {
+   "ten": "độ cao mặt trời preset A (độ)",
+   "do": null,
+   "nguong": "22–28",
+   "dat": false,
+   "thieu": "thiếu b4/do/do_anh_sang_A.json (xuất bằng tools/v32/kiem/do_anh_sang.luau)"
+  },
+  {
+   "ten": "LightingStyle (cờ tập cũ)",
+   "do": false,
+   "nguong": "Realistic",
+   "dat": false
+  },
+  {
+   "ten": "độ sáng 4 góc preset A (PIL kênh L, trung bình)",
+   "do": {
+    "tb": 110.0,
+    "tung_goc": [
+     110.0,
+     110.0,
+     110.0,
+     110.0
+    ]
+   },
+   "nguong": "95–125 (4 góc)",
+   "dat": true
+  },
+  {
+   "ten": "preset B thấp hơn A",
+   "do": 6.0,
+   "nguong": "5–15",
+   "dat": true
+  },
+  {
+   "ten": "L9: shot chỉnh sáng riêng",
+   "do": "không có b4/dieu_chinh.json (0 shot chỉnh riêng)",
+   "nguong": "<= 20%",
+   "dat": true
+  },
+  {
+   "ten": "B4.902 nháy sáng ở chỗ cắt trên video nháp",
+   "do": null,
+   "nguong": "<= 20",
+   "dat": false,
+   "thieu": "thiếu km/video_nhap.mp4 (xuất bằng quay nháp KM)"
+  }
+ ],
+ "nguon_do": {
+  "b4/anh/tho/thuoc_tinh.json": "có",
+  "b4/anh/tho/hop.json": "có"
+ }
+}

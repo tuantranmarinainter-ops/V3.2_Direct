@@ -1,0 +1,271 @@
+{
+ "_ghi_chu": "MẪU nguồn Đạo cụ (khâu 2.3, khuôn chung). Chép về <tập>/nguon/dao_cu.json rồi viết lại cho tập. Ví dụ dưới là tập thử chung thu_chung_01 (8 câu), không phải dữ liệu tập của bạn: thay hết.",
+ "_huong_dan": [
+  "Chạy: python -I -X utf8 -B tools/phim/dao_cu.py --tap <tập> (thoát 1 = còn LỖI); đối chứng: thêm --doi-chung. Cần nguon/ho_so.json, nguon/cam_xuc.txt, nguon/dong_tac.txt và nguon/dao_cu_vat_lieu.txt (khuôn mau_dao_cu_vat_lieu.txt).",
+  "Luật: md 06 mục 6 (VX-073…079, kiểm kê: mọi vật thấy được có một dòng, khối xám không có dòng là LỖI) và md 04 mục 9 (VD-155…158, cầm đạo cụ). Đạo cụ có vai ≤ 12, mỗi món ≤ 5 khối (luật dễ dựng DD).",
+  "noi: MÃ nơi -> tả; noi_cau: [[MÃ nơi, 'a-b']] phủ đủ mọi câu; nhom: [[MÃ, tên nhóm]].",
+  "mon: mỗi món {ma, ten, nhom, loai truyen|cau_tao|nen, thay 'a-b' câu thấy, can 'câu cần cận' (vật truyện phải có trừ khi ở khong_can_shot_can), phan [{ten, khoi, chat_lieu (tools/the_dao_cu/chat_lieu.json), vat_lieu Roblox, nguon}], co [x,y,z] stud, cung cung|mem, cam (ai cầm, thế nào), tt {trạng thái: [tả, hình]}, so [dòng sổ], html, studio, ghi}.",
+  "so: 'câu[-câu][@chữ nguyên văn] | nơi | chỗ (VAI.phai / VAI.trai / chỗ đặt) | trạng thái trong tt [| lý do đổi]'. Tay cầm phải khớp động tác ở dong_tac.txt; đầu câu sau đúng như cuối câu trước.",
+  "xa: [[mã, câu]] món chỉ nhắc trong lời, không vào khung; tu: {từ trong lời: [mã món, câu hoặc '']} để máy dò lời -> món; khong_ke: {từ: lý do không kê}; chot: [[mã, câu hỏi, cách đã chốt]]; goc_studio: chỗ đặt trong Studio."
+ ],
+ "noi": {
+  "CHO": "cổng chợ, sân chợ",
+  "NGOAI": "ngoài khung"
+ },
+ "noi_cau": [
+  [
+   "CHO",
+   "1-8"
+  ]
+ ],
+ "nhom": [
+  [
+   "CHO",
+   "Chợ"
+  ]
+ ],
+ "mon": [
+  {
+   "ma": "sao_tre",
+   "ten": "Cây sào tre",
+   "nhom": "CHO",
+   "loai": "truyen",
+   "thay": "1-8",
+   "can": "1,3,6,8",
+   "phan": [
+    {
+     "ten": "Thân sào",
+     "khoi": "Than",
+     "chat_lieu": "tre",
+     "vat_lieu": "Wood",
+     "nguon": "vật liệu Roblox"
+    }
+   ],
+   "co": [
+    0.3,
+    14,
+    0.3
+   ],
+   "cung": "cung",
+   "cam": "Một tay giữ, cao hơn mái lều.",
+   "tt": {
+    "dung": [
+     "Dựng thẳng trong tay",
+     ""
+    ],
+    "om": [
+     "Bé ôm nghiêng",
+     ""
+    ],
+    "nga": [
+     "Nằm trên đất",
+     ""
+    ]
+   },
+   "so": [
+    "1-2 | CHO | ONG.phai | dung",
+    "3@ôm cây sào | CHO | TOI.phai | om",
+    "4@sợi dây | CHO | trên đất | nga | sào đổ khi dây tuột",
+    "5-7 | CHO | trên đất | nga",
+    "8@buộc lại | CHO | ONG.phai | dung | ông dựng sào lên để buộc bóng đỏ"
+   ],
+   "html": "Thanh dài mảnh, vàng tre.",
+   "studio": "Part cao 14, Wood, màu tre.",
+   "ghi": "Câu 1 sào dựng cạnh ông, cao hơn mái lều. Câu 6-7 nằm trên đất."
+  },
+  {
+   "ma": "chum_bong",
+   "ten": "Chùm bóng bay",
+   "nhom": "CHO",
+   "loai": "truyen",
+   "thay": "1-4",
+   "can": "1,4",
+   "phan": [
+    {
+     "ten": "Quả bóng",
+     "khoi": "Bong",
+     "chat_lieu": "cao_su",
+     "vat_lieu": "Rubber",
+     "nguon": "vật liệu Roblox"
+    },
+    {
+     "ten": "Dây buộc",
+     "khoi": "Day",
+     "chat_lieu": "nhua",
+     "vat_lieu": "Plastic",
+     "nguon": "vật liệu Roblox"
+    }
+   ],
+   "co": [
+    3,
+    3,
+    3
+   ],
+   "cung": "cung",
+   "cam": "Buộc trên ngọn sào, không ai cầm.",
+   "tt": {
+    "dung": [
+     "Đủ màu, đung đưa trên ngọn sào",
+     ""
+    ],
+    "bay": [
+     "Vút lên, dây buông",
+     ""
+    ],
+    "xa": [
+     "Chấm nhỏ trên trời, ngoài khung",
+     ""
+    ]
+   },
+   "so": [
+    "1-3 | CHO | trên ngọn sào | dung",
+    "4@vút lên trời | CHO | trên trời | bay",
+    "5-8 | NGOAI | trên trời | xa | bay mất khỏi khung hình"
+   ],
+   "html": "Cụm vòng tròn nhiều màu.",
+   "studio": "Nhiều Ball nhỏ Rubber, mỗi màu một quả, dây Part mảnh.",
+   "ghi": "Câu 7 \"bóng của ông\" là chùm bóng đã bay xa."
+  },
+  {
+   "ma": "banh_mi",
+   "ten": "Ổ bánh mì",
+   "nhom": "CHO",
+   "loai": "truyen",
+   "thay": "3",
+   "can": "",
+   "phan": [
+    {
+     "ten": "Ruột bánh",
+     "khoi": "Ruot",
+     "chat_lieu": "thuc_an",
+     "vat_lieu": "Sand",
+     "nguon": "vật liệu Roblox"
+    }
+   ],
+   "co": [
+    1.6,
+    0.6,
+    0.6
+   ],
+   "cung": "cung",
+   "cam": "Không ai cầm trong khung.",
+   "tt": {
+    "chua": [
+     "Chưa mua",
+     ""
+    ],
+    "co": [
+     "Ổ bánh mì ông mua, ngoài khung",
+     ""
+    ]
+   },
+   "so": [
+    "1-2 | NGOAI | tại sạp bánh, ngoài khung | chua",
+    "3@ổ bánh mì | NGOAI | tay ông, ngoài khung | co | ông đi mua bánh",
+    "4-8 | NGOAI | tay ông, ngoài khung | co"
+   ],
+   "html": "Hình thoi nâu dài.",
+   "studio": "Part dài Sand màu nâu vàng.",
+   "ghi": "Chỉ nhắc ở câu 3, không vào khung."
+  },
+  {
+   "ma": "bong_do",
+   "ten": "Trái bóng đỏ",
+   "nhom": "CHO",
+   "loai": "truyen",
+   "thay": "8",
+   "can": "8",
+   "phan": [
+    {
+     "ten": "Quả bóng đỏ",
+     "khoi": "Bong",
+     "chat_lieu": "cao_su",
+     "vat_lieu": "Rubber",
+     "nguon": "vật liệu Roblox"
+    },
+    {
+     "ten": "Dây bóng đỏ",
+     "khoi": "Day",
+     "chat_lieu": "nhua",
+     "vat_lieu": "Plastic",
+     "nguon": "vật liệu Roblox"
+    }
+   ],
+   "co": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "cung": "cung",
+   "cam": "Dây nằm trong tay trái bé ở cuối câu 8.",
+   "tt": {
+    "chua": [
+     "Chưa có",
+     ""
+    ],
+    "buoc": [
+     "Buộc trên ngọn sào",
+     ""
+    ],
+    "tay": [
+     "Dây nằm trong tay bé",
+     ""
+    ]
+   },
+   "so": [
+    "1-7 | NGOAI | chưa có | chua",
+    "8@trái bóng đỏ | CHO | trên ngọn sào | buoc",
+    "8@đặt sợi dây | CHO | TOI.trai | tay"
+   ],
+   "html": "Vòng tròn đỏ.",
+   "studio": "Ball đỏ Rubber + dây Part mảnh.",
+   "ghi": "Một trái duy nhất thay cả chùm."
+  }
+ ],
+ "xa": [
+  [
+   "banh_mi",
+   3
+  ]
+ ],
+ "tu": {
+  "sào": [
+   "sao_tre",
+   ""
+  ],
+  "chùm bóng": [
+   "chum_bong",
+   ""
+  ],
+  "bóng bay": [
+   "chum_bong",
+   ""
+  ],
+  "ổ bánh mì": [
+   "banh_mi",
+   ""
+  ],
+  "trái bóng đỏ": [
+   "bong_do",
+   ""
+  ],
+  "bóng": [
+   "chum_bong",
+   "7"
+  ]
+ },
+ "khong_ke": {
+  "sợi dây": "dây nằm trong món chùm bóng và trái bóng đỏ"
+ },
+ "chot": [
+  [
+   "banh_mi",
+   "Ổ bánh mì ở câu 3 có vào khung không? Lời chỉ nhắc ông đi mua.",
+   "Không vào khung, chỉ nhắc lời (đã ghi xa cảnh)."
+  ]
+ ],
+ "khong_can_shot_can": [
+  "banh_mi"
+ ],
+ "goc_studio": "Workspace/ChumBong/DaoCu"
+}

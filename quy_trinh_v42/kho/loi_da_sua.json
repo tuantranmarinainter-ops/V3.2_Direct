@@ -1,0 +1,194 @@
+{
+ "loai": "loi_da_sua",
+ "phien_ban": 2,
+ "muc": [
+  {
+   "id": "git:2100eba",
+   "nguon": {
+    "file": "git:2100eba",
+    "dong": null,
+    "tap": "rua_xe"
+   },
+   "loai_nguon": "git_log",
+   "mo_ta": "Trang Quy trình V3.2: thêm sơ đồ lỗi và giờ tập Rửa xe theo khâu V4",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "rua_xe",
+    "nguon": "git"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "git:a58a034",
+   "nguon": {
+    "file": "git:a58a034",
+    "dong": null,
+    "tap": "gio_ngu"
+   },
+   "loai_nguon": "git_log",
+   "mo_ta": "Giờ ngủ: S74 hiện lại ảnh ba mẹ, bộ bù tự nối máy ảnh gia đình khi mở lại place",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "gio_ngu",
+    "nguon": "git"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "git:edf8914",
+   "nguon": {
+    "file": "git:edf8914",
+    "dong": null,
+    "tap": "gio_ngu"
+   },
+   "loai_nguon": "git_log",
+   "mo_ta": "Giờ ngủ: đạo cụ động chép chất liệu bản tĩnh, giấy thật, giày cũ rách; máy quét 73 còn 19 LỖI",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "gio_ngu",
+    "nguon": "git"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "git:f038f76",
+   "nguon": {
+    "file": "git:f038f76",
+    "dong": null,
+    "tap": "gio_ngu"
+   },
+   "loai_nguon": "git_log",
+   "mo_ta": "Thẻ đạo cụ Giờ ngủ: máy kiểm hết báo nhầm (chữ hoa/thường, khối trùng tên, khung lẻ, món rời), thêm thẻ vỏ tre và vệt gạo; còn 7 LỖI",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "gio_ngu",
+    "nguon": "git"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:md:loi_nhe.md:2",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/loi_nhe.md",
+    "dong": 2,
+    "tap": "rua_xe"
+   },
+   "loai_nguon": "ghi_loi",
+   "mo_ta": "1. Shot 2, khung 57–62: dấu \"+\" trắng trên ngực.",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "rua_xe",
+    "nguon": "md"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:md:loi_nhe.md:3",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/loi_nhe.md",
+    "dong": 3,
+    "tap": "rua_xe"
+   },
+   "loai_nguon": "ghi_loi",
+   "mo_ta": "2. Shot 2, khung 62–63: cục trắng chồng mũi giày Nó.",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "rua_xe",
+    "nguon": "md"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:md:loi_nhe.md:4",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/loi_nhe.md",
+    "dong": 4,
+    "tap": "rua_xe"
+   },
+   "loai_nguon": "ghi_loi",
+   "mo_ta": "3. Khung 162–164: biển BÁNH MÌ CÔ MÌ bị cắt chữ.",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "rua_xe",
+    "nguon": "md"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:md:ton_dong.md:3",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/ton_dong.md",
+    "dong": 3,
+    "tap": "rua_xe"
+   },
+   "loai_nguon": "ghi_loi",
+   "mo_ta": "1. VỪA c10: cắt một mặt phản ứng ≥0,4 s ngay sau khi lộ trọn xe (~29,3); khung cuối tiến máy, người ≥25% khung, đọc được mặt.",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "rua_xe",
+    "nguon": "md"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:md:ton_dong.md:4",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/ton_dong.md",
+    "dong": 4,
+    "tap": "rua_xe"
+   },
+   "loai_nguon": "ghi_loi",
+   "mo_ta": "2. VỪA c9 (26,32–28,46, shot 17): cận tay chỉ thẳng rồi mới rộng; hạ máy ngang ngực, bỏ nền trống.",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "rua_xe",
+    "nguon": "md"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:md:ton_dong.md:5",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/ton_dong.md",
+    "dong": 5,
+    "tap": "rua_xe"
+   },
+   "loai_nguon": "ghi_loi",
+   "mo_ta": "3. NHẸ 3,9–5,1 Tôi ngoái theo Nó; 13,0–13,5 chỉ 2 mặt; 16,0 tay Tôi; 18,75 gà che mắt; 23,25 tay áo che mặt; 6,5 dây chuyền xuyên tay; 29,8–30,4 đổi mặt giữa chừng; 21,4–21,9 xe choán khung, gà lơ lửn",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "rua_xe",
+    "nguon": "md"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:md:ton_dong.md:8",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/ton_dong.md",
+    "dong": 8,
+    "tap": "rua_xe"
+   },
+   "loai_nguon": "ghi_loi",
+   "mo_ta": "- **NẶNG, ĐÃ SỬA 29/11 (bản v2, 0 chỗ nháy):** bản xuất 30 s, các mảng map đè lên nhau nên xung quanh nhà nhấp nháy. Tầng: B3 (map). Chưa dò ra cặp part nào.",
+   "cach_test": "so sánh bản .bak với bản hiện tại (diff), viết ca kiểm cho chỗ khác biệt rồi chạy trên shot nơi lỗi từng xảy ra",
+   "viet_test": "chua",
+   "nhan": {
+    "tap": "rua_xe",
+    "nguon": "md"
+   },
+   "trang_thai": "chua_duyet"
+  }
+ ],
+ "so_muc": 11
+}

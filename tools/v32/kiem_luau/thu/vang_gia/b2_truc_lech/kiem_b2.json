@@ -1,0 +1,96 @@
+{
+ "muc": [
+  {
+   "ten": "số khối xám",
+   "do": 4,
+   "nguong": "> 0",
+   "dat": true
+  },
+  {
+   "ten": "mốc phân cảnh có toạ độ (moc_dau, moc_cuoi, đường đi mọi vai mọi câu)",
+   "do": [
+    "M9"
+   ],
+   "nguong": "[]",
+   "dat": false
+  },
+  {
+   "ten": "B2.901 người cách người nhỏ nhất (đầu/cuối câu, trừ câu ôm/dìu), stud",
+   "do": {
+    "min": 44.6,
+    "duoi_3": []
+   },
+   "nguong": ">= 3.0",
+   "dat": true
+  },
+  {
+   "ten": "B2.901 lượt đi cắt khối cứng (đệm thân 1.0 stud)",
+   "do": {
+    "so_luot": 3,
+    "cat": [
+     "câu 1 B M1→M3 × KX_A",
+     "câu 2 B M1→M2 × KX_A",
+     "câu 3 A M1→M3 × KX_A"
+    ]
+   },
+   "nguong": "0 cắt",
+   "dat": false
+  },
+  {
+   "ten": "khối cứng chồng thể tích (hộp trục)",
+   "do": [],
+   "nguong": "[]",
+   "dat": true
+  },
+  {
+   "ten": "điểm máy đánh dấu: số máy; máy trong khối cứng; máy sát mốc người < 1 stud",
+   "do": {
+    "so_may": 2,
+    "trong": [
+     "máy c1 trong KX_A"
+    ],
+    "sat": []
+   },
+   "nguong": ">= 1 máy, 0 trong khối, 0 sát",
+   "dat": false
+  },
+  {
+   "ten": "hướng trục phố chính lệch trục X (độ)",
+   "do": 30.0,
+   "nguong": "30–60",
+   "dat": true
+  },
+  {
+   "ten": "số bối cảnh (THỬ)",
+   "do": 3,
+   "nguong": "3–4",
+   "dat": true
+  },
+  {
+   "ten": "LUẬT 29/11 ý 1: mảng chồng cuối B2 (cặp mặt cùng phẳng chồng ≥ 0,25 stud², trùng tên trùng chỗ)",
+   "do": null,
+   "nguong": "0 cặp, 0 trùng",
+   "dat": false,
+   "thieu": "thiếu b2/do/do_chong.json (xuất bằng tools/v32/kiem/do_chong.luau, kieu=\"chong\")"
+  },
+  {
+   "ten": "B2.902 xuyên vật lần đầu (bộ phận diễn viên sâu > 0,25 stud vào vật)",
+   "do": null,
+   "nguong": "0 cặp",
+   "dat": false,
+   "thieu": "thiếu b2/do/do_xuyen.json (xuất bằng tools/v32/kiem/do_chong.luau, kieu=\"xuyen\")"
+  },
+  {
+   "ten": "luật dự án: không có part quanh (0,0,0) |x|,|z| <= 300 và x 300..1030",
+   "do": null,
+   "nguong": "0 part",
+   "dat": false,
+   "thieu": "thiếu b2/do/do_vung.json (xuất bằng tools/v32/kiem/do_chong.luau, kieu=\"vung\")"
+  }
+ ],
+ "nguon_do": {
+  "b2/khoi_xam.json": "có",
+  "b1/the.json": "có",
+  "b1/phan_canh.json": "có"
+ }
+}

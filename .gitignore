@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+# tập: ảnh/video sinh ra, sinh lại được
+tap_*/di/khung*/
+tap_*/di/**/khung*/
+tap_*/di/**/anh/
+tap_*/di/**/clip/
+tap_*/di/tam/
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.rbxl
+logs/v32di/_tam/
+logs/doc/

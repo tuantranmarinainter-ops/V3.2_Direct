@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Segoe UI Black,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,8,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.12,Sub,,0,0,0,,{\pos(540,1640)}Ở thị trấn này, mỗi lời hứa
+Dialogue: 0,0:00:01.12,0:00:04.12,Sub,,0,0,0,,{\pos(540,1640)}mọc thành một {\c&H2F3BFF&}quả bóng{\c&HFFFFFF&}, hứa suông thì bóng ghì bạn dính đất.
+Dialogue: 0,0:00:04.12,0:00:05.93,Sub,,0,0,0,,{\pos(540,1640)}Vừa hứa xong, {\c&H2F3BFF&}bóng trắng{\c&HFFFFFF&} mọc trên vai
+Dialogue: 0,0:00:05.93,0:00:08.47,Sub,,0,0,0,,{\pos(540,1640)}rồi dây vòng sang người kia như dắt chó đi dạo.
+Dialogue: 0,0:00:08.47,0:00:10.85,Sub,,0,0,0,,{\pos(540,1640)}Sáng nay Ken hứa trả bút cho Su trước giờ ra chơi
+Dialogue: 0,0:00:10.85,0:00:12.70,Sub,,0,0,0,,{\pos(540,1640)}và Su bị Ken {\c&H2F3BFF&}dắt đi{\c&HFFFFFF&} khắp sân.
+Dialogue: 0,0:00:12.70,0:00:14.33,Sub,,0,0,0,,{\pos(540,1640)}Khi làm xong lời hứa, dây kêu {\c&H2F3BFF&}"tách"{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.33,0:00:15.96,Sub,,0,0,0,,{\pos(540,1640)}và quả bóng bay vút lên trời.
+Dialogue: 0,0:00:15.96,0:00:17.66,Sub,,0,0,0,,{\pos(540,1640)}Nếu quá hạn mà chưa làm, bóng hoá {\c&H2F3BFF&}xám{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.66,0:00:19.84,Sub,,0,0,0,,{\pos(540,1640)}nặng như bao cát, ghì người hứa sát đất.
+Dialogue: 0,0:00:19.84,0:00:21.07,Sub,,0,0,0,,{\pos(540,1640)}Dây không cắt, không tháo được
+Dialogue: 0,0:00:21.07,0:00:22.58,Sub,,0,0,0,,{\pos(540,1640)}còn bóng mới thì {\c&H2F3BFF&}nhẹ tênh{\c&HFFFFFF&}.
+Dialogue: 0,0:00:22.58,0:00:23.88,Sub,,0,0,0,,{\pos(540,1640)}Hết giờ ra chơi Ken quên trả
+Dialogue: 0,0:00:23.88,0:00:26.40,Sub,,0,0,0,,{\pos(540,1640)}nên quả bóng hoá xám, Ken đi {\c&H2F3BFF&}khom{\c&HFFFFFF&} như ông cụ.
+Dialogue: 0,0:00:26.40,0:00:27.71,Sub,,0,0,0,,{\pos(540,1640)}Chú bảo vệ hứa suông {\c&H2F3BFF&}12 lời{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.71,0:00:29.56,Sub,,0,0,0,,{\pos(540,1640)}lết từng bước từ cổng vào sân.

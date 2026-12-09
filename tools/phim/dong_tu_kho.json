@@ -1,0 +1,3408 @@
+{
+ "mo_ta": "Động từ Việt → id kho dong_tac.json (luật DD-1). Sinh 04/12/2026. Bỏ từ nhiều nghĩa (chỉ, với, làm, lo, vui, vào, đau) — 04/12. Thêm câu/thả/giữ/khoá/móc/giật/tặng/chờ theo bài mẫu Vua câu cá — 04/12.",
+ "dong_tu": {
+  "đi": [
+   "walk",
+   "mp4_walk",
+   "mixamo42:walking",
+   "mixamo42:walk_forward"
+  ],
+  "đi bộ": [
+   "walk",
+   "mp4_walk",
+   "mixamo42:walking",
+   "mixamo42:walk_forward"
+  ],
+  "bước đi": [
+   "walk",
+   "mp4_walk",
+   "mixamo42:walking",
+   "mixamo42:walk_forward"
+  ],
+  "bước": [
+   "mixamo42:stepping_forward",
+   "mixamo42:medium_step_forward",
+   "mixamo42:entry"
+  ],
+  "bước tới": [
+   "mixamo42:stepping_forward",
+   "mixamo42:medium_step_forward",
+   "mixamo42:entry"
+  ],
+  "bước vào": [
+   "mixamo42:stepping_forward",
+   "mixamo42:medium_step_forward",
+   "mixamo42:entry"
+  ],
+  "lùi": [
+   "step_backward",
+   "mixamo42:walk_backward",
+   "mixamo42:stepping_backward",
+   "mixamo42:cautious_backward_walk"
+  ],
+  "bước lùi": [
+   "step_backward",
+   "mixamo42:walk_backward",
+   "mixamo42:stepping_backward",
+   "mixamo42:cautious_backward_walk"
+  ],
+  "đi lùi": [
+   "step_backward",
+   "mixamo42:walk_backward",
+   "mixamo42:stepping_backward",
+   "mixamo42:cautious_backward_walk"
+  ],
+  "chạy": [
+   "chay",
+   "mp4_run",
+   "mixamo42:run",
+   "mixamo42:running"
+  ],
+  "chạy bộ": [
+   "chay",
+   "mp4_run",
+   "mixamo42:run",
+   "mixamo42:running"
+  ],
+  "phóng": [
+   "chay",
+   "mp4_run",
+   "mixamo42:run",
+   "mixamo42:running"
+  ],
+  "chạy tới": [
+   "chay_ve_truoc",
+   "mixamo42:run_forward",
+   "mixamo42:standing_run_forward"
+  ],
+  "chạy lại": [
+   "chay_ve_truoc",
+   "mixamo42:run_forward",
+   "mixamo42:standing_run_forward"
+  ],
+  "chạy đến": [
+   "chay_ve_truoc",
+   "mixamo42:run_forward",
+   "mixamo42:standing_run_forward"
+  ],
+  "chạy trốn": [
+   "chay_hoang",
+   "mp4_away_run",
+   "mixamo42:run_backward"
+  ],
+  "chạy thoát": [
+   "chay_hoang",
+   "mp4_away_run",
+   "mixamo42:run_backward"
+  ],
+  "bỏ chạy": [
+   "chay_hoang",
+   "mp4_away_run",
+   "mixamo42:run_backward"
+  ],
+  "chạy nhanh": [
+   "mixamo42:fast_run",
+   "mixamo42:sprint",
+   "mixamo42:bbs_sprinting"
+  ],
+  "phóng nhanh": [
+   "mixamo42:fast_run",
+   "mixamo42:sprint",
+   "mixamo42:bbs_sprinting"
+  ],
+  "nước rút": [
+   "mixamo42:fast_run",
+   "mixamo42:sprint",
+   "mixamo42:bbs_sprinting"
+  ],
+  "đứng": [
+   "standing_idle",
+   "mp4_dung_yen",
+   "idle",
+   "mp4_stand"
+  ],
+  "đứng yên": [
+   "standing_idle",
+   "mp4_dung_yen",
+   "idle",
+   "mp4_stand"
+  ],
+  "đứng im": [
+   "standing_idle",
+   "mp4_dung_yen",
+   "idle",
+   "mp4_stand"
+  ],
+  "đứng dậy": [
+   "mixamo42:getting_up",
+   "mixamo42:stand_up",
+   "mixamo42:sit_to_stand"
+  ],
+  "đứng lên": [
+   "mixamo42:getting_up",
+   "mixamo42:stand_up",
+   "mixamo42:sit_to_stand"
+  ],
+  "bật dậy": [
+   "mixamo42:getting_up",
+   "mixamo42:stand_up",
+   "mixamo42:sit_to_stand"
+  ],
+  "ngồi": [
+   "mixamo42:sitting",
+   "mp4_sit",
+   "mixamo42:stand_to_sit",
+   "sitting_idle"
+  ],
+  "ngồi xuống": [
+   "mixamo42:sitting",
+   "mp4_sit",
+   "mixamo42:stand_to_sit",
+   "sitting_idle"
+  ],
+  "ngồi yên": [
+   "mixamo42:sitting",
+   "mp4_sit",
+   "mixamo42:stand_to_sit",
+   "sitting_idle"
+  ],
+  "ngồi nói chuyện": [
+   "sitting_talking",
+   "mp4_sit_talk"
+  ],
+  "ngồi kể": [
+   "sitting_talking",
+   "mp4_sit_talk"
+  ],
+  "nằm": [
+   "lying_down",
+   "mixamo42:laying",
+   "mixamo42:laying_idle",
+   "mp4_down_lie"
+  ],
+  "nằm xuống": [
+   "lying_down",
+   "mixamo42:laying",
+   "mixamo42:laying_idle",
+   "mp4_down_lie"
+  ],
+  "nằm im": [
+   "lying_down",
+   "mixamo42:laying",
+   "mixamo42:laying_idle",
+   "mp4_down_lie"
+  ],
+  "ngủ": [
+   "ngu_gat",
+   "mixamo42:sleeping_idle",
+   "mixamo42:laying_sleeping",
+   "mixamo42:bbs_sleeping"
+  ],
+  "ngủ say": [
+   "ngu_gat",
+   "mixamo42:sleeping_idle",
+   "mixamo42:laying_sleeping",
+   "mixamo42:bbs_sleeping"
+  ],
+  "ngủ gục": [
+   "ngu_gat",
+   "mixamo42:sleeping_idle",
+   "mixamo42:laying_sleeping",
+   "mixamo42:bbs_sleeping"
+  ],
+  "thức dậy": [
+   "mixamo42:waking",
+   "mixamo42:getting_up"
+  ],
+  "tỉnh dậy": [
+   "mixamo42:waking",
+   "mixamo42:getting_up"
+  ],
+  "tỉnh giấc": [
+   "mixamo42:waking",
+   "mixamo42:getting_up"
+  ],
+  "ngáp": [
+   "yawn"
+  ],
+  "ngáp dài": [
+   "yawn"
+  ],
+  "cười": [
+   "mp4_cuoi",
+   "cuoi_dung",
+   "mp4_bat_cuoi"
+  ],
+  "mỉm cười": [
+   "mp4_cuoi",
+   "cuoi_dung",
+   "mp4_bat_cuoi"
+  ],
+  "cười tươi": [
+   "mp4_cuoi",
+   "cuoi_dung",
+   "mp4_bat_cuoi"
+  ],
+  "cười lớn": [
+   "cuoi_lon",
+   "mixamo42:laughing",
+   "mixamo42:bbs_emote_laughing",
+   "sitting_laughing"
+  ],
+  "cười phá lên": [
+   "cuoi_lon",
+   "mixamo42:laughing",
+   "mixamo42:bbs_emote_laughing",
+   "sitting_laughing"
+  ],
+  "cười ha hả": [
+   "cuoi_lon",
+   "mixamo42:laughing",
+   "mixamo42:bbs_emote_laughing",
+   "sitting_laughing"
+  ],
+  "khóc": [
+   "mp4_khoc",
+   "khoc_nuc_no",
+   "mixamo42:crying"
+  ],
+  "khóc nức nở": [
+   "mp4_khoc",
+   "khoc_nuc_no",
+   "mixamo42:crying"
+  ],
+  "rưng rưng": [
+   "mp4_khoc",
+   "khoc_nuc_no",
+   "mixamo42:crying"
+  ],
+  "khóc thét": [
+   "khoc_thet",
+   "khoc_nuc_no"
+  ],
+  "gào khóc": [
+   "khoc_thet",
+   "khoc_nuc_no"
+  ],
+  "khóc ré": [
+   "khoc_thet",
+   "khoc_nuc_no"
+  ],
+  "ôm": [
+   "om_hu",
+   "mp4_om_sach"
+  ],
+  "ôm chặt": [
+   "om_hu",
+   "mp4_om_sach"
+  ],
+  "ôm lấy": [
+   "om_hu",
+   "mp4_om_sach"
+  ],
+  "chỉ tay": [
+   "mp4_chi_tay",
+   "mixamo42:pointing",
+   "mixamo42:bbs_emote_pointing",
+   "mp4_chi_cho"
+  ],
+  "chỉ vào": [
+   "mp4_chi_tay",
+   "mixamo42:pointing",
+   "mixamo42:bbs_emote_pointing",
+   "mp4_chi_cho"
+  ],
+  "chỉ về trước": [
+   "mixamo42:pointing_forward",
+   "mixamo42:pointing_gesture"
+  ],
+  "chỉ ra": [
+   "mixamo42:pointing_forward",
+   "mixamo42:pointing_gesture"
+  ],
+  "chỉ lên": [
+   "mixamo42:pointing_forward",
+   "mixamo42:pointing_gesture"
+  ],
+  "cầm": [
+   "mp4_hold_object",
+   "mixamo42:holding_idle",
+   "mixamo42:holding_walk",
+   "mp4_cam_choi"
+  ],
+  "cầm lấy": [
+   "mp4_hold_object",
+   "mixamo42:holding_idle",
+   "mixamo42:holding_walk",
+   "mp4_cam_choi"
+  ],
+  "nắm": [
+   "mp4_hold_object",
+   "mixamo42:holding_idle",
+   "mixamo42:holding_walk",
+   "mp4_cam_choi"
+  ],
+  "cầm sách": [
+   "mp4_book_hold",
+   "mp4_read_sit"
+  ],
+  "đọc sách": [
+   "mp4_book_hold",
+   "mp4_read_sit"
+  ],
+  "cầm quyển sách": [
+   "mp4_book_hold",
+   "mp4_read_sit"
+  ],
+  "đưa": [
+   "mp4_dua_goi",
+   "mp4_dua_giay",
+   "mp4_dua_tien",
+   "hands_forward_gesture"
+  ],
+  "đưa cho": [
+   "mp4_dua_goi",
+   "mp4_dua_giay",
+   "mp4_dua_tien",
+   "hands_forward_gesture"
+  ],
+  "trao": [
+   "mp4_dua_goi",
+   "mp4_dua_giay",
+   "mp4_dua_tien",
+   "hands_forward_gesture"
+  ],
+  "nhận": [
+   "mixamo42:receive",
+   "mixamo42:reaching_out"
+  ],
+  "nhận lấy": [
+   "mixamo42:receive",
+   "mixamo42:reaching_out"
+  ],
+  "đón lấy": [
+   "mixamo42:receive",
+   "mixamo42:reaching_out"
+  ],
+  "đặt": [
+   "mixamo42:putting_down",
+   "mixamo42:tender_placement",
+   "mp4_place_tray"
+  ],
+  "đặt xuống": [
+   "mixamo42:putting_down",
+   "mixamo42:tender_placement",
+   "mp4_place_tray"
+  ],
+  "để xuống": [
+   "mixamo42:putting_down",
+   "mixamo42:tender_placement",
+   "mp4_place_tray"
+  ],
+  "nhặt": [
+   "mixamo42:pick_up_item",
+   "mixamo42:picking_up",
+   "mp4_nhat_vat"
+  ],
+  "nhặt lên": [
+   "mixamo42:pick_up_item",
+   "mixamo42:picking_up",
+   "mp4_nhat_vat"
+  ],
+  "lượm": [
+   "mixamo42:pick_up_item",
+   "mixamo42:picking_up",
+   "mp4_nhat_vat"
+  ],
+  "ném": [
+   "mixamo42:fireball",
+   "mixamo42:baseball_pitching"
+  ],
+  "quăng": [
+   "mixamo42:fireball",
+   "mixamo42:baseball_pitching"
+  ],
+  "liệng": [
+   "mixamo42:fireball",
+   "mixamo42:baseball_pitching"
+  ],
+  "đá bóng": [
+   "mp4_ball_kick",
+   "mixamo42:soccer_pass"
+  ],
+  "đá": [
+   "mp4_ball_kick",
+   "mixamo42:soccer_pass"
+  ],
+  "sút bóng": [
+   "mp4_ball_kick",
+   "mixamo42:soccer_pass"
+  ],
+  "mở": [
+   "mixamo42:opening",
+   "mixamo42:opening_a_lid"
+  ],
+  "mở ra": [
+   "mixamo42:opening",
+   "mixamo42:opening_a_lid"
+  ],
+  "mở nắp": [
+   "mixamo42:opening",
+   "mixamo42:opening_a_lid"
+  ],
+  "mở cửa": [
+   "mixamo42:open_door_outwards",
+   "mixamo42:opening_door_inwards",
+   "mp4_cua_day"
+  ],
+  "đẩy cửa": [
+   "mixamo42:open_door_outwards",
+   "mixamo42:opening_door_inwards",
+   "mp4_cua_day"
+  ],
+  "đóng": [
+   "mixamo42:closing",
+   "mixamo42:closing_a_lid"
+  ],
+  "đóng lại": [
+   "mixamo42:closing",
+   "mixamo42:closing_a_lid"
+  ],
+  "khép": [
+   "mixamo42:closing",
+   "mixamo42:closing_a_lid"
+  ],
+  "đóng cửa": [
+   "dong_cua",
+   "mixamo42:closing"
+  ],
+  "sập cửa": [
+   "dong_cua",
+   "mixamo42:closing"
+  ],
+  "gật đầu": [
+   "mp4_dau_gat",
+   "head_nod_yes",
+   "mixamo42:agreeing",
+   "acknowledging"
+  ],
+  "gật": [
+   "mp4_dau_gat",
+   "head_nod_yes",
+   "mixamo42:agreeing",
+   "acknowledging"
+  ],
+  "đồng ý": [
+   "mp4_dau_gat",
+   "head_nod_yes",
+   "mixamo42:agreeing",
+   "acknowledging"
+  ],
+  "lắc đầu": [
+   "mixamo42:shaking_head_no",
+   "thoughtful_head_shake",
+   "mixamo42:annoyed_head_shake",
+   "mixamo42:bbs_emote_no"
+  ],
+  "từ chối": [
+   "mixamo42:shaking_head_no",
+   "thoughtful_head_shake",
+   "mixamo42:annoyed_head_shake",
+   "mixamo42:bbs_emote_no"
+  ],
+  "không chịu": [
+   "mixamo42:shaking_head_no",
+   "thoughtful_head_shake",
+   "mixamo42:annoyed_head_shake",
+   "mixamo42:bbs_emote_no"
+  ],
+  "vẫy tay": [
+   "mixamo42:waving",
+   "mixamo42:bbs_emote_wave",
+   "mixamo42:waving_gesture"
+  ],
+  "vẫy": [
+   "mixamo42:waving",
+   "mixamo42:bbs_emote_wave",
+   "mixamo42:waving_gesture"
+  ],
+  "vẫy chào": [
+   "mixamo42:waving",
+   "mixamo42:bbs_emote_wave",
+   "mixamo42:waving_gesture"
+  ],
+  "vẫy gọi": [
+   "mixamo42:beckoning"
+  ],
+  "ngoắc": [
+   "mixamo42:beckoning"
+  ],
+  "gọi lại": [
+   "mixamo42:beckoning"
+  ],
+  "nhìn": [
+   "mp4_look",
+   "mixamo42:looking",
+   "mp4_dung_nhin",
+   "mp4_cham_nhin"
+  ],
+  "ngó": [
+   "mp4_look",
+   "mixamo42:looking",
+   "mp4_dung_nhin",
+   "mp4_cham_nhin"
+  ],
+  "liếc": [
+   "mp4_look",
+   "mixamo42:looking",
+   "mp4_dung_nhin",
+   "mp4_cham_nhin"
+  ],
+  "nhìn quanh": [
+   "looking_around",
+   "mixamo42:look_around",
+   "nervously_look_around"
+  ],
+  "ngó quanh": [
+   "looking_around",
+   "mixamo42:look_around",
+   "nervously_look_around"
+  ],
+  "nhìn xung quanh": [
+   "looking_around",
+   "mixamo42:look_around",
+   "nervously_look_around"
+  ],
+  "nhìn xuống": [
+   "mixamo42:looking_down"
+  ],
+  "cúi nhìn": [
+   "mixamo42:looking_down"
+  ],
+  "ngoái lại": [
+   "mixamo42:looking_behind",
+   "mixamo42:look_over_shoulder",
+   "mixamo42:run_look_back"
+  ],
+  "ngoảnh lại": [
+   "mixamo42:looking_behind",
+   "mixamo42:look_over_shoulder",
+   "mixamo42:run_look_back"
+  ],
+  "nhìn lại phía sau": [
+   "mixamo42:looking_behind",
+   "mixamo42:look_over_shoulder",
+   "mixamo42:run_look_back"
+  ],
+  "quay lại": [
+   "mixamo42:quick_180_turn",
+   "mixamo42:turning",
+   "mixamo42:turn_left",
+   "mixamo42:turn_right"
+  ],
+  "quay người": [
+   "mixamo42:quick_180_turn",
+   "mixamo42:turning",
+   "mixamo42:turn_left",
+   "mixamo42:turn_right"
+  ],
+  "xoay người": [
+   "mixamo42:quick_180_turn",
+   "mixamo42:turning",
+   "mixamo42:turn_left",
+   "mixamo42:turn_right"
+  ],
+  "quay phải": [
+   "mixamo42:turn_right",
+   "mixamo42:right_turn"
+  ],
+  "rẽ phải": [
+   "mixamo42:turn_right",
+   "mixamo42:right_turn"
+  ],
+  "quay trái": [
+   "mixamo42:turn_left",
+   "mixamo42:left_turn"
+  ],
+  "rẽ trái": [
+   "mixamo42:turn_left",
+   "mixamo42:left_turn"
+  ],
+  "xoay": [
+   "mixamo42:spin_in_place",
+   "mixamo42:spinning"
+  ],
+  "xoay vòng": [
+   "mixamo42:spin_in_place",
+   "mixamo42:spinning"
+  ],
+  "xoay tròn": [
+   "mixamo42:spin_in_place",
+   "mixamo42:spinning"
+  ],
+  "cúi": [
+   "mixamo42:bbs_crouching",
+   "mp4_crouch",
+   "mixamo42:reaching_down"
+  ],
+  "cúi xuống": [
+   "mixamo42:bbs_crouching",
+   "mp4_crouch",
+   "mixamo42:reaching_down"
+  ],
+  "cúi người": [
+   "mixamo42:bbs_crouching",
+   "mp4_crouch",
+   "mixamo42:reaching_down"
+  ],
+  "cúi chào": [
+   "mixamo42:bbs_emote_bow",
+   "mixamo42:quick_formal_bow",
+   "mixamo42:quick_informal_bow"
+  ],
+  "cúi đầu chào": [
+   "mixamo42:bbs_emote_bow",
+   "mixamo42:quick_formal_bow",
+   "mixamo42:quick_informal_bow"
+  ],
+  "cúi lạy": [
+   "mixamo42:bbs_emote_bow",
+   "mixamo42:quick_formal_bow",
+   "mixamo42:quick_informal_bow"
+  ],
+  "nhảy": [
+   "mixamo42:dancing",
+   "mixamo42:silly_dancing",
+   "mp4_couple_dance"
+  ],
+  "nhảy lên": [
+   "mixamo42:jump",
+   "mp4_swing",
+   "mixamo42:standing_jump",
+   "mixamo42:bbs_jump"
+  ],
+  "bật lên": [
+   "mixamo42:jump",
+   "mp4_swing",
+   "mixamo42:standing_jump",
+   "mixamo42:bbs_jump"
+  ],
+  "nhảy mừng": [
+   "mixamo42:joyful_jump",
+   "mixamo42:jumping_jacks",
+   "mixamo42:cheering"
+  ],
+  "nhảy cẫng lên": [
+   "mixamo42:joyful_jump",
+   "mixamo42:jumping_jacks",
+   "mixamo42:cheering"
+  ],
+  "reo mừng": [
+   "mixamo42:joyful_jump",
+   "mixamo42:jumping_jacks",
+   "mixamo42:cheering"
+  ],
+  "nhảy qua": [
+   "mixamo42:jump_over",
+   "mixamo42:vault_over_box"
+  ],
+  "nhảy vượt": [
+   "mixamo42:jump_over",
+   "mixamo42:vault_over_box"
+  ],
+  "vượt qua": [
+   "mixamo42:jump_over",
+   "mixamo42:vault_over_box"
+  ],
+  "nhảy múa": [
+   "mixamo42:dancing",
+   "mixamo42:silly_dancing",
+   "mp4_couple_dance"
+  ],
+  "múa": [
+   "mixamo42:dancing",
+   "mixamo42:silly_dancing",
+   "mp4_couple_dance"
+  ],
+  "hát": [
+   "mixamo42:singing",
+   "mp4_hat_ru"
+  ],
+  "ca hát": [
+   "mixamo42:singing",
+   "mp4_hat_ru"
+  ],
+  "hát hò": [
+   "mixamo42:singing",
+   "mp4_hat_ru"
+  ],
+  "khoanh tay": [
+   "khoanh_tay",
+   "mp4_dang_tay"
+  ],
+  "khoanh tay lại": [
+   "khoanh_tay",
+   "mp4_dang_tay"
+  ],
+  "khoanh tay trước ngực": [
+   "khoanh_tay",
+   "mp4_dang_tay"
+  ],
+  "quát": [
+   "mixamo42:yelling",
+   "mixamo42:standing_yell",
+   "mixamo42:yelling_while_standing",
+   "mp4_roar"
+  ],
+  "quát mắng": [
+   "mixamo42:yelling",
+   "mixamo42:standing_yell",
+   "mixamo42:yelling_while_standing",
+   "mp4_roar"
+  ],
+  "quát tháo": [
+   "mixamo42:yelling",
+   "mixamo42:standing_yell",
+   "mixamo42:yelling_while_standing",
+   "mp4_roar"
+  ],
+  "la": [
+   "mixamo42:yelling",
+   "mixamo42:yelling_out",
+   "mixamo42:standing_yell",
+   "mixamo42:sitting_yell"
+  ],
+  "la hét": [
+   "mixamo42:yelling",
+   "mixamo42:yelling_out",
+   "mixamo42:standing_yell",
+   "mixamo42:sitting_yell"
+  ],
+  "hét": [
+   "mixamo42:yelling",
+   "mixamo42:yelling_out",
+   "mixamo42:standing_yell",
+   "mixamo42:sitting_yell"
+  ],
+  "thì thầm": [
+   "mp4_tham_thi",
+   "mp4_nho_noi",
+   "mixamo42:telling_a_secret"
+  ],
+  "nói thầm": [
+   "mp4_tham_thi",
+   "mp4_nho_noi",
+   "mixamo42:telling_a_secret"
+  ],
+  "thầm thì": [
+   "mp4_tham_thi",
+   "mp4_nho_noi",
+   "mixamo42:telling_a_secret"
+  ],
+  "nói": [
+   "mixamo42:talking",
+   "mp4_talk",
+   "mp4_stand_talk",
+   "mp4_gesture_talk",
+   "mixamo42:asking_question"
+  ],
+  "nói chuyện": [
+   "mixamo42:talking",
+   "mp4_talk",
+   "mp4_stand_talk",
+   "mp4_gesture_talk",
+   "mixamo42:asking_question"
+  ],
+  "trò chuyện": [
+   "mixamo42:talking",
+   "mp4_talk",
+   "mp4_stand_talk",
+   "mp4_gesture_talk",
+   "mixamo42:asking_question"
+  ],
+  "tranh cãi": [
+   "mixamo42:standing_arguing",
+   "mixamo42:angry_gesture"
+  ],
+  "cãi": [
+   "mixamo42:standing_arguing",
+   "mixamo42:angry_gesture"
+  ],
+  "cãi nhau": [
+   "mixamo42:standing_arguing",
+   "mixamo42:angry_gesture"
+  ],
+  "ăn": [
+   "mp4_an_com",
+   "mixamo42:bbs_consume"
+  ],
+  "ăn cơm": [
+   "mp4_an_com",
+   "mixamo42:bbs_consume"
+  ],
+  "ăn uống": [
+   "mp4_an_com",
+   "mixamo42:bbs_consume"
+  ],
+  "uống": [
+   "mixamo42:drinking",
+   "mixamo42:bbs_consume",
+   "mixamo42:sitting_drinking"
+  ],
+  "uống nước": [
+   "mixamo42:drinking",
+   "mixamo42:bbs_consume",
+   "mixamo42:sitting_drinking"
+  ],
+  "nhấp": [
+   "mixamo42:drinking",
+   "mixamo42:bbs_consume",
+   "mixamo42:sitting_drinking"
+  ],
+  "đếm": [
+   "mixamo42:counting",
+   "mixamo42:counting_v2",
+   "mp4_cash_hold"
+  ],
+  "đếm tiền": [
+   "mixamo42:counting",
+   "mixamo42:counting_v2",
+   "mp4_cash_hold"
+  ],
+  "đếm số": [
+   "mixamo42:counting",
+   "mixamo42:counting_v2",
+   "mp4_cash_hold"
+  ],
+  "quẹt": [
+   "mp4_button_pres",
+   "mixamo42:button_pushing",
+   "mixamo42:pilot_flips_switches"
+  ],
+  "bấm": [
+   "mp4_button_pres",
+   "mixamo42:button_pushing",
+   "mixamo42:pilot_flips_switches"
+  ],
+  "bấm nút": [
+   "mp4_button_pres",
+   "mixamo42:button_pushing",
+   "mixamo42:pilot_flips_switches"
+  ],
+  "ký": [
+   "mixamo42:writing",
+   "mp4_giay_viet",
+   "mp4_chalk_write"
+  ],
+  "viết": [
+   "mixamo42:writing",
+   "mp4_giay_viet",
+   "mp4_chalk_write"
+  ],
+  "ghi": [
+   "mixamo42:writing",
+   "mp4_giay_viet",
+   "mp4_chalk_write"
+  ],
+  "lật": [
+   "mixamo42:revealing_dice",
+   "mp4_book_hold"
+  ],
+  "lật giở": [
+   "mixamo42:revealing_dice",
+   "mp4_book_hold"
+  ],
+  "lật trang": [
+   "mixamo42:revealing_dice",
+   "mp4_book_hold"
+  ],
+  "kéo": [
+   "mp4_keo",
+   "keo_len",
+   "mixamo42:pull_heavy_object",
+   "mixamo42:pulling_a_rope"
+  ],
+  "kéo lên": [
+   "mp4_keo",
+   "keo_len",
+   "mixamo42:pull_heavy_object",
+   "mixamo42:pulling_a_rope"
+  ],
+  "kéo về": [
+   "mp4_keo",
+   "keo_len",
+   "mixamo42:pull_heavy_object",
+   "mixamo42:pulling_a_rope"
+  ],
+  "kéo cần gạt": [
+   "mixamo42:pulling_lever"
+  ],
+  "gạt cần": [
+   "mixamo42:pulling_lever"
+  ],
+  "đẩy": [
+   "mixamo42:push",
+   "mixamo42:pushing"
+  ],
+  "xô": [
+   "mixamo42:push",
+   "mixamo42:pushing"
+  ],
+  "ấn": [
+   "mixamo42:push",
+   "mixamo42:pushing"
+  ],
+  "gõ": [
+   "mixamo42:typing",
+   "mp4_cua_dap"
+  ],
+  "gõ phím": [
+   "mixamo42:typing",
+   "mp4_cua_dap"
+  ],
+  "gõ cửa": [
+   "mp4_cua_dap"
+  ],
+  "đập cửa": [
+   "mp4_cua_dap"
+  ],
+  "ngã quỵ": [
+   "sitting_dazed",
+   "injured_stumble_idle",
+   "mixamo42:defeat"
+  ],
+  "quỵ xuống": [
+   "sitting_dazed",
+   "injured_stumble_idle",
+   "mixamo42:defeat"
+  ],
+  "khuỵu xuống": [
+   "sitting_dazed",
+   "injured_stumble_idle",
+   "mixamo42:defeat"
+  ],
+  "run": [
+   "hoang_so_co_ro",
+   "mixamo42:bbs_emote_scared",
+   "mixamo42:scared",
+   "mixamo42:terrified"
+  ],
+  "run rẩy": [
+   "hoang_so_co_ro",
+   "mixamo42:bbs_emote_scared",
+   "mixamo42:scared",
+   "mixamo42:terrified"
+  ],
+  "run lẩy bẩy": [
+   "hoang_so_co_ro",
+   "mixamo42:bbs_emote_scared",
+   "mixamo42:scared",
+   "mixamo42:terrified"
+  ],
+  "lảo đảo": [
+   "mixamo42:wobbling",
+   "mixamo42:stumbling",
+   "mixamo42:stumble_backwards",
+   "mixamo42:drunk_walk",
+   "dizzy_idle"
+  ],
+  "loạng choạng": [
+   "mixamo42:wobbling",
+   "mixamo42:stumbling",
+   "mixamo42:stumble_backwards",
+   "mixamo42:drunk_walk",
+   "dizzy_idle"
+  ],
+  "chao đảo": [
+   "mixamo42:wobbling",
+   "mixamo42:stumbling",
+   "mixamo42:stumble_backwards",
+   "mixamo42:drunk_walk",
+   "dizzy_idle"
+  ],
+  "chóng mặt": [
+   "dizzy_idle",
+   "sitting_dazed"
+  ],
+  "choáng": [
+   "dizzy_idle",
+   "sitting_dazed"
+  ],
+  "choáng váng": [
+   "dizzy_idle",
+   "sitting_dazed"
+  ],
+  "suy nghĩ": [
+   "thinking",
+   "mixamo42:bbs_emote_thinking",
+   "thoughtful_head_nod",
+   "mixamo42:focus"
+  ],
+  "nghĩ": [
+   "thinking",
+   "mixamo42:bbs_emote_thinking",
+   "thoughtful_head_nod",
+   "mixamo42:focus"
+  ],
+  "nghĩ ngợi": [
+   "thinking",
+   "mixamo42:bbs_emote_thinking",
+   "thoughtful_head_nod",
+   "mixamo42:focus"
+  ],
+  "lắng nghe": [
+   "mp4_listen",
+   "mixamo42:listening_to_music",
+   "mp4_listen_radio"
+  ],
+  "nghe": [
+   "mp4_listen",
+   "mixamo42:listening_to_music",
+   "mp4_listen_radio"
+  ],
+  "nghe ngóng": [
+   "mp4_listen",
+   "mixamo42:listening_to_music",
+   "mp4_listen_radio"
+  ],
+  "gọi điện": [
+   "mixamo42:calling",
+   "mixamo42:talking_on_phone",
+   "mixamo42:talking_on_a_cell_phone",
+   "mp4_hold_phone"
+  ],
+  "nghe điện thoại": [
+   "mixamo42:calling",
+   "mixamo42:talking_on_phone",
+   "mixamo42:talking_on_a_cell_phone",
+   "mp4_hold_phone"
+  ],
+  "gọi điện thoại": [
+   "mixamo42:calling",
+   "mixamo42:talking_on_phone",
+   "mixamo42:talking_on_a_cell_phone",
+   "mp4_hold_phone"
+  ],
+  "nhắn tin": [
+   "mixamo42:texting",
+   "mixamo42:texting_while_standing",
+   "mixamo42:standing_using_touchscreen_tablet"
+  ],
+  "bấm điện thoại": [
+   "mixamo42:texting",
+   "mixamo42:texting_while_standing",
+   "mixamo42:standing_using_touchscreen_tablet"
+  ],
+  "lướt điện thoại": [
+   "mixamo42:texting",
+   "mixamo42:texting_while_standing",
+   "mixamo42:standing_using_touchscreen_tablet"
+  ],
+  "nhún vai": [
+   "mixamo42:shrugging",
+   "mixamo42:bbs_emote_shrug",
+   "mixamo42:whatever_gesture"
+  ],
+  "nhún": [
+   "mixamo42:shrugging",
+   "mixamo42:bbs_emote_shrug",
+   "mixamo42:whatever_gesture"
+  ],
+  "chẳng sao": [
+   "mixamo42:shrugging",
+   "mixamo42:bbs_emote_shrug",
+   "mixamo42:whatever_gesture"
+  ],
+  "bối rối": [
+   "mixamo42:bbs_emote_confused",
+   "mixamo42:surprised",
+   "sitting_disbelief",
+   "sitting_dazed",
+   "mp4_react_shock"
+  ],
+  "lúng túng": [
+   "mixamo42:bbs_emote_confused",
+   "mixamo42:surprised",
+   "sitting_disbelief",
+   "sitting_dazed",
+   "mp4_react_shock"
+  ],
+  "ngơ ngác": [
+   "mixamo42:bbs_emote_confused",
+   "mixamo42:surprised",
+   "sitting_disbelief",
+   "sitting_dazed",
+   "mp4_react_shock"
+  ],
+  "giận": [
+   "mixamo42:angry",
+   "mixamo42:angry_gesture",
+   "tuc_gian_vung_tay",
+   "mixamo42:annoyed_head_shake"
+  ],
+  "tức giận": [
+   "mixamo42:angry",
+   "mixamo42:angry_gesture",
+   "tuc_gian_vung_tay",
+   "mixamo42:annoyed_head_shake"
+  ],
+  "nổi giận": [
+   "mixamo42:angry",
+   "mixamo42:angry_gesture",
+   "tuc_gian_vung_tay",
+   "mixamo42:annoyed_head_shake"
+  ],
+  "buồn": [
+   "mixamo42:sad_walk",
+   "mixamo42:sad_idle",
+   "mixamo42:disappointed",
+   "mixamo42:bored"
+  ],
+  "buồn bã": [
+   "mixamo42:sad_walk",
+   "mixamo42:sad_idle",
+   "mixamo42:disappointed",
+   "mixamo42:bored"
+  ],
+  "ủ rũ": [
+   "mixamo42:sad_walk",
+   "mixamo42:sad_idle",
+   "mixamo42:disappointed",
+   "mixamo42:bored"
+  ],
+  "vui vẻ": [
+   "mixamo42:happy",
+   "mixamo42:happy_idle",
+   "mixamo42:happy_walk",
+   "mixamo42:excited"
+  ],
+  "hớn hở": [
+   "mixamo42:happy",
+   "mixamo42:happy_idle",
+   "mixamo42:happy_walk",
+   "mixamo42:excited"
+  ],
+  "thở phào": [
+   "mixamo42:relieved_sigh",
+   "mixamo42:breathing_idle"
+  ],
+  "nhẹ nhõm": [
+   "mixamo42:relieved_sigh",
+   "mixamo42:breathing_idle"
+  ],
+  "thở ra": [
+   "mixamo42:relieved_sigh",
+   "mixamo42:breathing_idle"
+  ],
+  "thở hổn hển": [
+   "mixamo42:laying_breathless",
+   "mixamo42:running_tired",
+   "mixamo42:bbs_emote_exhausted"
+  ],
+  "thở dốc": [
+   "mixamo42:laying_breathless",
+   "mixamo42:running_tired",
+   "mixamo42:bbs_emote_exhausted"
+  ],
+  "thở gấp": [
+   "mixamo42:laying_breathless",
+   "mixamo42:running_tired",
+   "mixamo42:bbs_emote_exhausted"
+  ],
+  "lau mồ hôi": [
+   "mixamo42:wiping_sweat",
+   "mp4_sweat_wipe"
+  ],
+  "lau trán": [
+   "mixamo42:wiping_sweat",
+   "mp4_sweat_wipe"
+  ],
+  "lau mặt": [
+   "mixamo42:wiping_sweat",
+   "mp4_sweat_wipe"
+  ],
+  "ôm mặt": [
+   "mixamo42:bbs_emote_facepalm"
+  ],
+  "úp mặt": [
+   "mixamo42:bbs_emote_facepalm"
+  ],
+  "che mặt": [
+   "mixamo42:bbs_emote_facepalm"
+  ],
+  "vỗ tay": [
+   "mixamo42:clapping",
+   "mixamo42:standing_clap",
+   "mixamo42:bbs_emote_clapping"
+  ],
+  "hoan hô": [
+   "mixamo42:clapping",
+   "mixamo42:standing_clap",
+   "mixamo42:bbs_emote_clapping"
+  ],
+  "vỗ": [
+   "mixamo42:clapping",
+   "mixamo42:standing_clap",
+   "mixamo42:bbs_emote_clapping"
+  ],
+  "reo hò": [
+   "mixamo42:cheering",
+   "mixamo42:standing_cheering",
+   "mixamo42:victory",
+   "mixamo42:victory_idle"
+  ],
+  "hò reo": [
+   "mixamo42:cheering",
+   "mixamo42:standing_cheering",
+   "mixamo42:victory",
+   "mixamo42:victory_idle"
+  ],
+  "cổ vũ": [
+   "mixamo42:cheering",
+   "mixamo42:standing_cheering",
+   "mixamo42:victory",
+   "mixamo42:victory_idle"
+  ],
+  "giơ ngón cái": [
+   "mixamo42:standing_thumbs_up",
+   "mixamo42:sitting_thumbs_up"
+  ],
+  "tán thành": [
+   "mixamo42:standing_thumbs_up",
+   "mixamo42:sitting_thumbs_up"
+  ],
+  "khen": [
+   "mixamo42:standing_thumbs_up",
+   "mixamo42:sitting_thumbs_up"
+  ],
+  "giơ tay": [
+   "mixamo42:hand_raising",
+   "mixamo42:reaching_out"
+  ],
+  "giơ lên": [
+   "mixamo42:hand_raising",
+   "mixamo42:reaching_out"
+  ],
+  "giơ cao": [
+   "mixamo42:hand_raising",
+   "mixamo42:reaching_out"
+  ],
+  "với tay": [
+   "mixamo42:reaching_out",
+   "mp4_cabinet_reach",
+   "mixamo42:arm_stretching"
+  ],
+  "vươn tay": [
+   "mixamo42:reaching_out",
+   "mp4_cabinet_reach",
+   "mixamo42:arm_stretching"
+  ],
+  "vươn vai": [
+   "mixamo42:arm_stretching",
+   "mixamo42:neck_stretching",
+   "mixamo42:warming_up"
+  ],
+  "giãn người": [
+   "mixamo42:arm_stretching",
+   "mixamo42:neck_stretching",
+   "mixamo42:warming_up"
+  ],
+  "duỗi người": [
+   "mixamo42:arm_stretching",
+   "mixamo42:neck_stretching",
+   "mixamo42:warming_up"
+  ],
+  "dựa": [
+   "mixamo42:leaning_on_a_wall",
+   "mixamo42:leaning",
+   "mp4_lean_rail"
+  ],
+  "dựa vào": [
+   "mixamo42:leaning_on_a_wall",
+   "mixamo42:leaning",
+   "mp4_lean_rail"
+  ],
+  "tựa": [
+   "mixamo42:leaning_on_a_wall",
+   "mixamo42:leaning",
+   "mp4_lean_rail"
+  ],
+  "núp": [
+   "mixamo42:hiding",
+   "mp4_hide",
+   "mixamo42:hiding_grab"
+  ],
+  "nấp": [
+   "mixamo42:hiding",
+   "mp4_hide",
+   "mixamo42:hiding_grab"
+  ],
+  "trốn": [
+   "mixamo42:hiding",
+   "mp4_hide",
+   "mixamo42:hiding_grab"
+  ],
+  "rón rén": [
+   "mixamo42:sneak_walk",
+   "mixamo42:sneaking_forward"
+  ],
+  "lén": [
+   "mixamo42:sneak_walk",
+   "mixamo42:sneaking_forward"
+  ],
+  "len lén": [
+   "mixamo42:sneak_walk",
+   "mixamo42:sneaking_forward"
+  ],
+  "ló đầu": [
+   "mp4_out_peek",
+   "mixamo42:femme_peek_around_corner"
+  ],
+  "ló ra": [
+   "mp4_out_peek",
+   "mixamo42:femme_peek_around_corner"
+  ],
+  "thò đầu": [
+   "mp4_out_peek",
+   "mixamo42:femme_peek_around_corner"
+  ],
+  "lục": [
+   "mixamo42:rummaging",
+   "mixamo42:searching_pockets",
+   "mp4_search"
+  ],
+  "lục lọi": [
+   "mixamo42:rummaging",
+   "mixamo42:searching_pockets",
+   "mp4_search"
+  ],
+  "lục túi": [
+   "mixamo42:rummaging",
+   "mixamo42:searching_pockets",
+   "mp4_search"
+  ],
+  "kiểm tra": [
+   "mixamo42:inspecting",
+   "mixamo42:standing_idle_03_examine",
+   "mixamo42:checking_dice"
+  ],
+  "xem xét": [
+   "mixamo42:inspecting",
+   "mixamo42:standing_idle_03_examine",
+   "mixamo42:checking_dice"
+  ],
+  "soi": [
+   "mixamo42:inspecting",
+   "mixamo42:standing_idle_03_examine",
+   "mixamo42:checking_dice"
+  ],
+  "làm việc": [
+   "mixamo42:working_on_device",
+   "mp4_sit_work"
+  ],
+  "thao tác": [
+   "mixamo42:working_on_device",
+   "mp4_sit_work"
+  ],
+  "lau": [
+   "lau_xe",
+   "mp4_don_phong"
+  ],
+  "lau chùi": [
+   "lau_xe",
+   "mp4_don_phong"
+  ],
+  "quét": [
+   "lau_xe",
+   "mp4_don_phong"
+  ],
+  "đào": [
+   "mixamo42:digging",
+   "mp4_dao_dat",
+   "mp4_vac_xeng"
+  ],
+  "đào đất": [
+   "mixamo42:digging",
+   "mp4_dao_dat",
+   "mp4_vac_xeng"
+  ],
+  "xới": [
+   "mixamo42:digging",
+   "mp4_dao_dat",
+   "mp4_vac_xeng"
+  ],
+  "trồng": [
+   "mixamo42:plant_tree",
+   "mixamo42:dig_and_plant_seeds",
+   "mixamo42:plant_a_plant",
+   "mp4_cay_trong"
+  ],
+  "trồng cây": [
+   "mixamo42:plant_tree",
+   "mixamo42:dig_and_plant_seeds",
+   "mixamo42:plant_a_plant",
+   "mp4_cay_trong"
+  ],
+  "gieo hạt": [
+   "mixamo42:plant_tree",
+   "mixamo42:dig_and_plant_seeds",
+   "mixamo42:plant_a_plant",
+   "mp4_cay_trong"
+  ],
+  "tưới": [
+   "mixamo42:watering",
+   "mp4_nuoc_tuoi"
+  ],
+  "tưới cây": [
+   "mixamo42:watering",
+   "mp4_nuoc_tuoi"
+  ],
+  "tưới nước": [
+   "mixamo42:watering",
+   "mp4_nuoc_tuoi"
+  ],
+  "hái": [
+   "mixamo42:pick_fruit",
+   "mixamo42:harvesting",
+   "mixamo42:pull_plant"
+  ],
+  "hái quả": [
+   "mixamo42:pick_fruit",
+   "mixamo42:harvesting",
+   "mixamo42:pull_plant"
+  ],
+  "hái trái": [
+   "mixamo42:pick_fruit",
+   "mixamo42:harvesting",
+   "mixamo42:pull_plant"
+  ],
+  "câu cá": [
+   "mixamo42:fishing_idle"
+  ],
+  "ngồi câu": [
+   "mixamo42:fishing_idle"
+  ],
+  "thả câu": [
+   "mixamo42:fishing_idle"
+  ],
+  "chèo": [
+   "mixamo42:paddling"
+  ],
+  "chèo thuyền": [
+   "mixamo42:paddling"
+  ],
+  "chèo xuồng": [
+   "mixamo42:paddling"
+  ],
+  "lái xe": [
+   "mixamo42:driving",
+   "mp4_lai_ngoi_xe"
+  ],
+  "lái": [
+   "mixamo42:driving",
+   "mp4_lai_ngoi_xe"
+  ],
+  "cầm lái": [
+   "mixamo42:driving",
+   "mp4_lai_ngoi_xe"
+  ],
+  "lên xe": [
+   "mixamo42:entering_car"
+  ],
+  "bước lên xe": [
+   "mixamo42:entering_car"
+  ],
+  "leo lên xe": [
+   "mixamo42:entering_car"
+  ],
+  "xuống xe": [
+   "mixamo42:exiting_car"
+  ],
+  "bước xuống xe": [
+   "mixamo42:exiting_car"
+  ],
+  "cưỡi": [
+   "mixamo42:bbs_riding",
+   "mp4_ride",
+   "mixamo42:bbs_riding_idle"
+  ],
+  "cưỡi ngựa": [
+   "mixamo42:bbs_riding",
+   "mp4_ride",
+   "mixamo42:bbs_riding_idle"
+  ],
+  "đạp xe": [
+   "mixamo42:bbs_riding",
+   "mp4_ride",
+   "mixamo42:bbs_riding_idle"
+  ],
+  "bấm còi": [
+   "mixamo42:honking_horn"
+  ],
+  "bóp còi": [
+   "mixamo42:honking_horn"
+  ],
+  "xuống cầu thang": [
+   "mixamo42:descending_stairs",
+   "mp4_buoc_xuong"
+  ],
+  "đi xuống": [
+   "mixamo42:descending_stairs",
+   "mp4_buoc_xuong"
+  ],
+  "bước xuống": [
+   "mixamo42:descending_stairs",
+   "mp4_buoc_xuong"
+  ],
+  "lên cầu thang": [
+   "mixamo42:ascending_stairs",
+   "mixamo42:walking_up_the_stairs",
+   "mp4_cau_leo_thang"
+  ],
+  "đi lên": [
+   "mixamo42:ascending_stairs",
+   "mixamo42:walking_up_the_stairs",
+   "mp4_cau_leo_thang"
+  ],
+  "bước lên": [
+   "mixamo42:ascending_stairs",
+   "mixamo42:walking_up_the_stairs",
+   "mp4_cau_leo_thang"
+  ],
+  "đi vào": [
+   "mixamo42:entry",
+   "mixamo42:walk_forward",
+   "walk",
+   "mixamo42:medium_step_forward",
+   "mp4_buoc_toi"
+  ],
+  "bước vào nhà": [
+   "mixamo42:entry",
+   "mixamo42:walk_forward",
+   "walk",
+   "mixamo42:medium_step_forward",
+   "mp4_buoc_toi"
+  ],
+  "đi ra": [
+   "mp4_bo_di",
+   "walk",
+   "mixamo42:walk_to_stop"
+  ],
+  "bước ra": [
+   "mp4_bo_di",
+   "walk",
+   "mixamo42:walk_to_stop"
+  ],
+  "ra ngoài": [
+   "mp4_bo_di",
+   "walk",
+   "mixamo42:walk_to_stop"
+  ],
+  "dừng": [
+   "mp4_dung_lai",
+   "mixamo42:walk_to_stop",
+   "mixamo42:run_to_stop",
+   "mixamo42:stop_walking"
+  ],
+  "dừng lại": [
+   "mp4_dung_lai",
+   "mixamo42:walk_to_stop",
+   "mixamo42:run_to_stop",
+   "mixamo42:stop_walking"
+  ],
+  "khựng lại": [
+   "mp4_dung_lai",
+   "mixamo42:walk_to_stop",
+   "mixamo42:run_to_stop",
+   "mixamo42:stop_walking"
+  ],
+  "đi vòng": [
+   "mixamo42:walk_in_circle",
+   "mixamo42:pacing_and_talking_on_a_phone",
+   "mp4_night_walk"
+  ],
+  "đi quanh": [
+   "mixamo42:walk_in_circle",
+   "mixamo42:pacing_and_talking_on_a_phone",
+   "mp4_night_walk"
+  ],
+  "đi đi lại lại": [
+   "mixamo42:walk_in_circle",
+   "mixamo42:pacing_and_talking_on_a_phone",
+   "mp4_night_walk"
+  ],
+  "đi lê": [
+   "mixamo42:shuffling",
+   "mixamo42:injured_walking"
+  ],
+  "lê bước": [
+   "mixamo42:shuffling",
+   "mixamo42:injured_walking"
+  ],
+  "lê lết": [
+   "mixamo42:shuffling",
+   "mixamo42:injured_walking"
+  ],
+  "đi khập khiễng": [
+   "mixamo42:injured_walk",
+   "mixamo42:injured_idle",
+   "mixamo42:injured_run"
+  ],
+  "khập khiễng": [
+   "mixamo42:injured_walk",
+   "mixamo42:injured_idle",
+   "mixamo42:injured_run"
+  ],
+  "đau chân": [
+   "mixamo42:injured_walk",
+   "mixamo42:injured_idle",
+   "mixamo42:injured_run"
+  ],
+  "đau đớn": [
+   "mixamo42:agony",
+   "mixamo42:pain_gesture",
+   "mixamo42:laying_moaning"
+  ],
+  "quằn quại": [
+   "mixamo42:agony",
+   "mixamo42:pain_gesture",
+   "mixamo42:laying_moaning"
+  ],
+  "ho": [
+   "mixamo42:laying_mild_cough",
+   "mixamo42:laying_severe_cough"
+  ],
+  "ho khan": [
+   "mixamo42:laying_mild_cough",
+   "mixamo42:laying_severe_cough"
+  ],
+  "ho sặc sụa": [
+   "mixamo42:laying_mild_cough",
+   "mixamo42:laying_severe_cough"
+  ],
+  "hắt hơi": [
+   "mixamo42:bbs_emote_sneeze"
+  ],
+  "hắt xì": [
+   "mixamo42:bbs_emote_sneeze"
+  ],
+  "nôn": [
+   "mixamo42:laying_vomiting"
+  ],
+  "ói": [
+   "mixamo42:laying_vomiting"
+  ],
+  "buồn nôn": [
+   "mixamo42:laying_vomiting"
+  ],
+  "ôm bụng": [
+   "mixamo42:shoulder_rubbing",
+   "sitting_rubbing_arm"
+  ],
+  "xoa vai": [
+   "mixamo42:shoulder_rubbing",
+   "sitting_rubbing_arm"
+  ],
+  "xoa tay": [
+   "mixamo42:shoulder_rubbing",
+   "sitting_rubbing_arm"
+  ],
+  "vuốt ve": [
+   "mixamo42:petting",
+   "mixamo42:petting_animal",
+   "mixamo42:patting"
+  ],
+  "vuốt": [
+   "mixamo42:petting",
+   "mixamo42:petting_animal",
+   "mixamo42:patting"
+  ],
+  "xoa đầu": [
+   "mixamo42:petting",
+   "mixamo42:petting_animal",
+   "mixamo42:patting"
+  ],
+  "hôn": [
+   "mixamo42:kiss",
+   "mixamo42:blow_a_kiss"
+  ],
+  "hôn gió": [
+   "mixamo42:kiss",
+   "mixamo42:blow_a_kiss"
+  ],
+  "thơm": [
+   "mixamo42:kiss",
+   "mixamo42:blow_a_kiss"
+  ],
+  "cầu nguyện": [
+   "mixamo42:praying"
+  ],
+  "khấn": [
+   "mixamo42:praying"
+  ],
+  "cúng": [
+   "mixamo42:praying"
+  ],
+  "đe dọa": [
+   "mixamo42:threatening",
+   "mp4_threaten",
+   "mixamo42:bbs_emote_threatening"
+  ],
+  "dọa": [
+   "mixamo42:threatening",
+   "mp4_threaten",
+   "mixamo42:bbs_emote_threatening"
+  ],
+  "hăm dọa": [
+   "mixamo42:threatening",
+   "mp4_threaten",
+   "mixamo42:bbs_emote_threatening"
+  ],
+  "khiêu khích": [
+   "mixamo42:taunt",
+   "mixamo42:taunt_gesture",
+   "mixamo42:insult"
+  ],
+  "trêu": [
+   "mixamo42:taunt",
+   "mixamo42:taunt_gesture",
+   "mixamo42:insult"
+  ],
+  "trêu chọc": [
+   "mixamo42:taunt",
+   "mixamo42:taunt_gesture",
+   "mixamo42:insult"
+  ],
+  "xua tay": [
+   "mixamo42:dismissing_gesture"
+  ],
+  "phẩy tay": [
+   "mixamo42:dismissing_gesture"
+  ],
+  "xua đuổi": [
+   "mixamo42:dismissing_gesture"
+  ],
+  "bĩu môi": [
+   "mixamo42:pouting"
+  ],
+  "hờn dỗi": [
+   "mixamo42:pouting"
+  ],
+  "dỗi": [
+   "mixamo42:pouting"
+  ],
+  "ngạo mạn": [
+   "mixamo42:being_cocky",
+   "mixamo42:strut_walking",
+   "mixamo42:swagger_walk"
+  ],
+  "vênh váo": [
+   "mixamo42:being_cocky",
+   "mixamo42:strut_walking",
+   "mixamo42:swagger_walk"
+  ],
+  "tự mãn": [
+   "mixamo42:being_cocky",
+   "mixamo42:strut_walking",
+   "mixamo42:swagger_walk"
+  ],
+  "chào hỏi": [
+   "mixamo42:standing_greeting",
+   "mixamo42:waving",
+   "mp4_loi_xin"
+  ],
+  "chào mừng": [
+   "mixamo42:standing_greeting",
+   "mixamo42:waving",
+   "mp4_loi_xin"
+  ],
+  "đón tiếp": [
+   "mixamo42:standing_greeting",
+   "mixamo42:waving",
+   "mp4_loi_xin"
+  ],
+  "xin lỗi": [
+   "mp4_loi_xin",
+   "mixamo42:thankful"
+  ],
+  "xin": [
+   "mp4_loi_xin",
+   "mixamo42:thankful"
+  ],
+  "năn nỉ": [
+   "mp4_loi_xin",
+   "mixamo42:thankful"
+  ],
+  "cảm ơn": [
+   "mixamo42:thankful",
+   "mixamo42:bbs_emote_bow"
+  ],
+  "cám ơn": [
+   "mixamo42:thankful",
+   "mixamo42:bbs_emote_bow"
+  ],
+  "biết ơn": [
+   "mixamo42:thankful",
+   "mixamo42:bbs_emote_bow"
+  ],
+  "giúp": [
+   "mixamo42:helping_out"
+  ],
+  "giúp đỡ": [
+   "mixamo42:helping_out"
+  ],
+  "giúp đỡ nhau": [
+   "mixamo42:helping_out"
+  ],
+  "họp": [
+   "mixamo42:having_a_meeting__male",
+   "mixamo42:having_a_meeting__female",
+   "mp4_chuyen_nhom_noi"
+  ],
+  "họp hành": [
+   "mixamo42:having_a_meeting__male",
+   "mixamo42:having_a_meeting__female",
+   "mp4_chuyen_nhom_noi"
+  ],
+  "họp mặt": [
+   "mixamo42:having_a_meeting__male",
+   "mixamo42:having_a_meeting__female",
+   "mp4_chuyen_nhom_noi"
+  ],
+  "nâng": [
+   "mixamo42:lifting",
+   "mixamo42:lifting_object",
+   "mp4_box_carry",
+   "mixamo42:carrying"
+  ],
+  "nâng lên": [
+   "mixamo42:lifting",
+   "mixamo42:lifting_object",
+   "mp4_box_carry",
+   "mixamo42:carrying"
+  ],
+  "bê": [
+   "mixamo42:lifting",
+   "mixamo42:lifting_object",
+   "mp4_box_carry",
+   "mixamo42:carrying"
+  ],
+  "mang": [
+   "mixamo42:carrying",
+   "mp4_carry_walk",
+   "mp4_vac_xeng",
+   "mp4_back_bag_hold"
+  ],
+  "mang theo": [
+   "mixamo42:carrying",
+   "mp4_carry_walk",
+   "mp4_vac_xeng",
+   "mp4_back_bag_hold"
+  ],
+  "vác": [
+   "mp4_back_bag_hold",
+   "keo_balo",
+   "mixamo42:walk_with_briefcase"
+  ],
+  "di chuyển vật": [
+   "mixamo42:moving_object"
+  ],
+  "dời": [
+   "mixamo42:moving_object"
+  ],
+  "chuyển đồ": [
+   "mixamo42:moving_object"
+  ],
+  "chụp ảnh": [
+   "mp4_anh_chup",
+   "mp4_chup_vat"
+  ],
+  "chụp hình": [
+   "mp4_anh_chup",
+   "mp4_chup_vat"
+  ],
+  "chụp": [
+   "mp4_anh_chup",
+   "mp4_chup_vat"
+  ],
+  "chơi bài": [
+   "mixamo42:cards",
+   "mixamo42:gaming",
+   "mp4_bai_choi_ngoi"
+  ],
+  "đánh bài": [
+   "mixamo42:cards",
+   "mixamo42:gaming",
+   "mp4_bai_choi_ngoi"
+  ],
+  "chơi game": [
+   "mixamo42:cards",
+   "mixamo42:gaming",
+   "mp4_bai_choi_ngoi"
+  ],
+  "chơi đàn": [
+   "mixamo42:guitar_playing",
+   "mixamo42:piano_playing"
+  ],
+  "đánh đàn": [
+   "mixamo42:guitar_playing",
+   "mixamo42:piano_playing"
+  ],
+  "chơi guitar": [
+   "mixamo42:guitar_playing",
+   "mixamo42:piano_playing"
+  ],
+  "chơi trống": [
+   "mixamo42:playing_drums"
+  ],
+  "đánh trống": [
+   "mixamo42:playing_drums"
+  ],
+  "gõ trống": [
+   "mixamo42:playing_drums"
+  ],
+  "lắc": [
+   "mixamo42:shaking_dice",
+   "mixamo42:shaking_it_off",
+   "mixamo42:shake_gesture"
+  ],
+  "lắc lắc": [
+   "mixamo42:shaking_dice",
+   "mixamo42:shaking_it_off",
+   "mixamo42:shake_gesture"
+  ],
+  "lắc xúc xắc": [
+   "mixamo42:shaking_dice",
+   "mixamo42:shaking_it_off",
+   "mixamo42:shake_gesture"
+  ],
+  "tập thể dục": [
+   "mixamo42:warming_up",
+   "mixamo42:push_up",
+   "mixamo42:situps",
+   "mixamo42:jumping_rope"
+  ],
+  "tập": [
+   "mixamo42:warming_up",
+   "mixamo42:push_up",
+   "mixamo42:situps",
+   "mixamo42:jumping_rope"
+  ],
+  "khởi động": [
+   "mixamo42:warming_up",
+   "mixamo42:push_up",
+   "mixamo42:situps",
+   "mixamo42:jumping_rope"
+  ],
+  "trượt": [
+   "mixamo42:slipping",
+   "mixamo42:edge_slip",
+   "mixamo42:tripping",
+   "mixamo42:skateboarding"
+  ],
+  "trượt chân": [
+   "mixamo42:slipping",
+   "mixamo42:edge_slip",
+   "mixamo42:tripping",
+   "mixamo42:skateboarding"
+  ],
+  "trượt ván": [
+   "mixamo42:slipping",
+   "mixamo42:edge_slip",
+   "mixamo42:tripping",
+   "mixamo42:skateboarding"
+  ],
+  "ngã": [
+   "mixamo42:falling_down",
+   "mixamo42:fall_over",
+   "mixamo42:fall_flat",
+   "mp4_nga_xuong",
+   "mixamo42:falling_from_losing_balance"
+  ],
+  "té": [
+   "mixamo42:falling_down",
+   "mixamo42:fall_over",
+   "mixamo42:fall_flat",
+   "mp4_nga_xuong",
+   "mixamo42:falling_from_losing_balance"
+  ],
+  "ngã xuống": [
+   "mixamo42:falling_down",
+   "mixamo42:fall_over",
+   "mixamo42:fall_flat",
+   "mp4_nga_xuong",
+   "mixamo42:falling_from_losing_balance"
+  ],
+  "rơi": [
+   "mixamo42:falling",
+   "mixamo42:dropping",
+   "mixamo42:bbs_falling",
+   "mixamo42:falling_idle"
+  ],
+  "rớt": [
+   "mixamo42:falling",
+   "mixamo42:dropping",
+   "mixamo42:bbs_falling",
+   "mixamo42:falling_idle"
+  ],
+  "rơi xuống": [
+   "mixamo42:falling",
+   "mixamo42:dropping",
+   "mixamo42:bbs_falling",
+   "mixamo42:falling_idle"
+  ],
+  "tiếp đất": [
+   "mixamo42:landing",
+   "mixamo42:hard_landing",
+   "mixamo42:bbs_land"
+  ],
+  "đáp xuống": [
+   "mixamo42:landing",
+   "mixamo42:hard_landing",
+   "mixamo42:bbs_land"
+  ],
+  "hạ cánh": [
+   "mixamo42:landing",
+   "mixamo42:hard_landing",
+   "mixamo42:bbs_land"
+  ],
+  "bay": [
+   "mixamo42:bbs_flying",
+   "mixamo42:floating",
+   "mixamo42:flying",
+   "mp4_float_glide"
+  ],
+  "bay lên": [
+   "mixamo42:bbs_flying",
+   "mixamo42:floating",
+   "mixamo42:flying",
+   "mp4_float_glide"
+  ],
+  "lơ lửng": [
+   "mixamo42:bbs_flying",
+   "mixamo42:floating",
+   "mixamo42:flying",
+   "mp4_float_glide"
+  ],
+  "biến mất": [
+   "mp4_vanish",
+   "mp4_appear_behind",
+   "mixamo42:emerging"
+  ],
+  "tan biến": [
+   "mp4_vanish",
+   "mp4_appear_behind",
+   "mixamo42:emerging"
+  ],
+  "xuất hiện": [
+   "mp4_vanish",
+   "mp4_appear_behind",
+   "mixamo42:emerging"
+  ],
+  "lòi ra": [
+   "mixamo42:emerging"
+  ],
+  "trồi lên": [
+   "mixamo42:emerging"
+  ],
+  "nhô lên": [
+   "mixamo42:emerging"
+  ],
+  "bị thương": [
+   "mixamo42:injured_idle",
+   "mixamo42:injured_walk",
+   "injured_stumble_idle"
+  ],
+  "thương tích": [
+   "mixamo42:injured_idle",
+   "mixamo42:injured_walk",
+   "injured_stumble_idle"
+  ],
+  "bị đau": [
+   "mixamo42:injured_idle",
+   "mixamo42:injured_walk",
+   "injured_stumble_idle"
+  ],
+  "bị bắt": [
+   "mixamo42:grab_and_slam",
+   "mp4_grab",
+   "mixamo42:restrain",
+   "mixamo42:taken_hostage___victim"
+  ],
+  "bắt giữ": [
+   "mixamo42:grab_and_slam",
+   "mp4_grab",
+   "mixamo42:restrain",
+   "mixamo42:taken_hostage___victim"
+  ],
+  "bắt": [
+   "mixamo42:grab_and_slam",
+   "mp4_grab",
+   "mixamo42:restrain",
+   "mixamo42:taken_hostage___victim"
+  ],
+  "thoát": [
+   "mixamo42:evading_a_threat",
+   "mixamo42:jump_away"
+  ],
+  "thoát khỏi": [
+   "mixamo42:evading_a_threat",
+   "mixamo42:jump_away"
+  ],
+  "né": [
+   "mixamo42:evading_a_threat",
+   "mixamo42:jump_away"
+  ],
+  "đánh nhau": [
+   "mp4_fight",
+   "mp4_lunge"
+  ],
+  "đánh": [
+   "mp4_fight",
+   "mp4_lunge"
+  ],
+  "đấm": [
+   "mp4_fight",
+   "mp4_lunge"
+  ],
+  "gầm": [
+   "mixamo42:roar",
+   "mp4_roar"
+  ],
+  "gầm gừ": [
+   "mixamo42:roar",
+   "mp4_roar"
+  ],
+  "gầm lên": [
+   "mixamo42:roar",
+   "mp4_roar"
+  ],
+  "thất bại": [
+   "mixamo42:defeat",
+   "mixamo42:defeat_idle",
+   "mixamo42:loser",
+   "mixamo42:rejected"
+  ],
+  "thua": [
+   "mixamo42:defeat",
+   "mixamo42:defeat_idle",
+   "mixamo42:loser",
+   "mixamo42:rejected"
+  ],
+  "bị đánh bại": [
+   "mixamo42:defeat",
+   "mixamo42:defeat_idle",
+   "mixamo42:loser",
+   "mixamo42:rejected"
+  ],
+  "chiến thắng": [
+   "mixamo42:victory",
+   "mixamo42:victory_idle",
+   "mixamo42:sitting_victory"
+  ],
+  "thắng": [
+   "mixamo42:victory",
+   "mixamo42:victory_idle",
+   "mixamo42:sitting_victory"
+  ],
+  "thắng cuộc": [
+   "mixamo42:victory",
+   "mixamo42:victory_idle",
+   "mixamo42:sitting_victory"
+  ],
+  "đập": [
+   "mixamo42:grab_and_slam",
+   "mp4_cua_dap"
+  ],
+  "đập bàn": [
+   "mixamo42:grab_and_slam",
+   "mp4_cua_dap"
+  ],
+  "đập mạnh": [
+   "mixamo42:grab_and_slam",
+   "mp4_cua_dap"
+  ],
+  "dán": [
+   "mp4_bang_dung_ghim_nhin",
+   "mp4_ban_cong_dung"
+  ],
+  "dán lên": [
+   "mp4_bang_dung_ghim_nhin",
+   "mp4_ban_cong_dung"
+  ],
+  "treo": [
+   "mp4_bang_dung_ghim_nhin",
+   "mp4_ban_cong_dung"
+  ],
+  "đeo": [
+   "mp4_deo",
+   "mp4_cloth_hold",
+   "mixamo42:check_shoe"
+  ],
+  "đội": [
+   "mp4_deo",
+   "mp4_cloth_hold",
+   "mixamo42:check_shoe"
+  ],
+  "mặc": [
+   "mp4_deo",
+   "mp4_cloth_hold",
+   "mixamo42:check_shoe"
+  ],
+  "lấy": [
+   "mixamo42:taking_item",
+   "mixamo42:pick_up_item",
+   "mixamo42:reaching_out"
+  ],
+  "lấy ra": [
+   "mixamo42:taking_item",
+   "mixamo42:pick_up_item",
+   "mixamo42:reaching_out"
+  ],
+  "lấy đồ": [
+   "mixamo42:taking_item",
+   "mixamo42:pick_up_item",
+   "mixamo42:reaching_out"
+  ],
+  "bỏ vào": [
+   "mixamo42:putting_down",
+   "mp4_back_bag_hold",
+   "mixamo42:searching_pockets",
+   "mp4_hide"
+  ],
+  "cho vào": [
+   "mixamo42:putting_down",
+   "mp4_back_bag_hold",
+   "mixamo42:searching_pockets",
+   "mp4_hide"
+  ],
+  "nhét": [
+   "mixamo42:putting_down",
+   "mp4_back_bag_hold",
+   "mixamo42:searching_pockets",
+   "mp4_hide"
+  ],
+  "gửi": [
+   "mixamo42:sending_fax",
+   "mp4_giay_phat",
+   "mp4_dua_goi"
+  ],
+  "gửi đi": [
+   "mixamo42:sending_fax",
+   "mp4_giay_phat",
+   "mp4_dua_goi"
+  ],
+  "gửi thư": [
+   "mixamo42:sending_fax",
+   "mp4_giay_phat",
+   "mp4_dua_goi"
+  ],
+  "mua": [
+   "mixamo42:walking_with_shopping_bag",
+   "mp4_dua_tien",
+   "mp4_cash_hold"
+  ],
+  "mua sắm": [
+   "mixamo42:walking_with_shopping_bag",
+   "mp4_dua_tien",
+   "mp4_cash_hold"
+  ],
+  "đi chợ": [
+   "mixamo42:walking_with_shopping_bag",
+   "mp4_dua_tien",
+   "mp4_cash_hold"
+  ],
+  "xếp hàng": [
+   "mp4_canh_dung_nhau",
+   "mp4_group_stand",
+   "mp4_canh_dung"
+  ],
+  "đứng thành hàng": [
+   "mp4_canh_dung_nhau",
+   "mp4_group_stand",
+   "mp4_canh_dung"
+  ],
+  "đứng cạnh": [
+   "mp4_canh_dung_nhau",
+   "mp4_group_stand",
+   "mp4_canh_dung"
+  ],
+  "đứng trước cửa": [
+   "mp4_dung_gac",
+   "mp4_door_stand",
+   "mp4_cong_dung_truoc"
+  ],
+  "đứng chắn": [
+   "mp4_dung_gac",
+   "mp4_door_stand",
+   "mp4_cong_dung_truoc"
+  ],
+  "đứng canh": [
+   "mp4_dung_gac",
+   "mp4_door_stand",
+   "mp4_cong_dung_truoc"
+  ],
+  "đứng cầm": [
+   "mp4_dung_nhin",
+   "mp4_cho_dung",
+   "mp4_stand_talk",
+   "mixamo42:ready_idle"
+  ],
+  "đứng nhìn": [
+   "mp4_dung_nhin",
+   "mp4_cho_dung",
+   "mp4_stand_talk",
+   "mixamo42:ready_idle"
+  ],
+  "đứng nói": [
+   "mp4_dung_nhin",
+   "mp4_cho_dung",
+   "mp4_stand_talk",
+   "mixamo42:ready_idle"
+  ],
+  "ngồi chờ": [
+   "mixamo42:seated_idle",
+   "sitting_idle",
+   "mp4_nghe_ngoi",
+   "mp4_ngoi_thup"
+  ],
+  "ngồi nghỉ": [
+   "mixamo42:seated_idle",
+   "sitting_idle",
+   "mp4_nghe_ngoi",
+   "mp4_ngoi_thup"
+  ],
+  "nghỉ": [
+   "mixamo42:seated_idle",
+   "sitting_idle",
+   "mp4_nghe_ngoi",
+   "mp4_ngoi_thup"
+  ],
+  "ngồi xổm": [
+   "mp4_ngoi_thup",
+   "mp4_mat_sit",
+   "mp4_crouch"
+  ],
+  "ngồi thụp xuống": [
+   "mp4_ngoi_thup",
+   "mp4_mat_sit",
+   "mp4_crouch"
+  ],
+  "ngồi chồm hổm": [
+   "mp4_ngoi_thup",
+   "mp4_mat_sit",
+   "mp4_crouch"
+  ],
+  "ngồi bàn": [
+   "mp4_desk_sit",
+   "mp4_sit_table",
+   "mp4_sit_work",
+   "mp4_ban_ben_ngoi"
+  ],
+  "ngồi vào bàn": [
+   "mp4_desk_sit",
+   "mp4_sit_table",
+   "mp4_sit_work",
+   "mp4_ban_ben_ngoi"
+  ],
+  "ngồi làm việc": [
+   "mp4_desk_sit",
+   "mp4_sit_table",
+   "mp4_sit_work",
+   "mp4_ban_ben_ngoi"
+  ],
+  "ngồi xem": [
+   "mp4_sit_watch",
+   "mp4_look_window"
+  ],
+  "xem phim": [
+   "mp4_sit_watch",
+   "mp4_look_window"
+  ],
+  "xem tivi": [
+   "mp4_sit_watch",
+   "mp4_look_window"
+  ],
+  "nhìn qua cửa sổ": [
+   "mp4_look_window",
+   "mp4_cua_nhin_qua"
+  ],
+  "nhìn ra cửa sổ": [
+   "mp4_look_window",
+   "mp4_cua_nhin_qua"
+  ],
+  "ngắm cảnh": [
+   "mp4_look_window",
+   "mp4_cua_nhin_qua"
+  ],
+  "nằm ngủ": [
+   "mp4_giuong_ngu_tren",
+   "mixamo42:laying_sleeping",
+   "mp4_giuong_nam_tren",
+   "mixamo42:sleeping_idle"
+  ],
+  "nằm trên giường": [
+   "mp4_giuong_ngu_tren",
+   "mixamo42:laying_sleeping",
+   "mp4_giuong_nam_tren",
+   "mixamo42:sleeping_idle"
+  ],
+  "đi ngủ": [
+   "mp4_giuong_ngu_tren",
+   "mixamo42:laying_sleeping",
+   "mp4_giuong_nam_tren",
+   "mixamo42:sleeping_idle"
+  ],
+  "nằm sấp": [
+   "mixamo42:prone_idle",
+   "mixamo42:prone_forward"
+  ],
+  "nằm bò": [
+   "mixamo42:prone_idle",
+   "mixamo42:prone_forward"
+  ],
+  "trườn": [
+   "mixamo42:prone_idle",
+   "mixamo42:prone_forward"
+  ],
+  "chống tay": [
+   "mixamo42:one_shoulder_lean",
+   "mixamo42:weight_shift_gesture"
+  ],
+  "chống nạnh": [
+   "mixamo42:one_shoulder_lean",
+   "mixamo42:weight_shift_gesture"
+  ],
+  "tay chống hông": [
+   "mixamo42:one_shoulder_lean",
+   "mixamo42:weight_shift_gesture"
+  ],
+  "dang tay ra": [
+   "mixamo42:bbs_emote_t_pose",
+   "mp4_arm_out_talk"
+  ],
+  "mở rộng tay": [
+   "mixamo42:bbs_emote_t_pose",
+   "mp4_arm_out_talk"
+  ],
+  "giang tay": [
+   "mixamo42:bbs_emote_t_pose",
+   "mp4_arm_out_talk"
+  ],
+  "giải thích": [
+   "mp4_giai_tay_thich",
+   "mp4_gesture_talk",
+   "mixamo42:strong_gesture",
+   "mp4_arm_out_talk"
+  ],
+  "thuyết minh": [
+   "mp4_giai_tay_thich",
+   "mp4_gesture_talk",
+   "mixamo42:strong_gesture",
+   "mp4_arm_out_talk"
+  ],
+  "diễn giải": [
+   "mp4_giai_tay_thich",
+   "mp4_gesture_talk",
+   "mixamo42:strong_gesture",
+   "mp4_arm_out_talk"
+  ],
+  "đồng thanh": [
+   "mixamo42:rallying",
+   "mixamo42:yelling_out"
+  ],
+  "hát cùng": [
+   "mixamo42:rallying",
+   "mixamo42:yelling_out"
+  ],
+  "hô": [
+   "mixamo42:rallying",
+   "mixamo42:yelling_out"
+  ],
+  "vác lên vai": [
+   "mp4_back_bag_hold",
+   "keo_balo",
+   "mixamo42:walk_with_briefcase"
+  ],
+  "đeo ba lô": [
+   "mp4_back_bag_hold",
+   "keo_balo",
+   "mixamo42:walk_with_briefcase"
+  ],
+  "kéo balô": [
+   "keo_balo",
+   "mixamo42:pull_heavy_object"
+  ],
+  "kéo cặp": [
+   "keo_balo",
+   "mixamo42:pull_heavy_object"
+  ],
+  "kéo vali": [
+   "keo_balo",
+   "mixamo42:pull_heavy_object"
+  ],
+  "đi chậm": [
+   "walk",
+   "mixamo42:walk_to_stop",
+   "old_man_walk"
+  ],
+  "bước chậm": [
+   "walk",
+   "mixamo42:walk_to_stop",
+   "old_man_walk"
+  ],
+  "đi từ từ": [
+   "walk",
+   "mixamo42:walk_to_stop",
+   "old_man_walk"
+  ],
+  "đi như ông già": [
+   "old_man_walk",
+   "mixamo42:old_man_idle"
+  ],
+  "đi lom khom": [
+   "old_man_walk",
+   "mixamo42:old_man_idle"
+  ],
+  "còng lưng": [
+   "old_man_walk",
+   "mixamo42:old_man_idle"
+  ],
+  "đi vênh váo": [
+   "mixamo42:strut_walking",
+   "mixamo42:swagger_walk"
+  ],
+  "nghênh ngang": [
+   "mixamo42:strut_walking",
+   "mixamo42:swagger_walk"
+  ],
+  "đi ngang tàng": [
+   "mixamo42:strut_walking",
+   "mixamo42:swagger_walk"
+  ],
+  "đi nhanh": [
+   "mixamo42:quick_steps",
+   "mixamo42:medium_run",
+   "mixamo42:jog_forward"
+  ],
+  "rảo bước": [
+   "mixamo42:quick_steps",
+   "mixamo42:medium_run",
+   "mixamo42:jog_forward"
+  ],
+  "bước nhanh": [
+   "mixamo42:quick_steps",
+   "mixamo42:medium_run",
+   "mixamo42:jog_forward"
+  ],
+  "chạy chậm": [
+   "mixamo42:slow_jog",
+   "mixamo42:jogging",
+   "mixamo42:jog_forward"
+  ],
+  "chạy lon ton": [
+   "mixamo42:slow_jog",
+   "mixamo42:jogging",
+   "mixamo42:jog_forward"
+  ],
+  "lon ton": [
+   "mixamo42:slow_jog",
+   "mixamo42:jogging",
+   "mixamo42:jog_forward"
+  ],
+  "chạy lùi": [
+   "mixamo42:run_backward",
+   "mixamo42:standing_run_back"
+  ],
+  "lùi nhanh": [
+   "mixamo42:run_backward",
+   "mixamo42:standing_run_back"
+  ],
+  "chạy vòng": [
+   "mixamo42:jog_in_circle",
+   "mixamo42:running_arc"
+  ],
+  "chạy quanh": [
+   "mixamo42:jog_in_circle",
+   "mixamo42:running_arc"
+  ],
+  "chạy vòng quanh": [
+   "mixamo42:jog_in_circle",
+   "mixamo42:running_arc"
+  ],
+  "chạy theo": [
+   "mixamo42:run_forward",
+   "mixamo42:fast_run",
+   "mixamo42:running_forward_flip"
+  ],
+  "đuổi theo": [
+   "mixamo42:run_forward",
+   "mixamo42:fast_run",
+   "mixamo42:running_forward_flip"
+  ],
+  "đuổi": [
+   "mixamo42:run_forward",
+   "mixamo42:fast_run",
+   "mixamo42:running_forward_flip"
+  ],
+  "chạy ngoái lại": [
+   "mixamo42:look_behind_run",
+   "mixamo42:run_look_back"
+  ],
+  "vừa chạy vừa nhìn": [
+   "mixamo42:look_behind_run",
+   "mixamo42:run_look_back"
+  ],
+  "chạy lên cầu thang": [
+   "mixamo42:running_up_stairs"
+  ],
+  "chạy lên": [
+   "mixamo42:running_up_stairs"
+  ],
+  "chạy rồi dừng": [
+   "mixamo42:run_to_stop",
+   "mixamo42:running_to_stop",
+   "mixamo42:standing_run_forward_stop"
+  ],
+  "chạy tới nơi": [
+   "mixamo42:run_to_stop",
+   "mixamo42:running_to_stop",
+   "mixamo42:standing_run_forward_stop"
+  ],
+  "chạy đến nơi": [
+   "mixamo42:run_to_stop",
+   "mixamo42:running_to_stop",
+   "mixamo42:standing_run_forward_stop"
+  ],
+  "nhìn nhau": [
+   "mp4_look",
+   "mp4_chang_nhin",
+   "mp4_cham_nhin"
+  ],
+  "đối mặt": [
+   "mp4_look",
+   "mp4_chang_nhin",
+   "mp4_cham_nhin"
+  ],
+  "nhìn đối phương": [
+   "mp4_look",
+   "mp4_chang_nhin",
+   "mp4_cham_nhin"
+  ],
+  "nhìn lên": [
+   "mixamo42:looking",
+   "mp4_look_side"
+  ],
+  "ngẩng lên": [
+   "mixamo42:looking",
+   "mp4_look_side"
+  ],
+  "ngẩng đầu": [
+   "mixamo42:looking",
+   "mp4_look_side"
+  ],
+  "nhìn sang": [
+   "mixamo42:looking_right",
+   "mp4_look_side"
+  ],
+  "liếc sang": [
+   "mixamo42:looking_right",
+   "mp4_look_side"
+  ],
+  "nhìn sang bên": [
+   "mixamo42:looking_right",
+   "mp4_look_side"
+  ],
+  "ôm sách": [
+   "mp4_om_sach",
+   "mixamo42:jogging_with_box",
+   "mp4_box_hold"
+  ],
+  "ôm cặp": [
+   "mp4_om_sach",
+   "mixamo42:jogging_with_box",
+   "mp4_box_hold"
+  ],
+  "ôm thùng": [
+   "mp4_om_sach",
+   "mixamo42:jogging_with_box",
+   "mp4_box_hold"
+  ],
+  "ôm hôn": [
+   "om_hu"
+  ],
+  "ôm nhau": [
+   "om_hu"
+  ],
+  "ôm lấy nhau": [
+   "om_hu"
+  ],
+  "hỏi han": [
+   "mixamo42:asking_question",
+   "mp4_ask_invite"
+  ],
+  "đặt câu hỏi": [
+   "mixamo42:asking_question",
+   "mp4_ask_invite"
+  ],
+  "hỏi thăm": [
+   "mixamo42:asking_question",
+   "mp4_ask_invite"
+  ],
+  "mời": [
+   "mp4_ask_invite",
+   "mixamo42:beckoning"
+  ],
+  "mời vào": [
+   "mp4_ask_invite",
+   "mixamo42:beckoning"
+  ],
+  "rủ": [
+   "mp4_ask_invite",
+   "mixamo42:beckoning"
+  ],
+  "đồng ý lắc": [
+   "mixamo42:agreeing",
+   "head_nod_yes",
+   "mp4_dau_gat"
+  ],
+  "đồng tình": [
+   "mixamo42:agreeing",
+   "head_nod_yes",
+   "mp4_dau_gat"
+  ],
+  "tán đồng": [
+   "mixamo42:agreeing",
+   "head_nod_yes",
+   "mp4_dau_gat"
+  ],
+  "khẽ gật": [
+   "mixamo42:lengthy_head_nod",
+   "thoughtful_head_nod"
+  ],
+  "gật nhẹ": [
+   "mixamo42:lengthy_head_nod",
+   "thoughtful_head_nod"
+  ],
+  "gật gù": [
+   "mixamo42:lengthy_head_nod",
+   "thoughtful_head_nod"
+  ],
+  "lắc nhẹ đầu": [
+   "mixamo42:laying_shaking_head",
+   "mixamo42:shaking_head_no"
+  ],
+  "lắc đầu lia lịa": [
+   "mixamo42:laying_shaking_head",
+   "mixamo42:shaking_head_no"
+  ],
+  "lia lịa": [
+   "mixamo42:laying_shaking_head",
+   "mixamo42:shaking_head_no"
+  ],
+  "ngạc nhiên nhìn": [
+   "mp4_react_shock",
+   "mixamo42:scared",
+   "nervously_look_around"
+  ],
+  "nhìn kinh ngạc": [
+   "mp4_react_shock",
+   "mixamo42:scared",
+   "nervously_look_around"
+  ],
+  "hoảng hốt nhìn": [
+   "mp4_react_shock",
+   "mixamo42:scared",
+   "nervously_look_around"
+  ],
+  "lo lắng": [
+   "nervously_look_around",
+   "mixamo42:bbs_emote_paranoid",
+   "mp4_than_thot"
+  ],
+  "lo sợ": [
+   "nervously_look_around",
+   "mixamo42:bbs_emote_paranoid",
+   "mp4_than_thot"
+  ],
+  "than thở": [
+   "mp4_than_thot",
+   "mixamo42:sad_idle"
+  ],
+  "than": [
+   "mp4_than_thot",
+   "mixamo42:sad_idle"
+  ],
+  "than vãn": [
+   "mp4_than_thot",
+   "mixamo42:sad_idle"
+  ],
+  "đắn đo": [
+   "thinking",
+   "mixamo42:weight_shift"
+  ],
+  "do dự": [
+   "thinking",
+   "mixamo42:weight_shift"
+  ],
+  "ngập ngừng": [
+   "thinking",
+   "mixamo42:weight_shift"
+  ],
+  "tập trung": [
+   "mixamo42:focus",
+   "mixamo42:ready_idle"
+  ],
+  "chú ý": [
+   "mixamo42:focus",
+   "mixamo42:ready_idle"
+  ],
+  "để ý": [
+   "mixamo42:focus",
+   "mixamo42:ready_idle"
+  ],
+  "đứng dậy chào": [
+   "mixamo42:salute",
+   "mixamo42:bbs_emote_salute"
+  ],
+  "đứng nghiêm": [
+   "mixamo42:salute",
+   "mixamo42:bbs_emote_salute"
+  ],
+  "chào cờ": [
+   "mixamo42:salute",
+   "mixamo42:bbs_emote_salute"
+  ],
+  "chào kiểu quân đội": [
+   "mixamo42:salute",
+   "mixamo42:bbs_emote_salute"
+  ],
+  "chào quân đội": [
+   "mixamo42:salute",
+   "mixamo42:bbs_emote_salute"
+  ],
+  "giơ tay chào lính": [
+   "mixamo42:salute",
+   "mixamo42:bbs_emote_salute"
+  ],
+  "ngồi cười": [
+   "sitting_laughing",
+   "mp4_cry",
+   "mixamo42:sitting_angry"
+  ],
+  "ngồi buồn": [
+   "sitting_laughing",
+   "mp4_cry",
+   "mixamo42:sitting_angry"
+  ],
+  "ngồi khóc": [
+   "sitting_laughing",
+   "mp4_cry",
+   "mixamo42:sitting_angry"
+  ],
+  "ngồi hét": [
+   "mixamo42:sitting_yell"
+  ],
+  "ngồi la": [
+   "mixamo42:sitting_yell"
+  ],
+  "ngồi vỗ tay": [
+   "mixamo42:sitting_clap",
+   "mixamo42:cheering_while_sitting"
+  ],
+  "ngồi reo": [
+   "mixamo42:sitting_clap",
+   "mixamo42:cheering_while_sitting"
+  ],
+  "ngồi chỉ": [
+   "mixamo42:sitting_and_pointing"
+  ],
+  "ngồi chỉ tay": [
+   "mixamo42:sitting_and_pointing"
+  ],
+  "ngồi uống": [
+   "mixamo42:sitting_drinking"
+  ],
+  "ngồi uống nước": [
+   "mixamo42:sitting_drinking"
+  ],
+  "ngồi xe lăn": [
+   "mixamo42:wheelchair"
+  ],
+  "xe lăn": [
+   "mixamo42:wheelchair"
+  ],
+  "hút thuốc": [
+   "mixamo42:smoking"
+  ],
+  "hút": [
+   "mixamo42:smoking"
+  ],
+  "hô hấp nhân tạo": [
+   "mixamo42:administering_cpr",
+   "mixamo42:receiving_cpr"
+  ],
+  "cấp cứu": [
+   "mixamo42:administering_cpr",
+   "mixamo42:receiving_cpr"
+  ],
+  "hồi sức": [
+   "mixamo42:administering_cpr",
+   "mixamo42:receiving_cpr"
+  ],
+  "hít": [
+   "mixamo42:breathing_idle",
+   "mixamo42:relieved_sigh"
+  ],
+  "hít thở": [
+   "mixamo42:breathing_idle",
+   "mixamo42:relieved_sigh"
+  ],
+  "hít sâu": [
+   "mixamo42:breathing_idle",
+   "mixamo42:relieved_sigh"
+  ],
+  "bị hôn mê": [
+   "mixamo42:fallen_idle",
+   "mixamo42:falling_down",
+   "mixamo42:laying_breathless"
+  ],
+  "ngất": [
+   "mixamo42:fallen_idle",
+   "mixamo42:falling_down",
+   "mixamo42:laying_breathless"
+  ],
+  "ngất xỉu": [
+   "mixamo42:fallen_idle",
+   "mixamo42:falling_down",
+   "mixamo42:laying_breathless"
+  ],
+  "co giật": [
+   "mixamo42:convulsing"
+  ],
+  "giật bắn": [
+   "mixamo42:convulsing"
+  ],
+  "giật nảy": [
+   "mixamo42:convulsing"
+  ],
+  "xỉn": [
+   "mixamo42:drunk_idle",
+   "mixamo42:drunk_walk",
+   "mixamo42:drunk_idle_variation"
+  ],
+  "say rượu": [
+   "mixamo42:drunk_idle",
+   "mixamo42:drunk_walk",
+   "mixamo42:drunk_idle_variation"
+  ],
+  "say mèm": [
+   "mixamo42:drunk_idle",
+   "mixamo42:drunk_walk",
+   "mixamo42:drunk_idle_variation"
+  ],
+  "lặn": [
+   "mixamo42:bbs_swimming",
+   "mixamo42:swimming",
+   "mixamo42:bbs_swimming_idle"
+  ],
+  "bơi": [
+   "mixamo42:bbs_swimming",
+   "mixamo42:swimming",
+   "mixamo42:bbs_swimming_idle"
+  ],
+  "bơi lội": [
+   "mixamo42:bbs_swimming",
+   "mixamo42:swimming",
+   "mixamo42:bbs_swimming_idle"
+  ],
+  "nổi": [
+   "mixamo42:treading_water"
+  ],
+  "đạp nước": [
+   "mixamo42:treading_water"
+  ],
+  "nhoài": [
+   "mixamo42:treading_water"
+  ],
+  "cướp": [
+   "mixamo42:grab_and_slam",
+   "mp4_grab",
+   "mixamo42:hold_off_assailant"
+  ],
+  "giằng": [
+   "mixamo42:grab_and_slam",
+   "mp4_grab",
+   "mixamo42:hold_off_assailant"
+  ],
+  "giật lấy": [
+   "mixamo42:grab_and_slam",
+   "mp4_grab",
+   "mixamo42:hold_off_assailant"
+  ],
+  "đưa tay ra": [
+   "mixamo42:reaching_out",
+   "mp4_arm_box_hold_out",
+   "hands_forward_gesture"
+  ],
+  "chìa ra": [
+   "mixamo42:reaching_out",
+   "mp4_arm_box_hold_out",
+   "hands_forward_gesture"
+  ],
+  "chìa": [
+   "mixamo42:reaching_out",
+   "mp4_arm_box_hold_out",
+   "hands_forward_gesture"
+  ],
+  "khoe ra": [
+   "mp4_item_show",
+   "mp4_amulet_show",
+   "mp4_arm_box_hold_out"
+  ],
+  "khoe đồ": [
+   "mp4_item_show",
+   "mp4_amulet_show",
+   "mp4_arm_box_hold_out"
+  ],
+  "giơ ra": [
+   "mp4_item_show",
+   "mp4_amulet_show",
+   "mp4_arm_box_hold_out"
+  ],
+  "ngửi": [
+   "mixamo42:looking_down",
+   "thinking"
+  ],
+  "hít hà": [
+   "mixamo42:looking_down",
+   "thinking"
+  ],
+  "hửi": [
+   "mixamo42:looking_down",
+   "thinking"
+  ],
+  "nếm": [
+   "mixamo42:bbs_consume",
+   "mixamo42:drinking"
+  ],
+  "thử": [
+   "mixamo42:bbs_consume",
+   "mixamo42:drinking"
+  ],
+  "thử đồ": [
+   "mixamo42:bbs_consume",
+   "mixamo42:drinking"
+  ],
+  "gọi": [
+   "mixamo42:yelling_out",
+   "mixamo42:calling",
+   "mp4_hoi_lien"
+  ],
+  "kêu": [
+   "mixamo42:yelling_out",
+   "mixamo42:calling",
+   "mp4_hoi_lien"
+  ],
+  "hú": [
+   "mixamo42:yelling_out",
+   "mixamo42:calling",
+   "mp4_hoi_lien"
+  ],
+  "ra hiệu": [
+   "mixamo42:military_signaling",
+   "mp4_gesture_hand",
+   "mixamo42:arm_gesture"
+  ],
+  "ra dấu": [
+   "mixamo42:military_signaling",
+   "mp4_gesture_hand",
+   "mixamo42:arm_gesture"
+  ],
+  "làm hiệu": [
+   "mixamo42:military_signaling",
+   "mp4_gesture_hand",
+   "mixamo42:arm_gesture"
+  ],
+  "bắt tay": [
+   "mp4_giu_tay"
+  ],
+  "chìa tay bắt": [
+   "mp4_giu_tay"
+  ],
+  "giao hẹn": [
+   "mp4_giu_tay"
+  ],
+  "cầm tay": [
+   "mp4_giu_tay",
+   "mp4_cung_di",
+   "walk"
+  ],
+  "nắm tay": [
+   "mp4_giu_tay",
+   "mp4_cung_di",
+   "walk"
+  ],
+  "dắt": [
+   "mp4_giu_tay",
+   "mp4_cung_di",
+   "walk"
+  ],
+  "đi cùng": [
+   "mp4_cung_di",
+   "mp4_walk",
+   "mp4_forward_walk"
+  ],
+  "đi theo": [
+   "mp4_cung_di",
+   "mp4_walk",
+   "mp4_forward_walk"
+  ],
+  "theo": [
+   "mp4_cung_di",
+   "mp4_walk",
+   "mp4_forward_walk"
+  ],
+  "đi trong đêm": [
+   "mp4_night_walk",
+   "mp4_hallway_walk"
+  ],
+  "đi đêm": [
+   "mp4_night_walk",
+   "mp4_hallway_walk"
+  ],
+  "đi hành lang": [
+   "mp4_night_walk",
+   "mp4_hallway_walk"
+  ],
+  "đi nói chuyện": [
+   "mp4_talk_walk",
+   "mixamo42:pacing_and_talking_on_a_phone"
+  ],
+  "vừa đi vừa nói": [
+   "mp4_talk_walk",
+   "mixamo42:pacing_and_talking_on_a_phone"
+  ],
+  "đi vừa nói": [
+   "mp4_talk_walk",
+   "mixamo42:pacing_and_talking_on_a_phone"
+  ],
+  "chạm": [
+   "mixamo42:patting",
+   "mixamo42:petting",
+   "mp4_cua_dap"
+  ],
+  "sờ": [
+   "mixamo42:patting",
+   "mixamo42:petting",
+   "mp4_cua_dap"
+  ],
+  "chạm vào": [
+   "mixamo42:patting",
+   "mixamo42:petting",
+   "mp4_cua_dap"
+  ],
+  "tựa đầu": [
+   "sitting_dazed",
+   "mixamo42:laying_idle",
+   "mixamo42:defeat_idle"
+  ],
+  "gối đầu": [
+   "sitting_dazed",
+   "mixamo42:laying_idle",
+   "mixamo42:defeat_idle"
+  ],
+  "gục đầu": [
+   "sitting_dazed",
+   "mixamo42:laying_idle",
+   "mixamo42:defeat_idle"
+  ],
+  "bấm chuông": [
+   "mp4_cua_dap",
+   "mp4_button_pres"
+  ],
+  "gọi cửa": [
+   "mp4_cua_dap",
+   "mp4_button_pres"
+  ],
+  "đứng gõ cửa": [
+   "mp4_cua_dap",
+   "mp4_button_pres"
+  ],
+  "kêu cứu": [
+   "mixamo42:yelling_out",
+   "mixamo42:scared",
+   "mixamo42:bbs_emote_scared"
+  ],
+  "cầu cứu": [
+   "mixamo42:yelling_out",
+   "mixamo42:scared",
+   "mixamo42:bbs_emote_scared"
+  ],
+  "cứu": [
+   "mixamo42:yelling_out",
+   "mixamo42:scared",
+   "mixamo42:bbs_emote_scared"
+  ],
+  "chỉ về": [
+   "mp4_chi_tay",
+   "mixamo42:pointing",
+   "mixamo42:bbs_emote_pointing",
+   "mp4_chi_cho"
+  ],
+  "với lấy": [
+   "mixamo42:reaching_out",
+   "mp4_cabinet_reach",
+   "mixamo42:arm_stretching"
+  ],
+  "câu": [
+   "mixamo42:fishing_idle"
+  ],
+  "thả": [
+   "mixamo42:fireball",
+   "mixamo42:baseball_pitching"
+  ],
+  "giữ": [
+   "mp4_hold_object",
+   "mixamo42:holding_idle",
+   "mixamo42:holding_walk",
+   "mp4_cam_choi"
+  ],
+  "khoá": [
+   "mixamo42:closing",
+   "mixamo42:closing_a_lid"
+  ],
+  "khóa": [
+   "mixamo42:closing",
+   "mixamo42:closing_a_lid"
+  ],
+  "móc": [
+   "mp4_keo",
+   "keo_len",
+   "mixamo42:pull_heavy_object",
+   "mixamo42:pulling_a_rope"
+  ],
+  "giật": [
+   "mp4_keo",
+   "keo_len",
+   "mixamo42:pull_heavy_object",
+   "mixamo42:pulling_a_rope"
+  ],
+  "tặng": [
+   "mp4_dua_goi",
+   "mp4_dua_giay",
+   "mp4_dua_tien",
+   "hands_forward_gesture"
+  ],
+  "chờ": [
+   "standing_idle",
+   "mp4_dung_yen",
+   "idle",
+   "mp4_stand"
+  ]
+ },
+ "kho_dung": [
+  "bám",
+  "bám víu",
+  "bò",
+  "bò lên",
+  "bò lết",
+  "bò trườn",
+  "bò xuống",
+  "bơi",
+  "bấu",
+  "bế",
+  "bế lên",
+  "bồng",
+  "bồng bế",
+  "chui",
+  "chui qua",
+  "chui ra",
+  "chui rúc",
+  "chui vào",
+  "chìm",
+  "chải tóc",
+  "cào",
+  "cõng",
+  "cưỡi lên",
+  "cắn",
+  "cởi",
+  "cởi trói",
+  "dìu",
+  "giãy giụa",
+  "gội",
+  "khiêng",
+  "kéo lê",
+  "lao người",
+  "lao vào",
+  "lao xuống",
+  "lau mình",
+  "leo",
+  "leo cây",
+  "leo lên",
+  "leo trèo",
+  "leo tường",
+  "leo xuống",
+  "lách",
+  "lách qua",
+  "lôi đi",
+  "lăn",
+  "lăn lộn",
+  "lặn xuống",
+  "lộn",
+  "lộn nhào",
+  "ngã nhào",
+  "ngã xuống nước",
+  "ngồi lên vai",
+  "ngụp lặn",
+  "nhào lộn",
+  "nhảy dù",
+  "nhảy từ cao",
+  "nhảy xuống nước",
+  "nấu",
+  "nấu ăn",
+  "nắm chặt lấy",
+  "nổi lềnh bềnh",
+  "quay cuồng",
+  "quằn quại",
+  "rơi từ cao",
+  "rửa",
+  "rửa bát",
+  "rửa tay",
+  "thay quần áo",
+  "treo mình",
+  "trèo",
+  "trèo cây",
+  "trèo lên",
+  "trèo tường",
+  "trói",
+  "trượt dài",
+  "trượt xuống",
+  "tung hứng",
+  "tung người",
+  "té",
+  "túm chặt",
+  "tắm",
+  "tắm rửa",
+  "vùng vẫy",
+  "vật lộn",
+  "vật nhau",
+  "xoạc",
+  "xô đẩy",
+  "đu",
+  "đu dây",
+  "đu người",
+  "đuối nước",
+  "đá nhau",
+  "đánh răng",
+  "đánh vật",
+  "đè",
+  "đè bẹp",
+  "đè lên",
+  "đạp",
+  "đạp xe",
+  "đấu vật",
+  "đỡ dậy",
+  "ẵm"
+ ]
+}

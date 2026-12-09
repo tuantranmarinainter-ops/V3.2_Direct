@@ -1,0 +1,62 @@
+{
+ "walk": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "khom_let": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:talking": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "looking_around": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "nghieng_dau": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "standing_idle": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "khoanh_tay": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "chay": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:clapping": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "mixamo42:agreeing": {
+  "loai": "mixamo42",
+  "goi_y": []
+ },
+ "khom_dung": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "keo_day_2tay": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "the_tay": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "gai_dau": {
+  "loai": "lua",
+  "goi_y": []
+ },
+ "mixamo42:sneaking_forward": {
+  "loai": "mixamo42",
+  "goi_y": []
+ }
+}

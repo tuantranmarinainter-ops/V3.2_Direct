@@ -1,0 +1,211 @@
+# Cú pháp: xem skill/mau/CU_PHAP.md. Dòng C = câu, dòng vai = diễn, dòng S = shot. * đầu dòng vai = nhịp thử vai.
+# Ví dụ chỉ minh hoạ cú pháp: số dòng S mỗi câu theo SM-130 (= ⌈giây câu / 1,7⌉, câu 4 s = 3 shot), shot 0,6–3,5 s (SM-136); chốt 07/12/2026, hội đồng ép nhịp.
+C1 PHO trưa nắng | H: nín thở = Tép phồng ngực rồi mờ hẳn; tàng hình = chỗ Tép đứng còn lại khoảng trống; quần áo mất theo = áo xanh và huy hiệu mất cùng lúc | P: huy hiệu Tép 0:25 | A: hít sâu, "phụt" nhỏ, nhạc vui nhẹ | C: mở phim
+*BAN giua nhin=may : chi_nguc/04/2 ; "là lập tức" chi_nguc/38/3!an ; "cả quần" standing_idle/02/2!an | khoe trò, tự tin
+KHOAI phai nhin=Bạn Tép : standing_idle/22/1 ; "là lập tức" standing_idle/73/2 | nhìn khoảng trống, thèm được như vậy
+S can BAN 20 0 day | mở bằng người đang hít vào, luật hiện ra ngay giây đầu
+S "là lập tức" trung BAN 10 0 dung | giữ nguyên hướng máy để người mất mà nền đứng yên
+S "cả quần" can KHOAI -25 0 day | mặt người nghe ngay sau chữ khoá
+C2 PHO trưa nắng | H: thở ra hiện lại = Tép thở phù, hiện nguyên; huy hiệu = đặc tả huy hiệu Tép; mấy giây = số 0:25 | P: huy hiệu Tép 0:25, Khoai 0:03 | A: thở phù, "tinh" | C: cắt thẳng, cùng nơi
+BAN giua nhin=Khoai : standing_idle/38/3!an ; "thở ra" bung_tay/02/2!hien ; "nên ai" chi_nguc/18/2 | khoe huy hiệu
+KHOAI phai nhin=Bạn Tép : standing_idle/22/1 ; "huy hiệu" cui_nhin_vai/06/2 | nhìn xuống huy hiệu của mình
+S rong BAN+KHOAI 10 1 dung | thấy khoảng trống rồi thấy Tép hiện lại
+S "là hiện" trung BAN 15 0 dung | khoảnh khắc hiện lại
+S "nên ai" dac_ta nguc:BAN 10 0 day | đọc được số trên huy hiệu
+S "ghi mình" can KHOAI -20 0 dung | mặt người thua thiệt, mở đường cho điểm yếu
+C3 PHO trưa nắng | H: thu tiền điện = người kẹp sổ bước vào; cả phố biến mất = ba người mất cùng lúc | P: sổ tiền điện | A: bước chân, ba tiếng hít liền nhau | C: cắt thẳng, cùng nơi
+THU vao_trai>xa_trai nhin=may : walk/13/1 ; "cả phố" gai_dau/30/1 | tới đâu vắng tới đó
+BAN giua nhin=Người thu tiền : standing_idle/11/2 ; "cả phố" chi_nguc/38/3!an | trốn cho vui
+BA trai nhin=Người thu tiền : khoanh_tay/09/2 ; "cả phố" standing_idle/38/3!an | trốn vì thiếu tiền
+BA_SAU phai nhin=Người thu tiền : standing_idle/22/1 ; "cả phố" standing_idle/38/3!an | trốn theo
+S rong THU 25 1 lia | người thu tiền bước vào khung
+S "cả phố" rong BAN+BA+BA_SAU 0 1 dung | cả ba mất trong một nhịp
+C4 PHO chiều | H: trốn rửa chén = chồng chén trên ghế đá, ba vô hình; một phút = đồng hồ; hắt hơi = ba gập người, hiện ra | P: chồng chén trên ghế đá | A: "hắt xì", nước nhỏ giọt | C: khớp hình khoảng trống của ba ở câu 3
+*BA nha nhin=may : standing_idle/38/3!an ; "rồi hắt" ho_gap/85/2!hien | cố giữ oai rồi vỡ
+KHOAI trai nhin=Ba Tư : standing_idle/32/2 ; "rồi hắt" che_mieng_cuoi/03/3 | cười ba
+S trung KHOAI -20 0 day | Khoai chờ, biết ba ở đó
+S "rồi hắt" trung BA 15 0 dung | ba hiện ra vì hắt hơi
+C5 PHO chiều | H: cấm = biển đỏ; ngất = hình người nằm trên biển; chẳng ai thấy = người đi qua không nhìn | P: BIEN_CAM | A: nhạc khựng | C: lia từ Khoai sang biển
+KHOAI bien nhin=may : chi_tay/26/1 ; "vì chẳng" nghieng_dau/09/2 | đọc biển như đọc nội quy, thoáng rùng mình
+BAN giua>phai nhin=may : walk/02/2 | nền, đi ngang không để ý
+S dac_ta vat:BIEN_CAM 0 0 day | gài G1: biển cấm ngất
+S "đừng nín" trung KHOAI 20 0 dung | người kể đứng cạnh biển
+S "vì chẳng" can KHOAI -15 0 day | thoáng sợ, báo trước tai nạn
+C6 PHO chiều | H: Khoai = cận mặt; hen = tay lên ngực; ba giây = huy hiệu 0:03 | P: huy hiệu Khoai 0:03 | A: khò khè nhỏ | C: cắt thẳng, cùng nơi
+*KHOAI giua nhin=may : chi_nguc/08/1 ; "huy hiệu" cui_nhin_vai/06/2 | ngượng, giấu số
+BAN nen_1 nhin=Khoai : standing_idle/32/2 | nền, nhịn cười
+S can KHOAI 20 0 day | giới thiệu người kể
+S "huy hiệu" dac_ta nguc:KHOAI 10 0 dung | gài G5: ba giây
+C7 PHO chiều | H: trốn tìm = Khoai mất hình; khò khè như ấm nước = vai giật, hiện lại; cái loa = Tép chỉ tay | P: — | A: khò khè to dần, ấm nước reo, tiếng cười | C: cắt thẳng, cùng nơi
+*KHOAI trai nhin=Bạn Tép : chi_nguc/38/3!an ; "đã khò" ho_gap/85/2!hien ; "tụi nó" standing_idle/84/3 ; "cái loa" cui_nhin_vai/79/2 | vừa kịp vui đã lộ
+BAN phai nhin=Khoai : nervously_look_around/24/2 ; "tụi nó" che_mieng_cuoi/03/3 ; "cái loa" chi_tay/47/2 | vô tư, không biết mình ác
+S rong KHOAI+BAN 0 1 lia | trốn tìm, Khoai mất hình
+S "đã khò" trung KHOAI 20 0 dung | lộ vì tiếng thở
+S "tụi nó" trung BAN -20 0 dung | tiếng cười
+S "là cái" can KHOAI 25 0 day | gài G2: tên chê đi vào mặt
+C8 PHO chiều | H: chị Mận = bước tới từ xe cứu hoả; bốn phút = huy hiệu 4:00; giỏi nhất = mọi người ngước nhìn | P: XE_CUU_HOA, huy hiệu Mận 4:00 | A: bước chân chắc, nhạc lên | C: Khoai ngước mắt, cắt theo mắt
+*MAN xa_phai>phai nhin=Khoai : walk/00/1 ; "lính cứu" khoanh_tay/18/2 ; "giỏi nhất" chi_nguc/42/1 | giỏi mà tỉnh, mắt chỉ tìm em
+KHOAI trai nhin=Mận : standing_idle/76/3 ; "nín thở" standing_idle/58/3 | ngưỡng mộ
+BAN trai2 nhin=Mận : standing_idle/58/3 | nền
+S trung MAN -15 0 lia | chị bước vào, cao lớn
+S "nín thở" dac_ta nguc:MAN 0 0 day | gài G5: bốn phút
+S "giỏi nhất" can KHOAI -20 0 dung | mắt em ngước nhìn
+C9 PHONG đêm | H: lên cơn = Khoai gập người ho; tay lên lưng = tay chị sau lưng em; hít hai thở bốn = chị gật theo nhịp | P: giường, quạt | A: khò khè, dế kêu, quạt quay | C: tối sầm rồi sáng đèn ngủ
+*KHOAI giuong_k nhin=may : sitting_dazed/21/3 ; "chị đặt" sitting_idle/06/2 ; "Hít hai" sitting_idle/35/1 | cơn hen dịu theo nhịp đếm
+*MAN giuong_m nhin=Khoai : sitting_idle/34/1 ; "chị đặt" sitting_talking/72/2 ; "Hít hai" sitting_talking/42/1 | lo mà giọng vẫn tỉnh
+S rong KHOAI+MAN 0 1 lia | nơi mới, hai chị em trên một giường
+S "chị đặt" trung MAN 15 0 day | tay chị
+S "Hít hai" can KHOAI -15 0 day | gài G3: nhịp hít hai thở bốn
+C10 PHONG đêm | H: thở theo = hai vai cùng nhô; hai quạt = hai quạt trên bàn; chung một ổ = ổ điện giữa hai dây | P: QUAT_1, QUAT_2, O_DIEN | A: hai quạt quay cùng nhịp, hai hơi thở khớp nhau | C: cắt thẳng, cùng nơi
+MAN giuong_m nhin=Khoai : sitting_idle/62/2 ; "y như" sitting_idle/42/1 | thở theo mà không hay
+KHOAI giuong_k nhin=Mận : sitting_idle/35/1 ; "y như" sitting_laughing/32/2 | thấy buồn cười
+S trung MAN 10 0 dung | vai chị nhô theo nhịp em
+S "y như" dac_ta vat:O_DIEN 0 0 day | gài G4: hai quạt chung một ổ
+C11 PHONG đêm | H: hỏi = Khoai quay sang chị | P: — | A: quạt quay đều | C: cắt thẳng, cùng nơi
+KHOAI giuong_k nhin=Mận : sitting_talking/17/2 | thật lòng không hiểu
+MAN giuong_m nhin=Khoai : sitting_idle/23/1 | buồn ngủ
+S can KHOAI 20 0 dung | em hỏi
+C12 PHONG đêm | H: ngáp = chị ngáp; phổi tự chạy theo = tay chị chạm ngực mình; cản không nổi = chị buông vai | P: — | A: ngáp, hai hơi thở khớp | C: cắt thẳng, cùng nơi
+*MAN giuong_m nhin=Khoai : sitting_idle/23/1 ; "phổi chị" sitting_talking/48/2 ; "chị cản" sitting_laughing/42/1 | nói giỡn một điều rất thật
+KHOAI giuong_k nhin=Mận : sitting_idle/31/2 ; "tự chạy" sitting_laughing/02/2 ; "chị cản" sitting_idle/43/3 | cười, được thương
+S can MAN -15 0 dung | chị ngáp nói giỡn
+S "phổi chị" trung MAN+KHOAI 0 0 day | gài G4 lần hai, chung khung
+S "chị cản" can KHOAI 20 0 dung | mặt người nghe
+C13 PHO sáng | H: sáng nay = nắng sớm; tiệm bánh = biển đỏ; khói = khói tràn cửa | P: BIEN_TIEM, khói | A: chuông báo, khói rít | C: tối sầm, tiếng chuông báo nối sang
+KHOAI trai nhin=may : nervously_look_around/10/2 ; "khói" standing_idle/07/3 | giật mình
+BA nen_1 nhin=may : standing_idle/11/2 | nền
+S rong vat:BIEN_TIEM 0 -1 day | nơi nguy hiểm hiện ra
+S "Sáu bốc" can KHOAI -20 0 dung | mặt em
+C14 PHO sáng | H: hít một hơi = chị phồng ngực; tàng hình = mất hình trước cửa; lao vào = dấu chạy; đẩy bà Sáu ra = bà Sáu chúi ra cửa | P: khói cửa tiệm | A: hít sâu, bước chạy, cửa bật | C: cắt thẳng, cùng nơi
+*MAN man_tu>cua_man nhin=may : chi_nguc/71/2 ; "tàng hình" chay/71/2!an ; "đẩy bà" standing_idle/38/3!an | không nghĩ, làm ngay
+BA_SAU trong_cua>truoc_cua nhin=may : standing_idle/89/3 ; "đẩy bà" walk/89/3 ; "ra ngoài" chap_tay/12/3 | bị đẩy chúi ra
+KHOAI giua nhin=Mận : standing_idle/10/2 ; "lao vào" standing_idle/73/2 | dõi theo chỗ trống
+S can MAN 15 0 day | chị hít một hơi
+S "tàng hình" rong MAN 0 1 lia | mất hình giữa bước chạy
+S "đẩy bà" trung BA_SAU 15 0 dung | bà Sáu ra một mình, bên cạnh trống
+C15 PHO sáng | H: kệ bánh đổ = bụi khói bật ra cửa cùng tiếng đổ; không ra = khung cửa trống | P: khói cửa tiệm | A: "rầm" kệ đổ, rồi im | C: cắt thẳng, cùng nơi
+KHOAI trai nhin=may : standing_idle/40/2 | chờ một người không hiện
+BA_SAU truoc_cua nhin=Khoai : chap_tay/72/2 | ân hận
+S can KHOAI 20 0 keo | kích hoạt G1
+C16 PHO sáng | H: một hai ba phút = đồng hồ lớn trước tiệm | P: DONG_HO | A: ba tiếng tích to dần | C: cắt thẳng, cùng nơi
+DOI_TRUONG phai nhin=may : standing_idle/68/1 ; "rồi ba" standing_idle/101/2 | nén
+*BA_SAU truoc_cua nhin=Đội trưởng : chap_tay/72/2 ; "hai phút" khoc_thet/78/3 | vỡ dần
+S dac_ta vat:DONG_HO 0 0 day | đồng hồ siết
+S "rồi ba" can BA_SAU -15 0 day | người được cứu thấy có lỗi
+C17 PHO sáng | H: nhìn đồng hồ = mắt về đồng hồ; một phút = Khoai nhẩm | P: DONG_HO, huy hiệu Mận 4:00 | A: giọng Đội trưởng, tích tắc | C: cắt theo mắt Đội trưởng
+*DOI_TRUONG phai nhin=may : thinking/68/1 ; "Mận chỉ" chi_tay/99/2 ; "nữa thôi" lay_vai/101/2 | cố giữ uy
+BA trai nhin=Đội trưởng : standing_idle/10/2 ; "Mận chỉ" lay_vai/12/3 ; "một phút" standing_idle/89/3 | người cha nghe con số
+S can DOI_TRUONG 20 0 dung | nhìn đồng hồ
+S "Mận chỉ" trung DOI_TRUONG -10 0 day | ra số
+S "một phút" can BA -20 0 day | mặt người nghe
+C18 PHO sáng | H: hai chú lính = hai người phồng ngực; xông vào = chạy về cửa; tàng hình luôn = mất giữa đường | P: khói cửa tiệm | A: hai hơi hít, bước chạy, rồi im | C: cắt thẳng, cùng nơi
+LINH_1 linh1_tu>linh1_cua nhin=may : chi_nguc/71/2 ; "xông vào" chay/38/3 ; "và thế" chay/38/3!an | hăng
+LINH_2 linh2_tu>linh2_cua nhin=may : chi_nguc/14/3 ; "xông vào" chay/38/3 ; "và thế" chay/38/3!an | hăng theo
+DOI_TRUONG canh_xe nhin=may : chi_tay/119/2 ; "cũng" standing_idle/100/2 | hiểu ra cách cứu tự làm mất người cứu
+S rong LINH_1+LINH_2 0 1 lia | hai người hít hơi
+S "và thế" rong LINH_1+LINH_2 10 2 day | mất hình giữa bước chạy
+S "tàng hình" can DOI_TRUONG 15 0 dung | G6 kích hoạt: cách cứu phản lại
+C19 TIEM sáng, trong khói | H: trong khói = phòng mờ; người không thấy = hai bóng viền; cụng đầu = hai người bật lại | P: khói, LO_NUONG | A: ho nghẹn, cụng "bốp" | C: khớp hướng chạy qua cửa
+*LINH_1 linh_a>linh_a2 nhin=may : walk/38/3!an ; "cụng đầu" dizzy_idle/55/3!hien | mò, rồi choáng
+*LINH_2 linh_b>linh_b2 nhin=may : walk/38/3!an ; "cụng đầu" dizzy_idle/56/3!hien | mò, rồi choáng
+S rong LINH_1+LINH_2 0 1 day | khói mù, hai khoảng trống đi tìm nhau
+S "đi tìm" trung LINH_1 15 0 dung | mò mẫm
+S "cụng đầu" trung LINH_1+LINH_2 0 0 dung | hài giữa lúc căng
+C20 PHO sáng | H: gọi khản cổ = ba bắc tay gọi; không ai trả lời = cửa trống | P: khói cửa tiệm | A: tiếng gọi, vọng, im | C: cắt theo tiếng gọi
+*BA giua nhin=may : lay_vai/12/3 ; "không ai" standing_idle/79/2 | gọi rồi sụp
+KHOAI trai nhin=Ba Tư : standing_idle/10/2 | nhìn ba vỡ
+S can BA 20 0 day | đáy của người cha
+S "không ai" can KHOAI -20 0 keo | mặt người nghe
+C21 PHO sáng | H: hiểu rồi = mắt Khoai mở to; ngất = nhìn biển cấm; ngậm hơi = tay lên ngực | P: BIEN_CAM | A: nhạc hạ, tim đập | C: cắt thẳng, cùng nơi
+*KHOAI trai nhin=may : standing_idle/65/2 ; "chị ngất" chi_nguc/07/3 ; "mà vẫn" chi_nguc/06/2 | hiểu đúng điều đáng sợ nhất
+S can KHOAI 15 0 day | trả G1
+S "mà vẫn" dac_ta vat:BIEN_CAM 0 0 dung | biển cấm quay lại với nghĩa thật
+C22 PHO sáng | H: ba mươi giây = đồng hồ lớn | P: DONG_HO | A: tích tắc dồn | C: cắt thẳng, cùng nơi
+DOI_TRUONG phai nhin=may : standing_idle/101/2 | bất lực
+S dac_ta vat:DONG_HO 0 0 day | hạn cuối
+C23 PHO sáng | H: khò khè = vai giật, ho | P: — | A: khò khè to, lấn nhạc | C: cắt thẳng, cùng nơi
+KHOAI trai nhin=may : ho_gap/21/3 | tiếng ồn tới đúng lúc xấu nhất
+S can KHOAI -20 0 dung | điểm yếu quay lại
+C24 PHO sáng | H: ba quát = ba vung tay; nghe chị = tay ba ra hiệu im | P: — | A: giọng ba, khò khè bị nén | C: cắt thẳng, cùng nơi
+*BA giua nhin=Khoai : xua_tay/15/3 ; "để ba" chi_tay/79/2 | quát vì sợ, hối ngay sau đó
+KHOAI trai nhin=Ba Tư : chi_nguc/85/2 ; "để ba" chi_nguc/09/2 | cố nén mà không nổi
+S can BA -20 0 dung | câu thoại người lớn
+S "để ba" can KHOAI 20 0 day | mặt người nghe
+C25 PHONG đêm qua | H: hai quạt = hai quạt quay cùng nhịp; chung một ổ = ổ điện; chị thở theo = vai chị nhô | P: QUAT_1, QUAT_2, O_DIEN | A: hai hơi thở khớp, tiếng ngoài tắt | C: tiếng khò khè nối hai nơi
+MAN giuong_m nhin=Khoai : sitting_idle/62/2 ; "hai cái" sitting_idle/42/1 | thở theo
+KHOAI giuong_k nhin=Mận : sitting_idle/35/1 | nhớ lại
+S trung MAN+KHOAI 0 0 day | ký ức: hai vai cùng nhịp
+S "cắm chung" dac_ta vat:O_DIEN 0 0 day | kích hoạt G4
+C26 PHO sáng | H: cả phố nín thở = ba người ngậm hơi; tiếng thở = Khoai thở ra | P: khăn ướt | A: nhạc dừng, một hơi khò khè rõ | C: tiếng thở nối
+*KHOAI giua nhin=may : thinking/26/1 ; "còn thứ" standing_idle/65/2 ; "tiếng thở" chi_nguc/71/2 | vỡ lẽ, từ xấu hổ sang quyết
+BA trai nhin=Khoai : standing_idle/38/3 ; "còn thứ" standing_idle/17/2 | chưa hiểu con
+BAN nen_2 nhin=Khoai : standing_idle/38/3!an ; "tiếng thở" standing_idle/73/2!hien | nền, thở ra theo
+BA_SAU phai nhin=Khoai : chap_tay/38/3 ; "tiếng thở" chap_tay/05/2 | cầu
+S rong KHOAI+BA+BA_SAU 0 1 lia | cả phố ngậm hơi
+S "còn thứ" trung KHOAI 15 0 day | twist
+S "tiếng thở" can KHOAI -10 0 day | từ đỏ, đỉnh mặt
+C27 TIEM sáng, trong khói | H: khăn ướt = tay che miệng; bò sát sàn = bò từ cửa; khói chưa xuống = khói lơ lửng trên đầu | P: khăn ướt, khói | A: thở qua khăn, đầu gối lê sàn | C: khớp hướng qua cửa
+*KHOAI bo_dau>bo_cuoi nhin=may : vat_khan/09/2 ; "bò sát" bo_len/71/2 | sợ mà vẫn tới
+S trung KHOAI 20 0 dung | bịt khăn
+S "bò sát" rong KHOAI 25 1 theo | giải bằng hành động
+S "khói chưa" rong KHOAI 10 0 dung | khói ở trên, đường sống ở dưới
+C28 TIEM sáng, trong khói | H: thở to = ngực Khoai phập phồng; xấu = mặt đỏ; hít hai thở bốn = giơ hai ngón | P: khói | A: khò khè rất to theo nhịp hai bốn | C: cắt thẳng, cùng nơi
+*KHOAI bo_cuoi nhin=may : chi_nguc/38/3 ; "thật khò" ho_gap/85/2 ; "Hít hai" gio_hai_ngon/71/2 | bỏ hết xấu hổ
+S can KHOAI 20 0 day | điểm yếu thành việc cố ý làm
+S "thật xấu" trung KHOAI -10 0 dung | thân người dốc hết hơi
+S "Hít hai" can KHOAI 10 0 day | G3 kích hoạt
+C29 TIEM sáng, trong khói | H: im lặng = khoảng sàn trống | P: khói | A: im | C: cắt thẳng, cùng nơi
+KHOAI bo_cuoi nhin=may : nghieng_dau/73/2 | lắng nghe
+S can KHOAI 20 0 keo | chờ
+C30 TIEM sáng, trong khói | H: vẫn im = Khoai run môi | P: khói | A: im lâu hơn | C: cắt thẳng, cùng nơi
+*KHOAI bo_cuoi nhin=may : lay_vai/79/2 | gần bỏ cuộc
+S can KHOAI -15 0 day | gần hơn một cỡ
+C31 TIEM sáng, trong khói | H: góc lò = LO_NUONG; tiếng thở theo = sàn có bóng người hiện mờ | P: LO_NUONG | A: hơi thở thứ hai, yếu, khớp nhịp | C: cắt theo tai nghe
+KHOAI bo_cuoi nhin=Mận : nghieng_dau/73/2 ; "có tiếng" standing_idle/40/2 ; "thở theo" standing_idle/76/3 | nghe ra
+MAN man_nam nhin=— : lying_down/54/1!an ; "thở theo" lying_down/62/2!an | phổi tự chạy theo
+S dac_ta vat:MIENG_LO 0 0 dung | góc lò
+S "có tiếng" can KHOAI 15 0 day | trả G4 bằng âm thanh trước, hình sau
+C32 TIEM sáng, trong khói | H: hiện ra = Mận hiện trên sàn; cạnh tay tôi = tay Khoai sát vai chị | P: huy hiệu Mận 4:00 | A: hơi thở bật ra, nhạc mở | C: cắt thẳng, cùng nơi
+*MAN man_nam nhin=— : lying_down/62/2!an ; "hiện ra" lying_down/21/3!hien | hơi thở bật ra
+KHOAI bo_cuoi nhin=Mận : chi_nguc/40/2 ; "hiện ra" khoc_thet/78/3 | vỡ oà
+S rong MAN+KHOAI 0 2 keo | cả hai trong một khung, chị hiện ra
+S "ngay cạnh" can KHOAI 10 0 dung | vỡ oà
+C33 TIEM sáng, trong khói | H: hét = Khoai vẫy; ai cũng thấy = ba chạy tới, nhìn thấy cả hai | P: — | A: tiếng hét, bước chân | C: cắt thẳng, cùng nơi
+KHOAI bo_cuoi nhin=may : gio_hai_ngon/12/3 ; "và lần" lay_vai/35/1 | được nghe thấy
+MAN man_nam nhin=— : lying_down/21/3 | thở yếu
+BA cua_t>ba_vao nhin=Khoai : chay/10/2 ; "ai cũng" standing_idle/40/2 | thấy cả hai con
+S can KHOAI 20 0 dung | gọi
+S "và lần" rong BA+KHOAI+MAN 0 1 lia | ai cũng thấy: ba người hiện rõ
+C34 PHO trưa nắng | H: mở mắt = mắt Mận mở; cái loa = chị nhìn Khoai | P: — | A: ho nhẹ, giọng chị khàn | C: ra sáng, tiếng ho nối
+*MAN nam nhin=— : lying_down/62/2 ; "Ồn chết" lying_down/48/2 | yếu mà vẫn giỡn
+KHOAI quy_canh nhin=Mận : khoc_thet/78/3 ; "cái loa" che_mieng_cuoi/42/1 | khóc rồi cười
+BA nen_2 nhin=Mận : standing_idle/79/2 | nền
+S trung MAN 0 1 day | chị mở mắt
+S "cái loa" can KHOAI 10 0 day | trả G2: tên chê thành tên thương
+C35 PHO trưa nắng | H: oà khóc = năm người khóc; thở to = vai cùng nhô; không tàng hình = ai cũng hiện rõ | P: — | A: khóc, thở, nhạc cao nhất | C: cắt thẳng, cùng nơi
+*BA giua nhin=may : khoc_thet/78/3 ; "không ai" standing_idle/35/1 | người từng bắt con nín nay thở to nhất
+BA_SAU phai nhin=may : chap_tay/79/2 ; "không ai" chap_tay/42/1 | nhẹ lòng
+BAN trai nhin=may : khoc_thet/78/3 ; "thở rõ" standing_idle/83/3 | khóc kiểu trẻ con
+DOI_TRUONG canh_xe nhin=may : khoc_thet/79/2 | cởi bỏ nén
+THU xa_trai nhin=may : khoc_thet/78/3 ; "không ai" standing_idle/02/2 | người bị trốn giờ đứng chung
+S rong BA+BA_SAU+BAN 0 1 lia | cả phố hiện hình
+S "thở rõ" can BA 20 0 dung | ba
+S "ai chịu" trung BA_SAU+BA 0 0 keo | không ai biến mất
+C36 PHO chiều | H: yếu = chị ngồi ghế đá; hai giây = huy hiệu 0:02; thua cả tôi = huy hiệu Khoai 0:03 | P: GHE_DA, huy hiệu Mận 0:02, Khoai 0:03 | A: thở nhẹ, nhạc lắng | C: khớp hình hai người
+*MAN ghe_m nhin=Khoai : sitting_idle/13/1 ; "huy hiệu" sitting_idle/20/2 ; "thua cả" sitting_laughing/42/1 | mất cái giỏi nhất, cười cho em yên
+KHOAI ghe_k nhin=Mận : sitting_idle/72/2 ; "thua cả" sitting_laughing/32/2 | không biết nên vui hay buồn
+S trung MAN 10 0 keo | cái giá còn lại
+S "huy hiệu" dac_ta nguc:MAN 0 0 dung | trả G5: còn hai giây
+S "thua cả" can KHOAI -45 0 dung | cười thương
+C37 PHONG đêm | H: tới lượt tôi = Khoai ngồi phía chị cũ; tay lên lưng chị = tay Khoai; hít hai thở bốn = Khoai gật nhịp | P: QUAT_1, QUAT_2 | A: hai hơi thở khớp, dế | C: tối sầm, tiếng thở nối
+*KHOAI giuong_m nhin=Mận : sitting_idle/71/2 ; "đặt tay" sitting_talking/42/1 ; "Hít hai" sitting_talking/02/2 | làm đúng như chị từng làm
+*MAN giuong_k nhin=may : sitting_dazed/13/1 ; "Hít hai" sitting_idle/35/1 | để em dỗ
+S trung KHOAI+MAN 0 0 day | lặp khung câu 9, đổi chỗ hai người
+S "đặt tay" can KHOAI 15 0 dung | em thành người dỗ
+S "Hít hai" can MAN -15 0 day | trả G3
+C38 PHONG đêm | H: nín thở = hai chị em nín ba giây rồi cùng thở ra; được nhìn thấy = cả hai cười, hiện rõ dưới đèn | P: QUAT_1, QUAT_2, O_DIEN | A: hai hơi nín, hai hơi thở ra, quạt quay | C: cắt thẳng, cùng nơi
+*KHOAI giuong_m nhin=may : sitting_idle/38/3!an ; "nhưng nhà" sitting_laughing/02/2!hien ; "thích được" sitting_idle/42/1 | chọn thở
+MAN giuong_k nhin=may : sitting_idle/38/3!an ; "nhưng nhà" sitting_laughing/32/2!hien ; "thích được" sitting_idle/42/1 | chọn thở
+S rong KHOAI+MAN 0 1 day | lặp luật câu 1: giường trống
+S "nhưng nhà" trung KHOAI+MAN 0 0 dung | cùng hiện ra
+S "thích được" trung MAN+KHOAI 0 0 keo | ảnh cuối: hai người được nhìn thấy

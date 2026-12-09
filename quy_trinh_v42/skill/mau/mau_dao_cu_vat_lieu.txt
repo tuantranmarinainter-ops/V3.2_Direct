@@ -1,0 +1,11 @@
+# MẪU vật liệu đạo cụ (khâu 2.3, khuôn chung). Chép về <tập>/nguon/dao_cu_vat_lieu.txt rồi viết lại cho tập. dao_cu.py đọc file này ra dao_cu/vat_lieu.json (thử vai 4.2 cần).
+# Mỗi phần (khối) của mỗi món trong nguon/dao_cu.json đúng một dòng, không thừa không thiếu. Ảnh bề mặt phải là tên có trong bộ dựng three.js (tools/phim/dao_cu_3d.js, var F).
+# Chất liệu mau_phang/sang mới được dùng ảnh phang/sang; chỉ kim loại mới có kim > 0. Tả bề mặt ≥ 5 ký tự. Luật: md 06 mục 6 (kiểm kê, khối xám phải có vật liệu và màu).
+# --- VÍ DỤ (tập thử chung thu_chung_01). Xoá phần dưới, viết cho tập của bạn. ---
+# món|khối|mã màu|ảnh bề mặt|nhám 0-1|kim loại 0-1|độ cũ 0-1|tả bề mặt
+sao_tre|Than|#a58a4a|tre|0.7|0|0.4|tre vàng, đốt rõ, xước nhẹ
+chum_bong|Bong|#d94f6a|cao_su|0.3|0|0.1|cao su bóng nhiều màu
+chum_bong|Day|#e8e0d0|vai_tron|0.8|0|0.2|dây vải trắng ngà
+banh_mi|Ruot|#c8964e|bao|0.9|0|0.1|vỏ bánh nâu vàng nhám
+bong_do|Bong|#c8322b|cao_su|0.3|0|0.1|cao su đỏ bóng
+bong_do|Day|#e8e0d0|vai_tron|0.8|0|0.2|dây vải trắng ngà

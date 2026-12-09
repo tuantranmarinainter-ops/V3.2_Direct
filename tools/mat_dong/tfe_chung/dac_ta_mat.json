@@ -1,0 +1,4483 @@
+{
+ "00": {
+  "ten": "Bình thường",
+  "cam_xuc": "Trạng thái mặc định, yên ổn, hơi vui nhẹ.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai chấm đen tròn nhỏ.",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Một đường cong cười nhẹ, hai đầu cong lên.",
+   "ky_hieu": ""
+  },
+  "nhip": "Lặp chậm khoảng 2,8 s, có chớp mắt.",
+  "dung_khi": [
+   "Đứa trẻ mở đầu kể chuyện: Ở thị trấn này, ai cũng có một thanh máu.",
+   "Cảnh sinh hoạt thường ngày trước khi luật lạ lộ ra.",
+   "Nhân vật nghe người khác nói mà chưa có phản ứng gì."
+  ],
+  "khong_dung_khi": [
+   "Muốn cười rõ hơn: dùng 02 hoặc 04.",
+   "Muốn mặt trống rỗng vô cảm: dùng 75."
+  ],
+  "thay_the": {
+   "nhe_hon": [],
+   "manh_hon": [
+    "02",
+    "04"
+   ],
+   "gan_nghia": [
+    "75",
+    "01"
+   ]
+  },
+  "tu_khoa": [
+   "bình thường",
+   "mặc định",
+   "yên ổn",
+   "kể chuyện",
+   "hằng ngày",
+   "mở đầu"
+  ]
+ },
+ "01": {
+  "ten": "Ơ thờ",
+  "cam_xuc": "Chán nản, vô cảm kiểu 'thôi kệ', hơi khinh khỉnh.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mí mắt nặng, mắt lim dim chỉ hở một đường trắng mỏng, liếc nhẹ.",
+   "may": "Chau nhíu, nhiều nếp nhăn giữa hai mày.",
+   "mieng": "Miệng ngang mỏng, lộ một vệt răng dưới.",
+   "ky_hieu": "Nếp nhăn quanh mắt và mày."
+  },
+  "nhip": "Vào nhanh 0,3 s rồi giữ, chớp mắt được.",
+  "dung_khi": [
+   "Mẹ nói 'đừng hỏi nữa' lần thứ ba, đứa trẻ chán chường nghe.",
+   "Người lớn giải thích luật một cách hời hợt.",
+   "Câu kể: Tôi đã quen với con số trên đầu từ lâu rồi."
+  ],
+  "khong_dung_khi": [
+   "Muốn hoàn toàn trống rỗng, không nếp nhăn: dùng 75.",
+   "Muốn nghi ngờ thật sự: dùng 16 hoặc 27."
+  ],
+  "thay_the": {
+   "nhe_hon": [],
+   "manh_hon": [
+    "13",
+    "23"
+   ],
+   "gan_nghia": [
+    "75",
+    "90",
+    "27"
+   ]
+  },
+  "tu_khoa": [
+   "ơ thờ",
+   "chán",
+   "vô cảm",
+   "hờ hững",
+   "kệ",
+   "lim dim",
+   "thôi"
+  ]
+ },
+ "02": {
+  "ten": "Cười răng thỏ",
+  "cam_xuc": "Vui vẻ, hạnh phúc thoải mái, hài lòng.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai vòng cung khép như mắt cười ^ ^ .",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Miệng cười rộng, lộ hàm răng trên trắng đều.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Được mẹ khen hoặc được cho kẹo.",
+   "Bạn bè gặp nhau, chào nhau vui vẻ.",
+   "Giải được một phần bí mật, thấy nhẹ nhõm."
+  ],
+  "khong_dung_khi": [
+   "Cười lớn ha ha: dùng 03.",
+   "Cười đắc ý, gian: dùng 18."
+  ],
+  "thay_the": {
+   "nhe_hon": [],
+   "manh_hon": [
+    "00"
+   ],
+   "gan_nghia": [
+    "03",
+    "04"
+   ]
+  },
+  "tu_khoa": [
+   "cười",
+   "vui",
+   "hạnh phúc",
+   "răng",
+   "hài lòng",
+   "hihi",
+   "thích"
+  ]
+ },
+ "03": {
+  "ten": "Cười ra nước mắt",
+  "cam_xuc": "Cười phá lên ngặt nghẽo, cường điệu.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm gập thành dấu > < .",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Miệng há cực lớn, đen, thấy lưỡi hồng và răng trên dưới.",
+   "ky_hieu": "Vài nét rung hai bên má; ảnh không thấy giọt nước mắt rõ."
+  },
+  "nhip": "Lặp, rung nhanh chu kỳ khoảng 1 s.",
+  "dung_khi": [
+   "Cả lớp cười ầm vì một trò đùa.",
+   "Đứa trẻ cười không nhịn được khi thấy người lớn bị luật làm trò.",
+   "Câu kể: Tôi cười đến chảy cả nước mắt."
+  ],
+  "khong_dung_khi": [
+   "Cười nhẹ: dùng 02.",
+   "Hét thất thanh vì sợ: dùng 12 (cũng há to nhưng không có mắt > <)."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "02"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "04"
+   ]
+  },
+  "tu_khoa": [
+   "cười phá",
+   "ha ha",
+   "ngặt nghẽo",
+   "cười lớn",
+   "buồn cười",
+   "nực cười",
+   "cười sặc"
+  ]
+ },
+ "04": {
+  "ten": "Phấn khích",
+  "cam_xuc": "Háo hức, ngạc nhiên vui, mắt sáng.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn to, tròng trắng, con ngươi rất nhỏ.",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Miệng nhỏ hình tam giác/trái tim mở, thấy lưỡi hồng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào nhanh 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Phát hiện chỗ lạ trong thị trấn, muốn khám phá.",
+   "Nhận được món quà hoặc tin tốt.",
+   "Câu kể: Tôi háo hức chạy ra xem."
+  ],
+  "khong_dung_khi": [
+   "Sợ hãi trợn mắt: dùng 10.",
+   "Mong chờ lặng lẽ: dùng 73."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "02"
+   ],
+   "manh_hon": [
+    "76",
+    "58"
+   ],
+   "gan_nghia": [
+    "76",
+    "58"
+   ]
+  },
+  "tu_khoa": [
+   "phấn khích",
+   "háo hức",
+   "wow",
+   "ngạc nhiên vui",
+   "mắt tròn",
+   "hồ hởi"
+  ]
+ },
+ "05": {
+  "ten": "Nài nỉ (mắt long lanh)",
+  "cam_xuc": "Van xin dễ thương, mong được chiều.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt đen to, mí trên hạ nửa, có vệt trắng lấp lánh bên dưới, quầng mờ.",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Miệng lượn sóng, hai đầu cong xuống rồi lên (kiểu chữ w).",
+   "ky_hieu": ""
+  },
+  "nhip": "Lặp chậm khoảng 1,9 s, long lanh nhịp nhẹ.",
+  "dung_khi": [
+   "Xin mẹ cho ra ngoài sau giờ giới nghiêm.",
+   "Năn nỉ người lớn nói ra bí mật.",
+   "Câu kể: Làm ơn mà, con chỉ xem một chút thôi."
+  ],
+  "khong_dung_khi": [
+   "Buồn khóc thật: dùng 06.",
+   "Áy náy xin lỗi: dùng 72."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "00"
+   ],
+   "manh_hon": [
+    "06"
+   ],
+   "gan_nghia": [
+    "72"
+   ]
+  },
+  "tu_khoa": [
+   "nài nỉ",
+   "xin",
+   "van",
+   "làm ơn",
+   "long lanh",
+   "cún con",
+   "năn nỉ"
+  ]
+ },
+ "06": {
+  "ten": "Buồn rưng rưng",
+  "cam_xuc": "Buồn sắp khóc, tủi thân, đáng thương.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt xanh to bóng nước, con ngươi lớn.",
+   "may": "Hai chấm nhỏ rũ xuống phía trên mắt.",
+   "mieng": "Miệng cong xuống (bĩu buồn).",
+   "ky_hieu": "Một giọt nước mắt xanh chảy xuống má."
+  },
+  "nhip": "Lặp chậm khoảng 1,6 s, giọt nước chảy.",
+  "dung_khi": [
+   "Thấy mẹ giấu điều gì đó mà không dám hỏi.",
+   "Bạn bị mất thanh máu và ngã xuống.",
+   "Câu kể: Tôi không muốn mất mẹ."
+  ],
+  "khong_dung_khi": [
+   "Khóc thành tiếng lớn: dùng 78.",
+   "Mắt T_T hài: dùng 79."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "72"
+   ],
+   "manh_hon": [
+    "78"
+   ],
+   "gan_nghia": [
+    "79"
+   ]
+  },
+  "tu_khoa": [
+   "buồn",
+   "rưng rưng",
+   "khóc",
+   "nước mắt",
+   "tủi thân",
+   "đáng thương",
+   "sắp khóc"
+  ]
+ },
+ "07": {
+  "ten": "Kinh hãi",
+  "cam_xuc": "Kinh hoàng tột độ, sợ đến cứng người.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt trợn to, lòng trắng ánh xanh nhạt, con ngươi nhỏ.",
+   "may": "Mày dựng lên, trán nhăn.",
+   "mieng": "Miệng há rộng méo, nghiến răng, lưỡi hồng; khuôn mặt méo.",
+   "ky_hieu": "Nét đen co giật quanh mặt."
+  },
+  "nhip": "Lặp run nhanh khoảng 1,2 s.",
+  "dung_khi": [
+   "Thấy thanh máu của cả thị trấn về 0 cùng lúc.",
+   "Bóng đen hiện sau lưng.",
+   "Câu kể: Tôi nhìn thấy thứ mà mẹ đã giấu."
+  ],
+  "khong_dung_khi": [
+   "Giật mình nhẹ: dùng 10.",
+   "Chỉ há miệng sốc không méo mặt: dùng 11 hoặc 88."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "10"
+   ],
+   "manh_hon": [
+    "83"
+   ],
+   "gan_nghia": [
+    "40",
+    "87",
+    "11"
+   ]
+  },
+  "tu_khoa": [
+   "kinh hãi",
+   "sợ",
+   "khiếp",
+   "kinh hoàng",
+   "ác mộng",
+   "hãi",
+   "run"
+  ]
+ },
+ "08": {
+  "ten": "Quê đỏ mặt",
+  "cam_xuc": "Ngượng ngùng, xấu hổ nhẹ, hơi cười.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm dạng ^ ^ nhỏ.",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Miệng cười dạng chữ w, hai đầu cong lên.",
+   "ky_hieu": "Hai mảng má hồng gạch chéo."
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Bị khen trước mặt cả lớp.",
+   "Bị bắt gặp ôm gấu bông.",
+   "Câu kể: Tôi đỏ mặt khi mẹ nói to điều đó."
+  ],
+  "khong_dung_khi": [
+   "Xấu hổ rất nặng: dùng 84 hoặc 85.",
+   "Cười tủm tỉm dễ thương: dùng 42."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "00"
+   ],
+   "manh_hon": [
+    "84",
+    "85"
+   ],
+   "gan_nghia": [
+    "42",
+    "84"
+   ]
+  },
+  "tu_khoa": [
+   "quê",
+   "ngượng",
+   "đỏ mặt",
+   "xấu hổ",
+   "ngại",
+   "e thẹn"
+  ]
+ },
+ "09": {
+  "ten": "Rén, đổ mồ hôi",
+  "cam_xuc": "Lo lắng, sợ bị phát hiện, rén.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn to nhìn lệch sang một bên.",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Miệng một đường ngang nhỏ.",
+   "ky_hieu": "Giọt mồ hôi bên trái mặt."
+  },
+  "nhip": "Vào 0,3 s rồi giữ, ánh mắt liếc.",
+  "dung_khi": [
+   "Bị cô giáo gọi lên khi chưa làm bài.",
+   "Giấu cuốn sổ bí mật khi mẹ vào phòng.",
+   "Câu kể: Tôi lén nhìn sang chỗ khác."
+  ],
+  "khong_dung_khi": [
+   "Hoảng thật sự: dùng 10.",
+   "Cười gượng: dùng 41."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "20"
+   ],
+   "manh_hon": [
+    "10"
+   ],
+   "gan_nghia": [
+    "41",
+    "66"
+   ]
+  },
+  "tu_khoa": [
+   "rén",
+   "mồ hôi",
+   "lo",
+   "sợ",
+   "hồi hộp",
+   "né tránh",
+   "lén"
+  ]
+ },
+ "10": {
+  "ten": "Hoảng sợ",
+  "cam_xuc": "Hoảng hốt, bất an, sợ vừa.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn lớn, con ngươi chấm nhỏ.",
+   "may": "Một mày nhướn cao, một mày hạ.",
+   "mieng": "Miệng méo xiên xuống, lộ răng trắng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào nhanh 0,2 s rồi giữ.",
+  "dung_khi": [
+   "Nghe tiếng chuông báo thanh máu giảm.",
+   "Phát hiện một thứ lạ trong tủ.",
+   "Câu kể: Tim tôi đập loạn."
+  ],
+  "khong_dung_khi": [
+   "Kinh hoàng tột độ: dùng 07.",
+   "Chỉ sững sờ im lặng: dùng 40."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "09"
+   ],
+   "manh_hon": [
+    "07",
+    "11"
+   ],
+   "gan_nghia": [
+    "11",
+    "40"
+   ]
+  },
+  "tu_khoa": [
+   "hoảng",
+   "hoảng sợ",
+   "hốt",
+   "sợ",
+   "bất an",
+   "giật mình",
+   "lo sợ"
+  ]
+ },
+ "11": {
+  "ten": "Sốc há hốc",
+  "cam_xuc": "Sốc, bàng hoàng, không tin nổi.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nhỏ tròn, mở trợn.",
+   "may": "Mày cong xếch, đuôi mày rủ xuống, lo lắng.",
+   "mieng": "Miệng há đen cao, có vệt sáng trắng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào nhanh 0,2 s rồi giữ.",
+  "dung_khi": [
+   "Biết ra bí mật của mẹ.",
+   "Thấy con số trên đầu mình đổi.",
+   "Câu kể: Cái gì? Không thể nào."
+  ],
+  "khong_dung_khi": [
+   "Hàm rớt cường điệu: dùng 88.",
+   "Sợ run: dùng 10."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "10"
+   ],
+   "manh_hon": [
+    "88",
+    "87"
+   ],
+   "gan_nghia": [
+    "88",
+    "40"
+   ]
+  },
+  "tu_khoa": [
+   "sốc",
+   "há hốc",
+   "bàng hoàng",
+   "không tin",
+   "trời",
+   "hả",
+   "bất ngờ"
+  ]
+ },
+ "12": {
+  "ten": "La hét Cái gì thế này, Trời ơi",
+  "cam_xuc": "Hét lớn kinh ngạc hoặc hoảng loạn.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt không thấy rõ, chỉ có nét nhỏ hai bên mặt.",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Miệng há cực rộng, thấy răng trên dưới và lưỡi hồng.",
+   "ky_hieu": "Vài nét nhỏ ở hai bên mặt."
+  },
+  "nhip": "Vào nhanh 0,2 s rồi giữ.",
+  "dung_khi": [
+   "Cái gì thế này, trời ơi! khi thấy thị trấn đổi khác.",
+   "Chạy hét lên khi bị đuổi.",
+   "Câu kể: Tôi hét lên hết sức."
+  ],
+  "khong_dung_khi": [
+   "Hét tức giận: dùng 15 hoặc 81.",
+   "Cười phá cũng há to nhưng dùng 03."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "11"
+   ],
+   "manh_hon": [
+    "83"
+   ],
+   "gan_nghia": [
+    "83",
+    "07"
+   ]
+  },
+  "tu_khoa": [
+   "la hét",
+   "hét",
+   "trời ơi",
+   "cái gì thế",
+   "hoảng",
+   "thét",
+   "rú"
+  ]
+ },
+ "13": {
+  "ten": "Mệt mỏi",
+  "cam_xuc": "Mệt, chán, mất sức.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mắt mí nặng, nhìn xuống.",
+   "may": "Chau nhẹ, nhiều nếp nhăn.",
+   "mieng": "Miệng ngang nhỏ, nhăn.",
+   "ky_hieu": "Giọt mồ hôi nhỏ và các nếp nhăn mặt."
+  },
+  "nhip": "Lặp chậm khoảng 2,1 s.",
+  "dung_khi": [
+   "Làm việc cả ngày trong nhà máy thị trấn.",
+   "Mẹ về muộn, mệt rũ rượi.",
+   "Câu kể: Tôi mệt lắm rồi."
+  ],
+  "khong_dung_khi": [
+   "Mệt đến kiệt: dùng 21.",
+   "Buồn ngủ: dùng 23."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "01"
+   ],
+   "manh_hon": [
+    "21"
+   ],
+   "gan_nghia": [
+    "21",
+    "23"
+   ]
+  },
+  "tu_khoa": [
+   "mệt",
+   "mệt mỏi",
+   "chán",
+   "rã rời",
+   "uể oải",
+   "thở dài"
+  ]
+ },
+ "14": {
+  "ten": "Nghiến răng tức giận",
+  "cam_xuc": "Giận dữ dồn nén, sắp nổ.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt lườm, mày đen dày hạ xéo.",
+   "may": "Mày đen đậm, góc nhọn chạy xuống giữa.",
+   "mieng": "Miệng đen lớn nghiến, răng nhọn trắng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Lặp run nhẹ khoảng 1,1 s.",
+  "dung_khi": [
+   "Ghét kẻ giấu luật.",
+   "Bị trêu và nổi giận.",
+   "Câu kể: Tôi giận đến run người."
+  ],
+  "khong_dung_khi": [
+   "Quát thành tiếng: dùng 15 hoặc 81.",
+   "Giận nén: dùng 68 hoặc 92."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "68"
+   ],
+   "manh_hon": [
+    "81"
+   ],
+   "gan_nghia": [
+    "15",
+    "81"
+   ]
+  },
+  "tu_khoa": [
+   "giận",
+   "tức",
+   "nghiến răng",
+   "phẫn nộ",
+   "căm",
+   "nổi điên"
+  ]
+ },
+ "15": {
+  "ten": "Quát",
+  "cam_xuc": "Quát, hét giận dữ.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Chỉ hai chấm đen nhỏ.",
+   "may": "Hai nét dài xiên hình chữ V.",
+   "mieng": "Miệng đen hình vòm, một dải răng trắng ngang.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào nhanh 0,2 s rồi giữ.",
+  "dung_khi": [
+   "Mẹ quát lên: Không được ra ngoài!",
+   "Thanh tra quát đuổi học sinh.",
+   "Câu kể: Bà quát tôi."
+  ],
+  "khong_dung_khi": [
+   "Nghiến răng nín giận: dùng 14.",
+   "Quát răng nhọn kiểu tối: dùng 81."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "14"
+   ],
+   "manh_hon": [
+    "81"
+   ],
+   "gan_nghia": [
+    "81",
+    "14"
+   ]
+  },
+  "tu_khoa": [
+   "quát",
+   "hét",
+   "la",
+   "mắng",
+   "gắt",
+   "giận dữ"
+  ]
+ },
+ "16": {
+  "ten": "Nghi ngờ",
+  "cam_xuc": "Nghi ngờ, soi xét, không tin.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Một mắt tròn to, một mắt nheo nửa.",
+   "may": "Mày nhướn không đều.",
+   "mieng": "Miệng nhỏ lệch.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,3 s rồi giữ, chớp mắt.",
+  "dung_khi": [
+   "Nghe mẹ nói dối.",
+   "Nhìn đồng hồ đếm ngược lạ.",
+   "Câu kể: Tôi thấy có gì đó không ổn."
+  ],
+  "khong_dung_khi": [
+   "Nghĩ ngợi: dùng 26.",
+   "Nghi mà cười gian: dùng 24."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "31"
+   ],
+   "manh_hon": [
+    "24"
+   ],
+   "gan_nghia": [
+    "31",
+    "19",
+    "24"
+   ]
+  },
+  "tu_khoa": [
+   "nghi ngờ",
+   "soi",
+   "không tin",
+   "lạ",
+   "kỳ",
+   "hmm"
+  ]
+ },
+ "17": {
+  "ten": "Bối rối, What?",
+  "cam_xuc": "Bối rối, ngơ, không hiểu.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn trắng, chấm nhỏ.",
+   "may": "Mày vòng cung nhướn cao.",
+   "mieng": "Miệng tròn nhỏ như chữ o.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "What? Sao lại như vậy?",
+   "Nghe luật khó hiểu.",
+   "Câu kể: Tôi không hiểu gì cả."
+  ],
+  "khong_dung_khi": [
+   "Chỉ ngơ không mày: dùng 22.",
+   "Sốc: dùng 11."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "22"
+   ],
+   "manh_hon": [
+    "11"
+   ],
+   "gan_nghia": [
+    "22"
+   ]
+  },
+  "tu_khoa": [
+   "bối rối",
+   "what",
+   "hả",
+   "không hiểu",
+   "ngơ",
+   "khó hiểu"
+  ]
+ },
+ "18": {
+  "ten": "Cười đắc ý",
+  "cam_xuc": "Cười gian, đắc ý, hả hê.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt mí nửa, lườm.",
+   "may": "Mày hơi nhướn.",
+   "mieng": "Miệng cười rộng, răng trắng to.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Bày được kế trả đũa.",
+   "Nhìn kẻ ác bị luật phạt.",
+   "Câu kể: Tôi cười thầm."
+  ],
+  "khong_dung_khi": [
+   "Cười nham hiểm hơn: dùng 46.",
+   "Cười thân thiện: dùng 02."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "02"
+   ],
+   "manh_hon": [
+    "46",
+    "91"
+   ],
+   "gan_nghia": [
+    "46",
+    "91"
+   ]
+  },
+  "tu_khoa": [
+   "đắc ý",
+   "gian",
+   "hả hê",
+   "kế",
+   "cười nhếch",
+   "thắng"
+  ]
+ },
+ "19": {
+  "ten": "Bĩu môi nghi ngờ",
+  "cam_xuc": "Khinh, chê, nghi ngờ khó chịu.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt lim dim liếc lên.",
+   "may": "Một mày nhướn cao.",
+   "mieng": "Môi bĩu cong xuống và nhăn.",
+   "ky_hieu": "Nếp nhăn nhỏ trên mày."
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Nghe người lớn nói lý do vớ vẩn.",
+   "Chê trò lạ.",
+   "Câu kể: Tôi bĩu môi."
+  ],
+  "khong_dung_khi": [
+   "Nghi ngờ nhẹ: dùng 16.",
+   "Chán: dùng 01."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "16"
+   ],
+   "manh_hon": [
+    "24"
+   ],
+   "gan_nghia": [
+    "16",
+    "31",
+    "24"
+   ]
+  },
+  "tu_khoa": [
+   "bĩu môi",
+   "chê",
+   "khinh",
+   "nghi",
+   "không ưa",
+   "liếc"
+  ]
+ },
+ "20": {
+  "ten": "Nhe răng cười gượng",
+  "cam_xuc": "Cười gượng gạo, cố tỏ ra ổn.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt hẹp, hai khe đen thấy tròng trắng.",
+   "may": "Chỉ vài nét cong nhỏ phía trên mắt.",
+   "mieng": "Miệng cười rộng, răng đều nghiến.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Mẹ hỏi con có thấy gì không, đáp: Dạ không.",
+   "Chào người lạ gượng gạo.",
+   "Câu kể: Tôi cười cho qua."
+  ],
+  "khong_dung_khi": [
+   "Cười toát mồ hôi: dùng 41.",
+   "Cười thật: dùng 02."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "02"
+   ],
+   "manh_hon": [
+    "41"
+   ],
+   "gan_nghia": [
+    "41",
+    "67"
+   ]
+  },
+  "tu_khoa": [
+   "cười gượng",
+   "gượng",
+   "giả vờ",
+   "nhe răng",
+   "xã giao",
+   "miễn cưỡng"
+  ]
+ },
+ "21": {
+  "ten": "Kiệt sức",
+  "cam_xuc": "Kiệt sức, đuối, ngất.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai dấu X.",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Miệng một nét ngang nhỏ.",
+   "ky_hieu": ""
+  },
+  "nhip": "Lặp lắc nhẹ khoảng 1,9 s.",
+  "dung_khi": [
+   "Chạy trốn hết nước.",
+   "Thanh năng lượng về 0.",
+   "Câu kể: Tôi gục ngã."
+  ],
+  "khong_dung_khi": [
+   "Mệt nhẹ: dùng 13.",
+   "Choáng: dùng 55."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "13"
+   ],
+   "manh_hon": [
+    "55"
+   ],
+   "gan_nghia": [
+    "13",
+    "55"
+   ]
+  },
+  "tu_khoa": [
+   "kiệt sức",
+   "ngất",
+   "gục",
+   "hết hơi",
+   "xỉu",
+   "x x"
+  ]
+ },
+ "22": {
+  "ten": "Ngơ ngác",
+  "cam_xuc": "Ngơ, trống rỗng, chưa hiểu.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai mắt to, tròng trắng, chấm tròn.",
+   "may": "Không vẽ lông mày.",
+   "mieng": "Một nét ngang nhỏ.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,3 s rồi giữ, chớp.",
+  "dung_khi": [
+   "Nghe luật mới mà chưa hiểu.",
+   "Nhìn quanh không thấy ai.",
+   "Câu kể: Tôi đứng đờ ra."
+  ],
+  "khong_dung_khi": [
+   "Bối rối có mày: dùng 17.",
+   "Vô cảm: dùng 75."
+  ],
+  "thay_the": {
+   "nhe_hon": [],
+   "manh_hon": [
+    "17"
+   ],
+   "gan_nghia": [
+    "17",
+    "75"
+   ]
+  },
+  "tu_khoa": [
+   "ngơ ngác",
+   "đờ",
+   "ngây",
+   "ngố",
+   "chưa hiểu"
+  ]
+ },
+ "23": {
+  "ten": "Buồn ngủ",
+  "cam_xuc": "Buồn ngủ, mí nặng.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mắt nhắm gần hết.",
+   "may": "Mày cong rũ.",
+   "mieng": "Miệng cong xuống nhẹ.",
+   "ky_hieu": "Vệt vàng quanh mắt."
+  },
+  "nhip": "Lặp chậm khoảng 2,6 s.",
+  "dung_khi": [
+   "Đêm khuya chờ mẹ về.",
+   "Thức khuya trực.",
+   "Câu kể: Tôi díp mắt."
+  ],
+  "khong_dung_khi": [
+   "Đã ngủ hẳn: dùng 54.",
+   "Mệt: dùng 13."
+  ],
+  "thay_the": {
+   "nhe_hon": [],
+   "manh_hon": [
+    "54"
+   ],
+   "gan_nghia": [
+    "62",
+    "54"
+   ]
+  },
+  "tu_khoa": [
+   "buồn ngủ",
+   "ngủ",
+   "díp mắt",
+   "khuya",
+   "gật gù"
+  ]
+ },
+ "24": {
+  "ten": "Nghi ngờ 1 điều gì đó",
+  "cam_xuc": "Nghi ngờ ngầm, mưu tính, cười nhẹ.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt hẹp lườm.",
+   "may": "Mày nhíu đậm hạ.",
+   "mieng": "Miệng cười kín cong lên.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Đoán mẹ có chuyện giấu.",
+   "Bắt đầu lần theo manh mối.",
+   "Câu kể: Tôi nghi chắc có điều gì đó."
+  ],
+  "khong_dung_khi": [
+   "Nghi không cười: dùng 16.",
+   "Cười gian rõ: dùng 18."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "16"
+   ],
+   "manh_hon": [
+    "18"
+   ],
+   "gan_nghia": [
+    "16",
+    "31",
+    "19"
+   ]
+  },
+  "tu_khoa": [
+   "nghi",
+   "mưu",
+   "điều gì đó",
+   "manh mối",
+   "lườm",
+   "hmm"
+  ]
+ },
+ "26": {
+  "ten": "Ngẫm nghĩ",
+  "cam_xuc": "Suy nghĩ, cân nhắc.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mắt liếc nghiêng, hai mí.",
+   "may": "Mày nghiêng xuống.",
+   "mieng": "Miệng mím nhẹ lượn.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,4 s rồi giữ, chớp.",
+  "dung_khi": [
+   "Suy luận luật.",
+   "Chọn lựa.",
+   "Câu kể: Tôi nghĩ mãi."
+  ],
+  "khong_dung_khi": [
+   "Nghi ngờ: dùng 16.",
+   "Bối rối: dùng 17."
+  ],
+  "thay_the": {
+   "nhe_hon": [],
+   "manh_hon": [
+    "16"
+   ],
+   "gan_nghia": [
+    "16",
+    "31"
+   ]
+  },
+  "tu_khoa": [
+   "ngẫm nghĩ",
+   "nghĩ",
+   "suy luận",
+   "cân nhắc",
+   "lưỡng lự"
+  ]
+ },
+ "27": {
+  "ten": "Thiệt hả?",
+  "cam_xuc": "Hoài nghi chán, không tin.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mí nửa, liếc.",
+   "may": "Mày nhíu hạ.",
+   "mieng": "Miệng nhỏ có răng.",
+   "ky_hieu": "Nếp nhăn dưới mắt."
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Thiệt hả? khi nghe lời hứa.",
+   "Nghe lời bịa.",
+   "Câu kể: Thật à?"
+  ],
+  "khong_dung_khi": [
+   "Chán: dùng 01.",
+   "Nghi mạnh: dùng 16."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "01"
+   ],
+   "manh_hon": [
+    "16"
+   ],
+   "gan_nghia": [
+    "01",
+    "19"
+   ]
+  },
+  "tu_khoa": [
+   "thiệt hả",
+   "thật à",
+   "hoài nghi",
+   "chán",
+   "không tin"
+  ]
+ },
+ "30": {
+  "ten": "Đảo mắt",
+  "cam_xuc": "Chán, bất lực, đảo mắt.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mắt to, tròng đen nhìn lên.",
+   "may": "Không vẽ.",
+   "mieng": "Miệng nhỏ.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Nghe lời khoe.",
+   "Mẹ lại nói luật.",
+   "Câu kể: Tôi đảo mắt."
+  ],
+  "khong_dung_khi": [
+   "Ngơ: dùng 22.",
+   "Chán nặng: dùng 01."
+  ],
+  "thay_the": {
+   "nhe_hon": [],
+   "manh_hon": [
+    "01"
+   ],
+   "gan_nghia": [
+    "01"
+   ]
+  },
+  "tu_khoa": [
+   "đảo mắt",
+   "chán",
+   "bó tay",
+   "ngán",
+   "trời"
+  ]
+ },
+ "31": {
+  "ten": "Bán tín bán nghi",
+  "cam_xuc": "Nửa tin nửa ngờ, lưỡng lự.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn, chấm nhỏ.",
+   "may": "Mày lệch.",
+   "mieng": "Miệng ngang.",
+   "ky_hieu": "Nếp nhăn nhỏ."
+  },
+  "nhip": "Vào 0,3 s rồi giữ.",
+  "dung_khi": [
+   "Nghe giải thích nghe cũng hợp lý.",
+   "Nhìn thấy điềm lạ.",
+   "Câu kể: Tôi nửa tin."
+  ],
+  "khong_dung_khi": [
+   "Nghi rõ: dùng 16.",
+   "Chán: dùng 27."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "16"
+   ],
+   "manh_hon": [
+    "16"
+   ],
+   "gan_nghia": [
+    "16",
+    "19",
+    "24"
+   ]
+  },
+  "tu_khoa": [
+   "bán tín bán nghi",
+   "nửa tin",
+   "lưỡng lự",
+   "phân vân",
+   "không chắc"
+  ]
+ },
+ "32": {
+  "ten": "Nhịn cười",
+  "cam_xuc": "Cố nín cười hoặc cười thầm mỉa mai, hơi gian.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Một mắt nheo nhỏ, một mắt có con ngươi nhìn chéo, hơi lườm.",
+   "may": "Một mày nhướn cao, một mày hạ xéo xuống.",
+   "mieng": "Miệng méo lệch, mép nhếch một bên, nét cong gợn.",
+   "ky_hieu": ""
+  },
+  "nhip": "lặp, hơi rung nhẹ khoảng 1,25 s",
+  "dung_khi": [
+   "Kể luật lạ mà nhân vật nghe buồn cười nhưng phải nín",
+   "Đứa trẻ thấy người lớn nói dối vụng về",
+   "Biết trước kẽ hở của luật mà chưa dám nói"
+  ],
+  "khong_dung_khi": [
+   "Cười gian rõ ràng, dùng 46",
+   "Cười gượng nhe răng, dùng 20"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "33"
+   ],
+   "manh_hon": [
+    "46"
+   ],
+   "gan_nghia": [
+    "46",
+    "18",
+    "19"
+   ]
+  },
+  "tu_khoa": [
+   "nhịn cười",
+   "cười thầm",
+   "mỉa mai",
+   "buồn cười",
+   "nín",
+   "tủm tỉm",
+   "gian nhẹ"
+  ]
+ },
+ "33": {
+  "ten": "Im lặng khó xử",
+  "cam_xuc": "Im lặng gượng gạo, không biết nói gì.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai chấm đen nhỏ, có chớp mắt.",
+   "may": "Không có.",
+   "mieng": "Một vạch ngang phẳng.",
+   "ky_hieu": ""
+  },
+  "nhip": "giữ yên 1,56 s, có chớp mắt",
+  "dung_khi": [
+   "Hỏi mẹ về bí mật mà mẹ không trả lời",
+   "Cả bàn ăn im phăng phắc sau khi luật bị nhắc tới",
+   "Câu nói xong không ai đáp lại"
+  ],
+  "khong_dung_khi": [
+   "Vô cảm hoàn toàn, dùng 75",
+   "Ngơ ngác, dùng 22"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "75"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "22",
+    "01",
+    "90"
+   ]
+  },
+  "tu_khoa": [
+   "im lặng",
+   "khó xử",
+   "gượng",
+   "lúng túng",
+   "không nói gì",
+   "ờ",
+   "thinh lặng"
+  ]
+ },
+ "34": {
+  "ten": "Thì thầm",
+  "cam_xuc": "Thì thầm bí mật, mắt liếc nhìn xung quanh.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai mắt trắng to, con ngươi liếc lên trên.",
+   "may": "Không có.",
+   "mieng": "Miệng nhỏ chu nhẹ như số 3.",
+   "ky_hieu": ""
+  },
+  "nhip": "giữ yên 1,0 s",
+  "dung_khi": [
+   "Đứa trẻ nói nhỏ chuyện bí mật với bạn",
+   "Rỉ tai một luật chỉ người lớn biết",
+   "Nói khẽ để con số trên đầu không nghe thấy"
+  ],
+  "khong_dung_khi": [
+   "Chu môi hôn, dùng 44",
+   "Gửi nụ hôn, dùng 45"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "44"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "66",
+    "24"
+   ]
+  },
+  "tu_khoa": [
+   "thì thầm",
+   "bí mật",
+   "nói nhỏ",
+   "rỉ tai",
+   "liếc",
+   "suỵt",
+   "lén"
+  ]
+ },
+ "35": {
+  "ten": "Thở phào",
+  "cam_xuc": "Nhẹ nhõm sau cơn căng thẳng.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm, vạch cong như chữ U.",
+   "may": "Không có.",
+   "mieng": "Miệng há mềm, môi dưới chảy xuống, có giọt nhỏ ở giữa.",
+   "ky_hieu": "Giọt nhỏ dưới môi (trông hơi giống nước dãi, ảnh hơi lạ so với tên)"
+  },
+  "nhip": "giữ yên 1,4 s, vào chậm",
+  "dung_khi": [
+   "Hết giờ đếm ngược mà vẫn sống sót",
+   "Mẹ nói con an toàn rồi",
+   "Tìm ra kẽ hở của luật"
+  ],
+  "khong_dung_khi": [
+   "Chảy nước miếng, dùng 50",
+   "Kiệt sức, dùng 21"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "21"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "21",
+    "65",
+    "23"
+   ]
+  },
+  "tu_khoa": [
+   "thở phào",
+   "nhẹ nhõm",
+   "hú hồn",
+   "qua rồi",
+   "may quá",
+   "buông lỏng",
+   "phù"
+  ]
+ },
+ "36": {
+  "ten": "Nháy mắt",
+  "cam_xuc": "Cái nhìn lườm dữ, nhếch mép đe doạ (ảnh không giống nháy mắt thân thiện).",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Một mắt nheo, một mắt nhỏ có con ngươi, nét nhọn.",
+   "may": "Mày nhọn, xéo xuống dữ.",
+   "mieng": "Miệng méo, nhăn, thấy một răng nanh nhỏ.",
+   "ky_hieu": "Vài vạch nhọn quanh mắt và má"
+  },
+  "nhip": "giữ yên 0,84 s",
+  "dung_khi": [
+   "Phản diện lườm đứa trẻ",
+   "Người lớn đe nhẹ không cho hỏi tiếp",
+   "Khoảnh khắc nhận ra có kẻ rình"
+  ],
+  "khong_dung_khi": [
+   "Nháy mắt vui tươi, dùng 48 hoặc 45",
+   "Giận rõ, dùng 14"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "46"
+   ],
+   "manh_hon": [
+    "14"
+   ],
+   "gan_nghia": [
+    "46",
+    "81",
+    "14"
+   ]
+  },
+  "tu_khoa": [
+   "lườm",
+   "đe doạ",
+   "nhếch mép",
+   "gắt",
+   "nanh",
+   "khó ưa",
+   "nháy mắt"
+  ]
+ },
+ "37": {
+  "ten": "Lạnh run",
+  "cam_xuc": "Lạnh run cầm cập, rét buốt.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm chữ > <, có vạch run nhỏ.",
+   "may": "Hai vạch ngắn trên mắt.",
+   "mieng": "Miệng răng cưa zigzag run.",
+   "ky_hieu": "Vạch run hai bên má, hơi thở trắng bên phải, vạch xanh nhạt"
+  },
+  "nhip": "lặp run liên tục 1,1 s",
+  "dung_khi": [
+   "Đứa trẻ ngoài trời đêm, thanh nhiệt độ tụt",
+   "Luật cấm vào nhà khi trời tối",
+   "Nhìn thấy điều đáng sợ đến lạnh người"
+  ],
+  "khong_dung_khi": [
+   "Gắng sức, dùng 38",
+   "Sợ hãi, dùng 10 hoặc 07"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "38"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "38",
+    "10",
+    "89"
+   ]
+  },
+  "tu_khoa": [
+   "lạnh",
+   "run",
+   "cầm cập",
+   "rét",
+   "đóng băng",
+   "rùng mình",
+   "hơi thở"
+  ]
+ },
+ "38": {
+  "ten": "Gắng sức",
+  "cam_xuc": "Cố hết sức, nghiến răng chịu đựng.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm chữ > <.",
+   "may": "Hai vạch dày hướng xuống.",
+   "mieng": "Nghiến răng, thấy hàng răng trắng.",
+   "ky_hieu": "Giọt mồ hôi trên trán, vạch nhỏ hai bên"
+  },
+  "nhip": "lặp rung 1,35 s",
+  "dung_khi": [
+   "Kéo cánh cửa nặng khi đồng hồ đếm ngược",
+   "Cố giữ bí mật không để lộ",
+   "Chống đỡ khi bị luật ép"
+  ],
+  "khong_dung_khi": [
+   "Giận nghiến răng, dùng 14",
+   "Lạnh run, dùng 37"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "33"
+   ],
+   "manh_hon": [
+    "14"
+   ],
+   "gan_nghia": [
+    "37",
+    "14",
+    "09"
+   ]
+  },
+  "tu_khoa": [
+   "gắng sức",
+   "cố lên",
+   "nghiến răng",
+   "gồng",
+   "chịu đựng",
+   "mồ hôi",
+   "kéo"
+  ]
+ },
+ "39": {
+  "ten": "Khó chịu",
+  "cam_xuc": "Bực bội, chán ghét kiểu hờ hững.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt hé nửa, mí trên nặng, con ngươi liếc ngang.",
+   "may": "Mày nhướn xéo, một bên cao.",
+   "mieng": "Vạch miệng nhếch xuống như mũi tên cong.",
+   "ky_hieu": ""
+  },
+  "nhip": "giữ yên 1,05 s",
+  "dung_khi": [
+   "Đứa trẻ nghe người lớn viện cớ",
+   "Chán với luật vô lý",
+   "Nhìn ai nói dối trơ trẽn"
+  ],
+  "khong_dung_khi": [
+   "Giận bùng nổ, dùng 14 hoặc 53",
+   "Đảo mắt, dùng 30"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "90"
+   ],
+   "manh_hon": [
+    "14"
+   ],
+   "gan_nghia": [
+    "30",
+    "19",
+    "90"
+   ]
+  },
+  "tu_khoa": [
+   "khó chịu",
+   "bực",
+   "chán",
+   "hờ hững",
+   "ngán",
+   "lườm",
+   "mệt"
+  ]
+ },
+ "40": {
+  "ten": "Sững sờ",
+  "cam_xuc": "Chết lặng vì sốc, mở to mắt.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn trắng to, con ngươi chấm nhỏ.",
+   "may": "Hai mày cong cao, tách xa mắt.",
+   "mieng": "Miệng rất nhỏ, hình bầu dục.",
+   "ky_hieu": "Vài nét nhỏ dưới mắt"
+  },
+  "nhip": "giữ yên 1,28 s",
+  "dung_khi": [
+   "Thấy con số trên đầu mẹ về 0",
+   "Nghe bí mật động trời",
+   "Cảnh twist vừa lộ"
+  ],
+  "khong_dung_khi": [
+   "Há hốc, dùng 11",
+   "Hét hoảng, dùng 12"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "22"
+   ],
+   "manh_hon": [
+    "11",
+    "88",
+    "07"
+   ],
+   "gan_nghia": [
+    "07",
+    "87",
+    "22"
+   ]
+  },
+  "tu_khoa": [
+   "sững sờ",
+   "đơ",
+   "sốc",
+   "chết lặng",
+   "trợn mắt",
+   "không tin",
+   "ngỡ ngàng"
+  ]
+ },
+ "41": {
+  "ten": "Cười toát mồ hôi",
+  "cam_xuc": "Cười lấy lệ khi lúng túng, lo lắng.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm cong cười.",
+   "may": "Hai vạch mày cong trên mắt.",
+   "mieng": "Miệng há to cười, có lưỡi hồng.",
+   "ky_hieu": "Giọt mồ hôi xanh trên trán, vạch nhỏ hai bên"
+  },
+  "nhip": "lặp rung nhẹ 1,45 s",
+  "dung_khi": [
+   "Trả lời giáo viên khi bị hỏi bí mật",
+   "Cười trừ khi suýt bị lộ",
+   "Mẹ giả vờ không có gì"
+  ],
+  "khong_dung_khi": [
+   "Cười thật vui, dùng 02 hoặc 04",
+   "Cười gượng nhe răng, dùng 20"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "20"
+   ],
+   "manh_hon": [
+    "09"
+   ],
+   "gan_nghia": [
+    "20",
+    "09",
+    "67"
+   ]
+  },
+  "tu_khoa": [
+   "cười trừ",
+   "gượng",
+   "mồ hôi",
+   "lúng túng",
+   "hề hề",
+   "lo lắng",
+   "cười xoà"
+  ]
+ },
+ "42": {
+  "ten": "Cười tủm tỉm má hồng",
+  "cam_xuc": "Cười hiền dịu, e thẹn hạnh phúc.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm cong cười.",
+   "may": "Hai vạch mày cong mảnh.",
+   "mieng": "Miệng cười cong rộng nhưng khép.",
+   "ky_hieu": "Hai vệt má hồng"
+  },
+  "nhip": "giữ yên 1,23 s, vào nhẹ",
+  "dung_khi": [
+   "Được mẹ khen",
+   "Hạnh phúc ở kết truyện",
+   "Nhận quà bất ngờ"
+  ],
+  "khong_dung_khi": [
+   "Cười lớn, dùng 02 hoặc 03",
+   "Thẹn đỏ mặt, dùng 08"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "08"
+   ],
+   "manh_hon": [
+    "02"
+   ],
+   "gan_nghia": [
+    "49",
+    "08",
+    "85"
+   ]
+  },
+  "tu_khoa": [
+   "tủm tỉm",
+   "má hồng",
+   "e thẹn",
+   "hạnh phúc",
+   "dịu",
+   "ấm áp",
+   "hiền"
+  ]
+ },
+ "43": {
+  "ten": "Mắt trái tim",
+  "cam_xuc": "Yêu thích mê mẩn.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt hình tim đỏ bóng.",
+   "may": "Hai vạch mày cong cao.",
+   "mieng": "Miệng há to cười, lưỡi hồng.",
+   "ky_hieu": "Tim đỏ thay mắt"
+  },
+  "nhip": "lặp nhấp nhô 1,54 s",
+  "dung_khi": [
+   "Thích món ăn hoặc đồ chơi",
+   "Nhân vật phụ phải lòng",
+   "Mê đồ vật quý của thị trấn"
+  ],
+  "khong_dung_khi": [
+   "Gửi hôn, dùng 45",
+   "Mắt sao ngưỡng mộ, dùng 58"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "42"
+   ],
+   "manh_hon": [
+    "45"
+   ],
+   "gan_nghia": [
+    "58",
+    "76",
+    "45"
+   ]
+  },
+  "tu_khoa": [
+   "yêu",
+   "trái tim",
+   "mê",
+   "thích",
+   "say mê",
+   "crush",
+   "ngất ngây"
+  ]
+ },
+ "44": {
+  "ten": "Chu môi hôn",
+  "cam_xuc": "Chu môi hôn hoặc làm nũng.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm cong.",
+   "may": "Hai vạch mày cong.",
+   "mieng": "Miệng nhỏ số 3 chu ra.",
+   "ky_hieu": "Ba vạch nhỏ hai bên miệng"
+  },
+  "nhip": "giữ yên 1,0 s",
+  "dung_khi": [
+   "Hôn mẹ trước khi đi",
+   "Làm nũng xin điều gì",
+   "Trò đùa thân mật"
+  ],
+  "khong_dung_khi": [
+   "Thì thầm, dùng 34",
+   "Có tim bay, dùng 45"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "42"
+   ],
+   "manh_hon": [
+    "45"
+   ],
+   "gan_nghia": [
+    "45",
+    "77"
+   ]
+  },
+  "tu_khoa": [
+   "hôn",
+   "chu môi",
+   "nũng",
+   "chụt",
+   "thương",
+   "mwah",
+   "dễ thương"
+  ]
+ },
+ "45": {
+  "ten": "Gửi nụ hôn",
+  "cam_xuc": "Gửi nụ hôn tình cảm, nháy mắt.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Một mắt nháy nhắm, một mắt mở nhìn nghiêng.",
+   "may": "Mày cong nhẹ.",
+   "mieng": "Miệng số 3 chu ra.",
+   "ky_hieu": "Trái tim đỏ bay ra bên phải, vạch gió"
+  },
+  "nhip": "giữ yên 1,2 s",
+  "dung_khi": [
+   "Chào tạm biệt mẹ",
+   "Gửi lời cảm ơn",
+   "Đùa với bạn thân"
+  ],
+  "khong_dung_khi": [
+   "Chỉ chu môi, dùng 44",
+   "Nháy mắt lè lưỡi, dùng 48"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "44"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "44",
+    "43",
+    "36"
+   ]
+  },
+  "tu_khoa": [
+   "gửi hôn",
+   "tim",
+   "nháy mắt",
+   "tạm biệt",
+   "thương",
+   "yêu",
+   "bay hôn"
+  ]
+ },
+ "46": {
+  "ten": "Cười nham hiểm",
+  "cam_xuc": "Cười gian xảo, có âm mưu.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt trợn lườm, mí trên dữ.",
+   "may": "Hai mày nhọn xéo dữ.",
+   "mieng": "Miệng nhe răng rộng, thấy hàng răng trắng.",
+   "ky_hieu": ""
+  },
+  "nhip": "giữ yên 1,24 s",
+  "dung_khi": [
+   "Kẻ phản diện lộ kế hoạch",
+   "Người lớn biết bí mật và thích thú",
+   "Twist, ai đó giăng bẫy"
+  ],
+  "khong_dung_khi": [
+   "Cười đắc ý hiền, dùng 18",
+   "Cười kính loé, dùng 91"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "18"
+   ],
+   "manh_hon": [
+    "91"
+   ],
+   "gan_nghia": [
+    "18",
+    "91",
+    "32"
+   ]
+  },
+  "tu_khoa": [
+   "nham hiểm",
+   "gian",
+   "âm mưu",
+   "cười ác",
+   "bẫy",
+   "hắc ám",
+   "ha ha"
+  ]
+ },
+ "47": {
+  "ten": "Lè lưỡi",
+  "cam_xuc": "Trêu chọc, nghịch ngợm.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt tròn trắng, con ngươi nhìn lệch.",
+   "may": "Hai vạch mày cong.",
+   "mieng": "Miệng cười rộng, lè lưỡi hồng.",
+   "ky_hieu": ""
+  },
+  "nhip": "giữ yên 1,0 s",
+  "dung_khi": [
+   "Đứa trẻ trêu bạn",
+   "Trốn lời mẹ",
+   "Làm trò khi không sợ luật"
+  ],
+  "khong_dung_khi": [
+   "Mặt nhí nhố, dùng 59",
+   "Nháy mắt lè lưỡi, dùng 48"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "48"
+   ],
+   "manh_hon": [
+    "59"
+   ],
+   "gan_nghia": [
+    "48",
+    "59"
+   ]
+  },
+  "tu_khoa": [
+   "lè lưỡi",
+   "trêu",
+   "nghịch",
+   "bleh",
+   "tinh nghịch",
+   "đùa",
+   "chọc"
+  ]
+ },
+ "48": {
+  "ten": "Nháy mắt lè lưỡi",
+  "cam_xuc": "Tinh nghịch, đùa dai.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Một mắt nháy nhắm, một mắt tròn trắng nhìn ngang.",
+   "may": "Mày cong, một bên.",
+   "mieng": "Miệng cười lè lưỡi hồng.",
+   "ky_hieu": "Vạch nhỏ cạnh mắt nháy"
+  },
+  "nhip": "giữ yên 1,0 s",
+  "dung_khi": [
+   "Trêu sau khi lừa được người lớn",
+   "Đùa với bạn",
+   "Khoe mánh nhỏ"
+  ],
+  "khong_dung_khi": [
+   "Chỉ lè lưỡi, dùng 47",
+   "Nháy gửi hôn, dùng 45"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "47"
+   ],
+   "manh_hon": [
+    "59"
+   ],
+   "gan_nghia": [
+    "47",
+    "59",
+    "45"
+   ]
+  },
+  "tu_khoa": [
+   "nháy mắt",
+   "lè lưỡi",
+   "đùa",
+   "tinh nghịch",
+   "lém",
+   "hí hí",
+   "ranh mãnh"
+  ]
+ },
+ "49": {
+  "ten": "Liếm môi",
+  "cam_xuc": "Thèm ăn, hài lòng.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm cong.",
+   "may": "Hai vạch mày cong.",
+   "mieng": "Miệng cười, lưỡi liếm khoé môi.",
+   "ky_hieu": "Hai vệt má hồng, vạch nhỏ cạnh miệng"
+  },
+  "nhip": "giữ yên 1,15 s",
+  "dung_khi": [
+   "Thấy bánh ngon",
+   "Nhìn món ăn thị trấn",
+   "Nếm thử đồ lạ"
+  ],
+  "khong_dung_khi": [
+   "Chảy nước miếng, dùng 50",
+   "Cười hiền, dùng 42"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "42"
+   ],
+   "manh_hon": [
+    "50"
+   ],
+   "gan_nghia": [
+    "50",
+    "42"
+   ]
+  },
+  "tu_khoa": [
+   "liếm môi",
+   "thèm",
+   "ngon",
+   "ăn",
+   "đói",
+   "nếm",
+   "yum"
+  ]
+ },
+ "50": {
+  "ten": "Chảy nước miếng",
+  "cam_xuc": "Thèm đến ngẩn ngơ, mơ màng.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt hé nửa, mí nặng.",
+   "may": "Hai vạch mày cong mảnh.",
+   "mieng": "Miệng há lệch, lưỡi hồng.",
+   "ky_hieu": "Giọt nước dãi xanh nhạt chảy xuống"
+  },
+  "nhip": "lặp nhẹ 1,9 s",
+  "dung_khi": [
+   "Mơ về bữa tiệc",
+   "Thèm món ngon",
+   "Ngẩn người nhìn đồ"
+  ],
+  "khong_dung_khi": [
+   "Liếm môi, dùng 49",
+   "Buồn ngủ, dùng 23"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "49"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "49",
+    "62"
+   ]
+  },
+  "tu_khoa": [
+   "nước miếng",
+   "thèm",
+   "ngẩn",
+   "chảy dãi",
+   "đói",
+   "mơ màng",
+   "ngon"
+  ]
+ },
+ "51": {
+  "ten": "Mắt hình tiền",
+  "cam_xuc": "Tham tiền hoặc phấn khích vì lợi.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt hình ký hiệu đô la xanh lá.",
+   "may": "Hai vạch mày cong.",
+   "mieng": "Miệng cười rộng, lưỡi có đô la.",
+   "ky_hieu": "Vạch nhỏ hai bên"
+  },
+  "nhip": "lặp nhấp nhô 1,46 s",
+  "dung_khi": [
+   "Thấy kho báu",
+   "Điểm thưởng tăng vọt",
+   "Kẻ lợi dụng luật"
+  ],
+  "khong_dung_khi": [
+   "Mắt sao, dùng 58",
+   "Mắt tim, dùng 43"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "58"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "58",
+    "76"
+   ]
+  },
+  "tu_khoa": [
+   "tiền",
+   "tham",
+   "đô la",
+   "giàu",
+   "điểm",
+   "vàng",
+   "thưởng"
+  ]
+ },
+ "52": {
+  "ten": "Phì hơi qua mũi",
+  "cam_xuc": "Giận hầm hầm, bực tức nén.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm gắt.",
+   "may": "Hai mày cong xuống dữ.",
+   "mieng": "Miệng cong úp xuống.",
+   "ky_hieu": "Hai đám khói trắng phì ra hai bên"
+  },
+  "nhip": "lặp phì khí 1,34 s",
+  "dung_khi": [
+   "Tức mà phải im",
+   "Bị cấm làm điều muốn",
+   "Ghen khi bạn có điều hơn"
+  ],
+  "khong_dung_khi": [
+   "Giận đỏ mặt, dùng 53",
+   "Nén giận, dùng 68"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "68"
+   ],
+   "manh_hon": [
+    "53"
+   ],
+   "gan_nghia": [
+    "68",
+    "14",
+    "53"
+   ]
+  },
+  "tu_khoa": [
+   "phì hơi",
+   "giận",
+   "hầm hầm",
+   "khói",
+   "tức",
+   "bực",
+   "hừ"
+  ]
+ },
+ "53": {
+  "ten": "Giận đỏ mặt",
+  "cam_xuc": "Giận bùng nổ, quát tháo.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt lườm dữ, má đỏ bừng.",
+   "may": "Hai mày nhọn xéo xuống.",
+   "mieng": "Miệng há nhăn, thấy răng và lưỡi hồng.",
+   "ky_hieu": "Dấu gân giận góc phải, má đỏ cam"
+  },
+  "nhip": "lặp run nhẹ 1,37 s",
+  "dung_khi": [
+   "Mẹ quát vì phá luật",
+   "Phản diện nổi điên",
+   "Cãi nhau gay gắt"
+  ],
+  "khong_dung_khi": [
+   "Nén giận, dùng 68",
+   "Quát, dùng 15"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "52"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "15",
+    "14",
+    "81"
+   ]
+  },
+  "tu_khoa": [
+   "giận",
+   "quát",
+   "đỏ mặt",
+   "nổi điên",
+   "tức",
+   "gân",
+   "hét"
+  ]
+ },
+ "54": {
+  "ten": "Đang ngủ",
+  "cam_xuc": "Ngủ say.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm cong úp.",
+   "may": "Không có.",
+   "mieng": "Miệng nhỏ hở, thấy lưỡi hồng.",
+   "ky_hieu": "Chữ zzz bay lên"
+  },
+  "nhip": "lặp thở chậm 2,8 s",
+  "dung_khi": [
+   "Đứa trẻ ngủ khi thanh năng lượng cạn",
+   "Cả thị trấn ngủ say",
+   "Cảnh đêm yên bình"
+  ],
+  "khong_dung_khi": [
+   "Ngủ có bong bóng, dùng 80",
+   "Buồn ngủ, dùng 23"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "23"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "80",
+    "23"
+   ]
+  },
+  "tu_khoa": [
+   "ngủ",
+   "zzz",
+   "ngáy",
+   "đêm",
+   "mơ",
+   "nghỉ",
+   "nằm"
+  ]
+ },
+ "55": {
+  "ten": "Choáng váng",
+  "cam_xuc": "Ngất xỉu, bị đánh ngã.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt hình chữ X.",
+   "may": "Không có.",
+   "mieng": "Miệng há lệch, đen.",
+   "ky_hieu": "Vạch rung hai bên"
+  },
+  "nhip": "lặp lắc nhẹ 1,46 s",
+  "dung_khi": [
+   "Bị trúng đòn",
+   "Hết máu chuẩn bị ngã",
+   "Sốc đến ngất"
+  ],
+  "khong_dung_khi": [
+   "Chóng mặt xoáy, dùng 56",
+   "Sốc hàm rớt, dùng 88"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "56"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "56",
+    "88",
+    "21"
+   ]
+  },
+  "tu_khoa": [
+   "choáng",
+   "ngất",
+   "X",
+   "bất tỉnh",
+   "ngã",
+   "đánh",
+   "hết máu"
+  ]
+ },
+ "56": {
+  "ten": "Chóng mặt mắt xoáy",
+  "cam_xuc": "Chóng mặt quay cuồng.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt hình xoáy ốc.",
+   "may": "Hai vạch mày cong.",
+   "mieng": "Miệng gợn sóng.",
+   "ky_hieu": "Vạch hai bên mắt"
+  },
+  "nhip": "lặp xoáy 1,68 s",
+  "dung_khi": [
+   "Quay vòng quá lâu",
+   "Say luật lạ",
+   "Bối rối quay cuồng"
+  ],
+  "khong_dung_khi": [
+   "Mắt X, dùng 55",
+   "Lơ mơ, dùng 62"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "62"
+   ],
+   "manh_hon": [
+    "55"
+   ],
+   "gan_nghia": [
+    "55",
+    "62"
+   ]
+  },
+  "tu_khoa": [
+   "chóng mặt",
+   "xoáy",
+   "quay",
+   "say",
+   "hoa mắt",
+   "lảo đảo",
+   "choáng"
+  ]
+ },
+ "57": {
+  "ten": "Buồn nôn",
+  "cam_xuc": "Buồn nôn, mệt ê ẩm.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt nhắm chữ > <.",
+   "may": "Hai vạch nhọn.",
+   "mieng": "Miệng phồng má như nín.",
+   "ky_hieu": "Hai quầng xanh lá trên má"
+  },
+  "nhip": "giữ yên 1,4 s",
+  "dung_khi": [
+   "Ăn đồ lạ",
+   "Say xe",
+   "Thấy cảnh kinh tởm"
+  ],
+  "khong_dung_khi": [
+   "Mặt xanh tái, dùng 89",
+   "Khó chịu, dùng 39"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "39"
+   ],
+   "manh_hon": [
+    "89"
+   ],
+   "gan_nghia": [
+    "89",
+    "21"
+   ]
+  },
+  "tu_khoa": [
+   "buồn nôn",
+   "ói",
+   "xanh má",
+   "ê ẩm",
+   "say",
+   "tởm",
+   "nín"
+  ]
+ },
+ "58": {
+  "ten": "Mắt ngôi sao",
+  "cam_xuc": "Phấn khích, ngưỡng mộ.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt hình sao vàng.",
+   "may": "Hai vạch mày cong.",
+   "mieng": "Miệng há to cười, lưỡi hồng.",
+   "ky_hieu": "Vạch tia hai bên"
+  },
+  "nhip": "lặp lấp lánh 1,54 s",
+  "dung_khi": [
+   "Thấy điều tuyệt vời",
+   "Mơ được quyền năng",
+   "Ngưỡng mộ người lớn"
+  ],
+  "khong_dung_khi": [
+   "Mắt lấp lánh, dùng 76",
+   "Mắt tim, dùng 43"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "76"
+   ],
+   "manh_hon": [
+    "04"
+   ],
+   "gan_nghia": [
+    "76",
+    "43",
+    "04"
+   ]
+  },
+  "tu_khoa": [
+   "sao",
+   "ngưỡng mộ",
+   "phấn khích",
+   "wow",
+   "tuyệt",
+   "mê",
+   "lấp lánh"
+  ]
+ },
+ "59": {
+  "ten": "Mặt nhí nhố",
+  "cam_xuc": "Hài hước, tếu táo.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt tròn, một to một nhỏ lệch hướng.",
+   "may": "Một mày cong.",
+   "mieng": "Miệng cười méo, lè lưỡi.",
+   "ky_hieu": ""
+  },
+  "nhip": "giữ yên 1,1 s",
+  "dung_khi": [
+   "Đứa trẻ làm trò",
+   "Phá bầu không khí căng",
+   "Cảnh hài"
+  ],
+  "khong_dung_khi": [
+   "Lè lưỡi thường, dùng 47",
+   "Nháy mắt lè lưỡi, dùng 48"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "47"
+   ],
+   "manh_hon": [],
+   "gan_nghia": [
+    "47",
+    "48"
+   ]
+  },
+  "tu_khoa": [
+   "nhí nhố",
+   "tếu",
+   "hài",
+   "làm trò",
+   "ngố",
+   "lêu lêu",
+   "điên"
+  ]
+ },
+ "60": {
+  "ten": "Thâm quầng",
+  "cam_xuc": "Mệt mỏi, thiếu ngủ nhiều ngày.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt hé nửa, quầng thâm xám dưới mắt.",
+   "may": "Hai mày xuống hơi buồn.",
+   "mieng": "Miệng mím ngang xuống.",
+   "ky_hieu": "Quầng thâm xám"
+  },
+  "nhip": "lặp nhẹ 2,2 s",
+  "dung_khi": [
+   "Kiệt sức vì thức đêm do luật",
+   "Mẹ làm việc mãi",
+   "Đứa trẻ canh chừng nhiều đêm"
+  ],
+  "khong_dung_khi": [
+   "Kiệt sức, dùng 21",
+   "Mệt mỏi, dùng 13"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "13"
+   ],
+   "manh_hon": [
+    "21"
+   ],
+   "gan_nghia": [
+    "13",
+    "21",
+    "23"
+   ]
+  },
+  "tu_khoa": [
+   "thâm quầng",
+   "mất ngủ",
+   "mệt",
+   "uể oải",
+   "thức đêm",
+   "kiệt",
+   "hốc hác"
+  ]
+ },
+ "61": {
+  "ten": "Nóng bức",
+  "cam_xuc": "Nóng chảy mỡ, kiệt sức vì nóng, thở hổn hển.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa nhắm, mí rũ, má ửng hồng sọc.",
+   "may": "Hai mày cong rũ xuống, mệt mỏi.",
+   "mieng": "Há to, lè lưỡi dài thè ra như chó thở.",
+   "ky_hieu": "Giọt mồ hôi xanh ở bốn góc mặt, má hồng."
+  },
+  "nhip": "Lặp: thở hổn hển, lưỡi và mồ hôi rung nhẹ.",
+  "dung_khi": [
+   "Ngày hè nóng 45 độ, thanh nhiệt độ trên đầu đỏ rực",
+   "Chạy ngoài nắng tìm bóng râm, thèm nước",
+   "Bà bật quạt mà vẫn nóng như lò"
+  ],
+  "khong_dung_khi": [
+   "Mệt vì làm việc nặng, không nóng: dùng 21 hoặc 13",
+   "Sợ toát mồ hôi: dùng 09 hoặc 89"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "13"
+   ],
+   "manh_hon": [
+    "21"
+   ],
+   "gan_nghia": [
+    "21",
+    "09"
+   ]
+  },
+  "tu_khoa": [
+   "nóng",
+   "oi",
+   "nực",
+   "lè lưỡi",
+   "mồ hôi",
+   "thở hổn hển",
+   "nắng",
+   "khát nước"
+  ]
+ },
+ "62": {
+  "ten": "Lơ mơ",
+  "cam_xuc": "Lơ mơ, choáng, đầu óc không còn tỉnh táo.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Một mắt nhắm nhăn, mắt kia tròn trợn lệch lên, có quầng má.",
+   "may": "Hai mày lệch nhau, một cao một thấp.",
+   "mieng": "Đường lượn sóng nhỏ, méo mó.",
+   "ky_hieu": "Má hồng nhạt."
+  },
+  "nhip": "Lặp: mắt trôi lơ lửng, đầu hơi lắc.",
+  "dung_khi": [
+   "Vừa thức dậy lúc 3 giờ sáng, nghe tiếng động lạ",
+   "Pin cơ thể xuống 5%, đầu quay quay",
+   "Bị mẹ gọi giữa giấc ngủ, chưa hiểu gì"
+  ],
+  "khong_dung_khi": [
+   "Chóng mặt xoay vòng: dùng 56",
+   "Buồn ngủ rõ: dùng 23"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "23"
+   ],
+   "manh_hon": [
+    "56",
+    "55"
+   ],
+   "gan_nghia": [
+    "23",
+    "55"
+   ]
+  },
+  "tu_khoa": [
+   "lơ mơ",
+   "ngái ngủ",
+   "choáng",
+   "mơ màng",
+   "đầu óc quay",
+   "ơ",
+   "không tỉnh",
+   "say"
+  ]
+ },
+ "63": {
+  "ten": "Giả vờ vô tội",
+  "cam_xuc": "Giả vờ ngây thơ, vô tội, che giấu việc gì đó.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai mắt trắng tròn to, con ngươi nhỏ liếc sang một bên, có chớp mắt.",
+   "may": "Mày cong nhẹ, cao đều.",
+   "mieng": "Miệng cười cong nhẹ, khép.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào nhanh rồi giữ, có chớp mắt.",
+  "dung_khi": [
+   "Bé bị mẹ hỏi 'ai lấy điện thoại?' mà đã biết thừa",
+   "Người lớn hỏi về con số lạ trên đầu, bé nói 'con không biết'",
+   "Che giấu bí mật của bà"
+  ],
+  "khong_dung_khi": [
+   "Bị bắt quả tang hoảng: dùng 66",
+   "Cười gượng căng thẳng: dùng 67"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "01"
+   ],
+   "manh_hon": [
+    "66",
+    "18"
+   ],
+   "gan_nghia": [
+    "66",
+    "19"
+   ]
+  },
+  "tu_khoa": [
+   "vô tội",
+   "giả vờ",
+   "ngây thơ",
+   "liếc",
+   "không biết",
+   "giấu",
+   "cười hiền",
+   "đâu có"
+  ]
+ },
+ "65": {
+  "ten": "Chợt hiểu ra",
+  "cam_xuc": "Chợt nhận ra, bừng sáng một ý nghĩ.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn to, con ngươi nhỏ nhìn thẳng.",
+   "may": "Mày nhướng cao, cong.",
+   "mieng": "Miệng há hình tam giác nhỏ, ngạc nhiên vui.",
+   "ky_hieu": "Ba vạch nhỏ bên má phải (tia sáng nhỏ)."
+  },
+  "nhip": "Vào rất nhanh rồi giữ (dưới 1 s).",
+  "dung_khi": [
+   "Bé chợt hiểu vì sao đồng hồ đếm ngược trên đầu mẹ giảm",
+   "Nhận ra kẽ hở của luật ở cuối truyện (twist)",
+   "À thì ra là vậy!"
+  ],
+  "khong_dung_khi": [
+   "Sốc mạnh: dùng 11 hoặc 87",
+   "Nghi ngờ chưa chắc: dùng 31"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "17"
+   ],
+   "manh_hon": [
+    "87"
+   ],
+   "gan_nghia": [
+    "27",
+    "26"
+   ]
+  },
+  "tu_khoa": [
+   "chợt hiểu",
+   "à thì ra",
+   "nhận ra",
+   "ra rồi",
+   "sáng ra",
+   "bừng tỉnh",
+   "hiểu ra",
+   "ý tưởng"
+  ]
+ },
+ "66": {
+  "ten": "Chột dạ bị bắt quả tang",
+  "cam_xuc": "Chột dạ, bị phát hiện nhưng cố giữ bình tĩnh.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt to trắng, con ngươi liếc sang một bên, mày hơi cau.",
+   "may": "Một mày hạ thấp, một mày nâng.",
+   "mieng": "Miệng cười méo, nhếch lệch.",
+   "ky_hieu": "Vài nét mi dưới."
+  },
+  "nhip": "Vào nhanh rồi giữ.",
+  "dung_khi": [
+   "Bé bị bắt gặp đang lén xem thanh máu của mẹ",
+   "Người lớn bị hỏi đúng bí mật",
+   "Bé nói dối bị chị phát hiện"
+  ],
+  "khong_dung_khi": [
+   "Giả vờ vô tội nhẹ: dùng 63",
+   "Rén toát mồ hôi: dùng 09"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "63"
+   ],
+   "manh_hon": [
+    "09",
+    "41"
+   ],
+   "gan_nghia": [
+    "09",
+    "41"
+   ]
+  },
+  "tu_khoa": [
+   "chột dạ",
+   "bắt quả tang",
+   "lúng túng",
+   "gượng",
+   "cười méo",
+   "liếc",
+   "lộ bí mật",
+   "toang"
+  ]
+ },
+ "67": {
+  "ten": "Nghiến răng cười xã giao",
+  "cam_xuc": "Cười gượng xã giao, trong lòng khó chịu.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn to trắng, con ngươi nhỏ nhìn thẳng.",
+   "may": "Mày hạ thấp, hơi cau, vài nét nhăn.",
+   "mieng": "Nhe hàm răng trắng ngang, cười toe căng.",
+   "ky_hieu": "Nét nhỏ bên mặt."
+  },
+  "nhip": "Vào nhanh rồi giữ, cứng.",
+  "dung_khi": [
+   "Bé cười với cô hàng xóm khi bị hỏi chuyện nhạy cảm",
+   "Người lớn cười gượng che bí mật",
+   "Đón khách mà thực ra đang sợ"
+  ],
+  "khong_dung_khi": [
+   "Cười thật vui: dùng 02",
+   "Nhịn giận: dùng 68"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "20"
+   ],
+   "manh_hon": [
+    "41"
+   ],
+   "gan_nghia": [
+    "20",
+    "68"
+   ]
+  },
+  "tu_khoa": [
+   "cười gượng",
+   "xã giao",
+   "nghiến răng",
+   "giả bộ",
+   "cười cứng",
+   "ngại",
+   "lịch sự",
+   "cố cười"
+  ]
+ },
+ "68": {
+  "ten": "Nén giận",
+  "cam_xuc": "Cố nén giận, lạnh lùng.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mắt nửa nhắm, mí trên phẳng, nhìn ngang.",
+   "may": "Mày thẳng gạch ngang, nét giận nhỏ ở giữa.",
+   "mieng": "Miệng đóng nhỏ, đường thẳng.",
+   "ky_hieu": "Vài nét giận nhỏ."
+  },
+  "nhip": "Lặp: run rất nhẹ.",
+  "dung_khi": [
+   "Mẹ im lặng khi bé phá luật",
+   "Bé nghe lời nói dối của bạn mà ráng bình tĩnh",
+   "Trước khi nổ giận"
+  ],
+  "khong_dung_khi": [
+   "Gân nổi rõ: dùng 92",
+   "Quát: dùng 15"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "01"
+   ],
+   "manh_hon": [
+    "92",
+    "14"
+   ],
+   "gan_nghia": [
+    "92"
+   ]
+  },
+  "tu_khoa": [
+   "nén giận",
+   "bực",
+   "lạnh",
+   "tức",
+   "kìm nén",
+   "cau có",
+   "im",
+   "hừ"
+  ]
+ },
+ "70": {
+  "ten": "Ghen tị",
+  "cam_xuc": "Ghen tị, nhìn ai đó lấy thứ mình muốn.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt trắng to, con ngươi liếc lệch sang bên.",
+   "may": "Mày cau, một mày thấp xuống.",
+   "mieng": "Miệng nhếch một bên, đường nghiêng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào chậm rồi giữ.",
+  "dung_khi": [
+   "Bé thấy bạn có thanh máu đầy hơn",
+   "Ghen với em bé được mẹ chăm",
+   "Thấy người khác nhận quà"
+  ],
+  "khong_dung_khi": [
+   "Nghi ngờ: dùng 16",
+   "Bĩu môi: dùng 19"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "19"
+   ],
+   "manh_hon": [
+    "14"
+   ],
+   "gan_nghia": [
+    "19",
+    "16"
+   ]
+  },
+  "tu_khoa": [
+   "ghen tị",
+   "ghen",
+   "thèm",
+   "liếc",
+   "bực",
+   "không công bằng",
+   "đố kỵ",
+   "hừ"
+  ]
+ },
+ "71": {
+  "ten": "Quyết tâm (nhìn thẳng)",
+  "cam_xuc": "Quyết tâm, nhìn thẳng, sẵn sàng làm.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt tròn trắng, con ngươi to nhìn thẳng.",
+   "may": "Mày cau xuống dốc chữ V mạnh.",
+   "mieng": "Miệng gạch ngang thẳng, khép chặt.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào nhanh rồi giữ, vững.",
+  "dung_khi": [
+   "Bé quyết định phá bí mật của người lớn",
+   "Đối mặt với con quái cuối truyện",
+   "Hứa sẽ cứu mẹ"
+  ],
+  "khong_dung_khi": [
+   "Giận dữ: dùng 14",
+   "Nhìn lạnh vô cảm: dùng 82"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "26"
+   ],
+   "manh_hon": [
+    "14"
+   ],
+   "gan_nghia": [
+    "14",
+    "82"
+   ]
+  },
+  "tu_khoa": [
+   "quyết tâm",
+   "quyết định",
+   "nhìn thẳng",
+   "dũng cảm",
+   "nghiêm túc",
+   "sẵn sàng",
+   "làm thôi",
+   "cương quyết"
+  ]
+ },
+ "72": {
+  "ten": "Áy náy, muốn xin lỗi",
+  "cam_xuc": "Áy náy, muốn xin lỗi, lo lắng.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt hạ thấp, con ngươi nhìn xuống, mí dưới nhăn, hơi chớp.",
+   "may": "Mày xếch xuống ở đuôi, vẻ buồn.",
+   "mieng": "Miệng nhỏ méo xệ.",
+   "ky_hieu": "Nét nhỏ bên mặt."
+  },
+  "nhip": "Vào chậm rồi giữ, có chớp mắt.",
+  "dung_khi": [
+   "Bé làm mẹ buồn vì nói ra bí mật",
+   "Xin lỗi bạn vì làm tụt thanh máu",
+   "Hối hận cuối truyện"
+  ],
+  "khong_dung_khi": [
+   "Buồn khóc: dùng 06",
+   "Giả vờ ngoan: dùng 63"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "06"
+   ],
+   "manh_hon": [
+    "06",
+    "05"
+   ],
+   "gan_nghia": [
+    "06",
+    "05"
+   ]
+  },
+  "tu_khoa": [
+   "xin lỗi",
+   "áy náy",
+   "hối lỗi",
+   "buồn",
+   "cúi đầu",
+   "lỗi của con",
+   "tội lỗi",
+   "nhỏ giọng"
+  ]
+ },
+ "73": {
+  "ten": "Mong chờ kết quả",
+  "cam_xuc": "Mong chờ, hồi hộp chờ kết quả.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt trắng to, con ngươi nhìn lên cao.",
+   "may": "Mày cong cao nhướng.",
+   "mieng": "Miệng há nhỏ vui, thấy lưỡi hồng.",
+   "ky_hieu": "Ba vạch nhỏ hai bên."
+  },
+  "nhip": "Lặp: mắt dao động nhẹ.",
+  "dung_khi": [
+   "Chờ xem thanh pin của bé có đạt 100% không",
+   "Mong chờ quà sinh nhật",
+   "Hồi hộp trước khi đếm ngược về 0"
+  ],
+  "khong_dung_khi": [
+   "Phấn khích mạnh: dùng 04",
+   "Nài nỉ: dùng 05"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "27"
+   ],
+   "manh_hon": [
+    "04"
+   ],
+   "gan_nghia": [
+    "04",
+    "58"
+   ]
+  },
+  "tu_khoa": [
+   "mong chờ",
+   "hồi hộp",
+   "hy vọng",
+   "chờ",
+   "nhìn lên",
+   "háo hức",
+   "xem sao",
+   "kỳ vọng"
+  ]
+ },
+ "75": {
+  "ten": "Trơn (vô cảm)",
+  "cam_xuc": "Vô cảm, mặt trơn không biểu cảm, chán.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí phẳng, con ngươi nhỏ nhìn thẳng.",
+   "may": "Mày thẳng gạch phẳng.",
+   "mieng": "Miệng chấm nhỏ ngắn.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào rất nhanh rồi giữ, có chớp mắt.",
+  "dung_khi": [
+   "Người lớn không phản ứng khi bé hỏi về luật lạ",
+   "Bé chán nghe giải thích dài",
+   "Đứng nhìn đám đông"
+  ],
+  "khong_dung_khi": [
+   "Chán ba chấm hài hước: dùng 90",
+   "Nhìn lạnh tức giận: dùng 82"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "01"
+   ],
+   "manh_hon": [
+    "90"
+   ],
+   "gan_nghia": [
+    "01",
+    "90"
+   ]
+  },
+  "tu_khoa": [
+   "vô cảm",
+   "trơn",
+   "chán",
+   "lạnh nhạt",
+   "mặc kệ",
+   "bình thường",
+   "nhìn trống",
+   "không cảm xúc"
+  ]
+ },
+ "76": {
+  "ten": "Mắt lấp lánh",
+  "cam_xuc": "Mắt sáng long lanh, ngưỡng mộ, xúc động vui.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt to bóng kiểu anime, có ánh phản chiếu trắng.",
+   "may": "Mày cong nhẹ, nhướng.",
+   "mieng": "Miệng há cười, thấy lưỡi hồng.",
+   "ky_hieu": "Hai ngôi sao bốn cánh vàng hai bên mắt."
+  },
+  "nhip": "Lặp: ánh sáng lấp lánh.",
+  "dung_khi": [
+   "Bé thấy món đồ chơi trong tủ kính",
+   "Ngưỡng mộ người hùng cứu thị trấn",
+   "Thấy phép màu"
+  ],
+  "khong_dung_khi": [
+   "Mắt ngôi sao kiểu mê: dùng 58",
+   "Nài nỉ: dùng 05"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "05"
+   ],
+   "manh_hon": [
+    "58"
+   ],
+   "gan_nghia": [
+    "58",
+    "04"
+   ]
+  },
+  "tu_khoa": [
+   "lấp lánh",
+   "long lanh",
+   "ngưỡng mộ",
+   "mê",
+   "wow",
+   "đẹp quá",
+   "xúc động",
+   "mắt sáng"
+  ]
+ },
+ "77": {
+  "ten": "Miệng mèo :3",
+  "cam_xuc": "Cười mèo đáng yêu, tinh nghịch, ngoan.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt là hai vòng cung cong lên như cười nhắm.",
+   "may": "Không có mày riêng, vòng cung thay mày.",
+   "mieng": "Miệng chữ w hình mèo (:3).",
+   "ky_hieu": "Má hồng vạch chéo."
+  },
+  "nhip": "Giữ ngắn, vào nhanh.",
+  "dung_khi": [
+   "Bé làm nũng với mẹ để được ăn kẹo",
+   "Nói đùa vô hại",
+   "Cảm ơn đáng yêu"
+  ],
+  "khong_dung_khi": [
+   "Cười to thích: dùng 03",
+   "Cười tủm: dùng 42"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "42"
+   ],
+   "manh_hon": [
+    "03"
+   ],
+   "gan_nghia": [
+    "42",
+    "02"
+   ]
+  },
+  "tu_khoa": [
+   "mèo",
+   "đáng yêu",
+   "nũng nịu",
+   "hì hì",
+   "cười",
+   "làm nũng",
+   "dễ thương",
+   "tinh nghịch"
+  ]
+ },
+ "78": {
+  "ten": "Khóc thác",
+  "cam_xuc": "Khóc thác, khóc ầm ĩ, nước mắt như thác.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt nhắm chặt hình > <, nước mắt xanh chảy thành dòng to.",
+   "may": "Mày nhăn xuống ở giữa trán.",
+   "mieng": "Miệng há to, thấy lưỡi hồng, răng trên.",
+   "ky_hieu": "Hai dòng nước mắt xanh to từ mắt xuống cằm."
+  },
+  "nhip": "Lặp: khóc theo nhịp, rung.",
+  "dung_khi": [
+   "Bé khóc khi mất thanh máu cuối",
+   "Chia tay mẹ ở cuối truyện",
+   "Khi bị bỏ lại"
+  ],
+  "khong_dung_khi": [
+   "Rưng rưng nhẹ: dùng 06",
+   "Khóc nén: dùng 79"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "79"
+   ],
+   "manh_hon": [
+    "06"
+   ],
+   "gan_nghia": [
+    "06",
+    "79"
+   ]
+  },
+  "tu_khoa": [
+   "khóc",
+   "gào khóc",
+   "oa oa",
+   "nước mắt",
+   "khóc to",
+   "hu hu",
+   "thác",
+   "đau"
+  ]
+ },
+ "79": {
+  "ten": "Mắt T_T",
+  "cam_xuc": "Nén khóc, buồn đến rơi nước mắt lặng lẽ.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt hình chữ T: gạch ngang rồi nước mắt nhỏ giọt xuống.",
+   "may": "Không có mày riêng, gạch ngang của mắt như mày.",
+   "mieng": "Miệng cong xệ xuống buồn.",
+   "ky_hieu": "Giọt nước mắt nhỏ dưới mỗi mắt."
+  },
+  "nhip": "Lặp: run rẩy nhẹ.",
+  "dung_khi": [
+   "Bé nghe mẹ nói bí mật đau lòng",
+   "Buồn lặng sau khi mất bạn",
+   "Cố không khóc trước người lớn"
+  ],
+  "khong_dung_khi": [
+   "Khóc to: dùng 78",
+   "Rưng rưng mắt long lanh: dùng 06"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "06"
+   ],
+   "manh_hon": [
+    "78"
+   ],
+   "gan_nghia": [
+    "06",
+    "72"
+   ]
+  },
+  "tu_khoa": [
+   "T_T",
+   "khóc thầm",
+   "nén khóc",
+   "buồn",
+   "rơi lệ",
+   "tủi thân",
+   "nước mắt",
+   "lặng"
+  ]
+ },
+ "80": {
+  "ten": "Ngủ có Bong bóng mũi hài hước",
+  "cam_xuc": "Ngủ ngon, bong bóng mũi phồng xẹp hài hước.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt là gạch ngang nhắm, mí phẳng.",
+   "may": "Không có mày.",
+   "mieng": "Miệng nhỏ chấm dưới bong bóng.",
+   "ky_hieu": "Bong bóng xanh trong ở mũi phồng lên xẹp xuống."
+  },
+  "nhip": "Lặp chậm: bong bóng thở phồng xẹp.",
+  "dung_khi": [
+   "Bé ngủ gật khi nghe giảng luật",
+   "Ngủ trên ghế sau khi chạy cả ngày",
+   "Cảnh hài giữa lúc nguy hiểm"
+  ],
+  "khong_dung_khi": [
+   "Ngủ nghiêm túc: dùng 54",
+   "Buồn ngủ lơ mơ: dùng 23"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "54"
+   ],
+   "manh_hon": [
+    "54"
+   ],
+   "gan_nghia": [
+    "54",
+    "23"
+   ]
+  },
+  "tu_khoa": [
+   "ngủ",
+   "bong bóng mũi",
+   "khò khò",
+   "hài",
+   "ngáy",
+   "zzz",
+   "ngủ gật",
+   "mơ"
+  ]
+ },
+ "81": {
+  "ten": "Răng nhọn quát",
+  "cam_xuc": "Quát bật ra, giận dữ la hét có răng nhọn.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt nhắm hình > <, nhăn mạnh.",
+   "may": "Gạch mày chéo mạnh xuống giữa.",
+   "mieng": "Miệng há to, răng nhọn trên dưới, lưỡi đỏ.",
+   "ky_hieu": "Ba vạch đỏ hai bên miệng, nét rung gần mắt."
+  },
+  "nhip": "Vào nhanh rồi giữ (dưới 1 s).",
+  "dung_khi": [
+   "Mẹ quát khi bé phá luật",
+   "Con quái gầm lên",
+   "Bé quát lại người lớn lần đầu"
+  ],
+  "khong_dung_khi": [
+   "Quát thường: dùng 15",
+   "Hét sợ: dùng 12 hoặc 83"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "15"
+   ],
+   "manh_hon": [
+    "14"
+   ],
+   "gan_nghia": [
+    "15",
+    "83"
+   ]
+  },
+  "tu_khoa": [
+   "quát",
+   "gầm",
+   "hét",
+   "tức",
+   "răng nhọn",
+   "la",
+   "giận",
+   "đừng"
+  ]
+ },
+ "82": {
+  "ten": "Mắt bóng tối",
+  "cam_xuc": "Ánh nhìn lạnh, bóng tối phủ mắt, đe doạ.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt trắng sắc nhọn nhìn xéo, vùng tối xám quanh mắt.",
+   "may": "Mày chéo mạnh xuống.",
+   "mieng": "Miệng gạch ngắn nhỏ.",
+   "ky_hieu": "Vầng bóng đen xám quanh mắt."
+  },
+  "nhip": "Vào chậm rồi giữ.",
+  "dung_khi": [
+   "Phản diện lộ mặt thật ở twist",
+   "Bé nhìn lạnh khi biết ai nói dối",
+   "Người lớn bí mật nhìn bé"
+  ],
+  "khong_dung_khi": [
+   "Nhìn trơn vô cảm: dùng 75",
+   "Cười gian: dùng 91"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "75"
+   ],
+   "manh_hon": [
+    "14"
+   ],
+   "gan_nghia": [
+    "91",
+    "46"
+   ]
+  },
+  "tu_khoa": [
+   "bóng tối",
+   "lạnh",
+   "đe doạ",
+   "u ám",
+   "nhìn chằm",
+   "sát khí",
+   "ác",
+   "quyết"
+  ]
+ },
+ "83": {
+  "ten": "Chibi la làng",
+  "cam_xuc": "Giận dỗi la làng kiểu chibi, ầm ĩ nhưng đáng yêu.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt nhắm hình > <.",
+   "may": "Không rõ mày, có nét rung bên mắt.",
+   "mieng": "Miệng há to hình thang, lưỡi hồng.",
+   "ky_hieu": "Biểu tượng gân giận đỏ ở góc trên phải."
+  },
+  "nhip": "Lặp: nảy lên nảy xuống.",
+  "dung_khi": [
+   "Bé la lên vì bị tụt pin",
+   "Giận dỗi khi bị lấy đồ chơi",
+   "Hét to nhưng hài hước"
+  ],
+  "khong_dung_khi": [
+   "Sợ hãi thật: dùng 10",
+   "Quát hung dữ: dùng 81"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "12"
+   ],
+   "manh_hon": [
+    "81"
+   ],
+   "gan_nghia": [
+    "12",
+    "15"
+   ]
+  },
+  "tu_khoa": [
+   "la làng",
+   "hét",
+   "giận dỗi",
+   "chibi",
+   "ầm ĩ",
+   "gân đỏ",
+   "ai da",
+   "hài"
+  ]
+ },
+ "84": {
+  "ten": "Đỏ mặt bốc hơi",
+  "cam_xuc": "Đỏ mặt bốc hơi vì ngượng nặng.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt nhắm hình > <.",
+   "may": "Không có mày riêng.",
+   "mieng": "Miệng lượn sóng run rẩy.",
+   "ky_hieu": "Má đỏ gắt sọc chéo, ba làn hơi xám bốc lên trên đầu, nét ngoặc hai bên miệng."
+  },
+  "nhip": "Lặp: run, hơi bốc.",
+  "dung_khi": [
+   "Bé bị trêu về người thương",
+   "Bị khen công khai bất ngờ",
+   "Bị lộ chuyện thầm kín"
+  ],
+  "khong_dung_khi": [
+   "Ngượng nhẹ: dùng 08",
+   "Co rúm xấu hổ: dùng 85"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "08"
+   ],
+   "manh_hon": [
+    "85"
+   ],
+   "gan_nghia": [
+    "08",
+    "85"
+   ]
+  },
+  "tu_khoa": [
+   "đỏ mặt",
+   "bốc hơi",
+   "ngượng",
+   "xấu hổ",
+   "e thẹn",
+   "nóng mặt",
+   "chết mất",
+   "mắc cỡ"
+  ]
+ },
+ "85": {
+  "ten": "Xấu hổ nhắm chặt",
+  "cam_xuc": "Xấu hổ, nhắm chặt mắt, co rúm.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nhắm chặt, nhiều nét mi nhăn.",
+   "may": "Nhiều gạch nhăn ở trán sát mắt.",
+   "mieng": "Miệng nhỏ cong xệ.",
+   "ky_hieu": "Má hồng nhạt sọc chéo, vài vạch nhỏ."
+  },
+  "nhip": "Vào nhanh rồi giữ.",
+  "dung_khi": [
+   "Bé làm sai trước cả lớp",
+   "Bị bắt gặp hát một mình",
+   "Nói nhầm chuyện bí mật"
+  ],
+  "khong_dung_khi": [
+   "Ngượng mạnh bốc hơi: dùng 84",
+   "Đỏ mặt nhẹ: dùng 08"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "08"
+   ],
+   "manh_hon": [
+    "84"
+   ],
+   "gan_nghia": [
+    "08",
+    "72"
+   ]
+  },
+  "tu_khoa": [
+   "xấu hổ",
+   "nhắm mắt",
+   "ngại",
+   "co rúm",
+   "mắc cỡ",
+   "ôi trời",
+   "che mặt",
+   "quê"
+  ]
+ },
+ "86": {
+  "ten": "Vạch dọc trán",
+  "cam_xuc": "Cạn lời, chán nản, không còn gì để nói.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai chấm đen nhỏ làm mắt.",
+   "may": "Không mày; có vạch dọc xám trên trán.",
+   "mieng": "Miệng gạch ngang ngắn.",
+   "ky_hieu": "Bốn vạch dọc xám trên trán, ba chấm ở góc phải."
+  },
+  "nhip": "Vào nhanh rồi giữ.",
+  "dung_khi": [
+   "Mẹ trả lời 'vì luật là vậy' nghe vô lý",
+   "Bé thấy người lớn làm chuyện ngớ ngẩn",
+   "Bất lực trước điều không giải thích được"
+  ],
+  "khong_dung_khi": [
+   "Chán ba chấm nhẹ: dùng 90",
+   "Vô cảm: dùng 75"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "90"
+   ],
+   "manh_hon": [
+    "89"
+   ],
+   "gan_nghia": [
+    "90",
+    "75"
+   ]
+  },
+  "tu_khoa": [
+   "cạn lời",
+   "bó tay",
+   "đen mặt",
+   "vạch dọc",
+   "chán",
+   "...",
+   "thua",
+   "trời ạ"
+  ]
+ },
+ "87": {
+  "ten": "Mắt trắng sốc",
+  "cam_xuc": "Sốc bật dấu chấm than, giật mình mạnh.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt trắng tròn to, không có con ngươi (trống).",
+   "may": "Không có mày.",
+   "mieng": "Chấm đen nhỏ làm miệng.",
+   "ky_hieu": "Dấu chấm than đỏ lớn ở góc trên phải."
+  },
+  "nhip": "Vào rất nhanh rồi giữ (dưới 1 s).",
+  "dung_khi": [
+   "Bé thấy con số trên đầu mẹ nhảy về 0",
+   "Phát hiện cửa hầm bí mật",
+   "Nghe tiếng bước chân sau lưng"
+  ],
+  "khong_dung_khi": [
+   "Há hốc ngạc nhiên: dùng 11",
+   "Hàm rớt: dùng 88"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "40"
+   ],
+   "manh_hon": [
+    "88"
+   ],
+   "gan_nghia": [
+    "07",
+    "40"
+   ]
+  },
+  "tu_khoa": [
+   "sốc",
+   "giật mình",
+   "trợn mắt",
+   "chấm than",
+   "ơ",
+   "bất ngờ",
+   "hoảng",
+   "cái gì"
+  ]
+ },
+ "88": {
+  "ten": "Sốc Hàm rớt",
+  "cam_xuc": "Sốc hàm rớt, há hốc miệng hết cỡ.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai chấm đen nhỏ làm mắt.",
+   "may": "Mày cong nhướng cao.",
+   "mieng": "Miệng há dọc to hình bầu dục đen.",
+   "ky_hieu": ""
+  },
+  "nhip": "Vào nhanh rồi giữ.",
+  "dung_khi": [
+   "Bé thấy ngôi nhà bay lên trời",
+   "Nghe tin động trời ở cuối truyện",
+   "Thấy kết quả không tin nổi"
+  ],
+  "khong_dung_khi": [
+   "Sốc có dấu chấm than: dùng 87",
+   "Ngạc nhiên nhẹ: dùng 11"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "11"
+   ],
+   "manh_hon": [
+    "87"
+   ],
+   "gan_nghia": [
+    "11",
+    "87"
+   ]
+  },
+  "tu_khoa": [
+   "hàm rớt",
+   "há hốc",
+   "sốc",
+   "trời ơi",
+   "không thể tin",
+   "wow",
+   "ngạc nhiên",
+   "ôi"
+  ]
+ },
+ "89": {
+  "ten": "Mặt xanh tái",
+  "cam_xuc": "Mặt xanh tái, sợ đến rùng mình.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Hai mắt trắng tròn, bóng xanh phủ quanh.",
+   "may": "Không có mày.",
+   "mieng": "Miệng zigzag run rẩy.",
+   "ky_hieu": "Vạch xanh dọc trên trán, giọt mồ hôi xanh bên phải, nét rung hai bên."
+  },
+  "nhip": "Lặp: rùng mình, run.",
+  "dung_khi": [
+   "Bé nghe tiếng gõ cửa lúc đêm",
+   "Thấy thanh máu sắp hết",
+   "Phát hiện mình bị theo dõi"
+  ],
+  "khong_dung_khi": [
+   "Toát mồ hôi nhẹ: dùng 09",
+   "Hoảng sợ hét: dùng 10"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "09"
+   ],
+   "manh_hon": [
+    "10"
+   ],
+   "gan_nghia": [
+    "07",
+    "37"
+   ]
+  },
+  "tu_khoa": [
+   "tái",
+   "sợ",
+   "rùng mình",
+   "xanh mặt",
+   "run",
+   "lạnh gáy",
+   "khiếp",
+   "hoảng"
+  ]
+ },
+ "90": {
+  "ten": "Mắt -_-",
+  "cam_xuc": "Im lặng ba chấm, chán, cạn lời nhẹ.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Hai gạch ngang làm mắt nhắm.",
+   "may": "Không có mày.",
+   "mieng": "Gạch ngang ngắn phía dưới.",
+   "ky_hieu": "Ba chấm ở góc trên phải."
+  },
+  "nhip": "Vào nhanh rồi giữ.",
+  "dung_khi": [
+   "Mẹ im lặng sau câu hỏi khó",
+   "Bé chờ người lớn nói tiếp, không thấy gì",
+   "Khoảng lặng hài"
+  ],
+  "khong_dung_khi": [
+   "Cạn lời có vạch dọc: dùng 86",
+   "Vô cảm mắt mở: dùng 75"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "75"
+   ],
+   "manh_hon": [
+    "86"
+   ],
+   "gan_nghia": [
+    "75",
+    "01"
+   ]
+  },
+  "tu_khoa": [
+   "-_-",
+   "im lặng",
+   "chán",
+   "ba chấm",
+   "cạn lời",
+   "lặng",
+   "hờ",
+   "thôi"
+  ]
+ },
+ "91": {
+  "ten": "Kính loé cười gian xảo",
+  "cam_xuc": "Cười gian xảo, kính loé sáng, mưu mô.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt ẩn sau cặp kính, thấy sọc phản quang xanh.",
+   "may": "Mày chéo cau xuống, dữ.",
+   "mieng": "Miệng cười nhếch nghiêng một bên.",
+   "ky_hieu": "Ngôi sao loé sáng ở góc kính phải."
+  },
+  "nhip": "Vào nhanh rồi giữ.",
+  "dung_khi": [
+   "Phản diện hoặc người lớn vạch kế hoạch ở twist",
+   "Bé nghĩ ra cách lách luật",
+   "Kẻ thông minh đã tính trước"
+  ],
+  "khong_dung_khi": [
+   "Cười đắc ý: dùng 18",
+   "Cười nham hiểm không kính: dùng 46"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "46"
+   ],
+   "manh_hon": [
+    "46"
+   ],
+   "gan_nghia": [
+    "18",
+    "46"
+   ]
+  },
+  "tu_khoa": [
+   "kính",
+   "gian xảo",
+   "mưu",
+   "nham hiểm",
+   "loé",
+   "cười gian",
+   "kế hoạch",
+   "đắc ý"
+  ]
+ },
+ "92": {
+  "ten": "Gân bực kìm nén",
+  "cam_xuc": "Gân bực nổi lên, kìm nén giận sắp nổ.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt trắng nhìn xéo, con ngươi nhỏ, nhìn trừng.",
+   "may": "Mày chéo cau mạnh xuống.",
+   "mieng": "Nghiến răng, thấy hàm răng ngang.",
+   "ky_hieu": "Biểu tượng gân giận đỏ ở góc trên trái."
+  },
+  "nhip": "Lặp: gân nảy theo nhịp.",
+  "dung_khi": [
+   "Mẹ cố nén giận khi bé lại phá luật",
+   "Người lớn bị chọc đến giới hạn",
+   "Trước khi quát"
+  ],
+  "khong_dung_khi": [
+   "Nén giận nhẹ: dùng 68",
+   "Quát thật: dùng 15"
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "68"
+   ],
+   "manh_hon": [
+    "15"
+   ],
+   "gan_nghia": [
+    "68",
+    "14"
+   ]
+  },
+  "tu_khoa": [
+   "gân",
+   "bực",
+   "nghiến răng",
+   "kìm nén",
+   "tức",
+   "sắp nổ",
+   "giận",
+   "hừ"
+  ]
+ },
+ "93": {
+  "ten": "Tử tế giả tạo",
+  "cam_xuc": "Vẻ hiền lành, đáng thương để lấy lòng người khác; bên dưới là toan tính, không thật lòng.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt tròn to, tròng trắng rộng, con ngươi nhỏ ở giữa nhìn thẳng; có một nháy mắt ở cuối clip.",
+   "may": "Hai mày cong, đầu mày phía trong nâng lên như lo lắng, hiền; hạ nhẹ rồi giữ.",
+   "mieng": "Từ một vạch mỏng phẳng thành nụ cười cong hiền, khép môi, không lộ răng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: miệng chỉ là vạch mỏng, mày hơi nhấc. Sau ~0,4 giây miệng nở thành nụ cười cong, mày hạ nhẹ. Quanh giây 1,0 chớp mắt một lần. Hết 1,35 giây giữ dáng cười hiền, mày lo lắng.",
+  "dung_khi": [
+   "Bác hàng xóm tốt bụng mời đứa trẻ vào nhà ăn bánh, nhưng thật ra muốn nhốt em lại vì luật.",
+   "Người trông coi cười hiền nói 'cháu cứ yên tâm, thanh máu của cháu không sao đâu' trong khi đang giấu sự thật.",
+   "Kẻ lợi dụng luật giả vờ giúp bé qua đêm để lấy điểm của bé."
+  ],
+  "khong_dung_khi": [
+   "Cần cười gian lộ ý đồ rõ: dùng 46 hoặc 91.",
+   "Cần giả ngây thơ lúc bị hỏi vặn (nét mặt trơn, ít cười): dùng 63."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "63",
+    "02"
+   ],
+   "manh_hon": [
+    "46",
+    "94"
+   ],
+   "gan_nghia": [
+    "63",
+    "20",
+    "67"
+   ]
+  },
+  "tu_khoa": [
+   "tử tế giả",
+   "giả hiền",
+   "giả tạo",
+   "cười hiền",
+   "lấy lòng",
+   "lừa",
+   "che giấu ý đồ",
+   "đạo đức giả"
+  ]
+ },
+ "94": {
+  "ten": "Nhìn ra sơ hở",
+  "cam_xuc": "Chợt thấy kẽ hở của người khác hoặc của luật và thầm tính cách lợi dụng; bình tĩnh, hơi đắc ý.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mắt hơi nheo, con ngươi liếc hẳn sang bên phải; sau đó mở rộng ra một chút rồi giữ liếc ngang.",
+   "may": "Mày trái thấp, phẳng; mày phải nhướn cao, cong như mái vòm, hạ nhẹ rồi giữ cao.",
+   "mieng": "Vạch mỏng hơi xiên, rồi nhếch lên ở góc phải thành nụ cười nửa miệng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: mắt nheo, liếc ngang, mày phải nhướn rất cao, miệng vạch mỏng xiên. Khoảng 0,3 giây mắt mở lớn hơn, mày phải hạ xuống một chút. Đến ~0,65 giây miệng nhếch thành cười nửa miệng. Hết 1,0 giây giữ dáng đó.",
+  "dung_khi": [
+   "Kẻ cầm thanh đếm ngược nhìn thấy đứa trẻ lỡ để lộ thanh máu của mình, liền tính kế.",
+   "Người lớn phát hiện bé quên một điều luật nhỏ và nghĩ cách lợi dụng.",
+   "Phản diện liếc thấy cửa hầm hở khoá, chuẩn bị hành động."
+  ],
+  "khong_dung_khi": [
+   "Đã chắc thắng và cười lộ răng: dùng 96 (thấy đối thủ mắc bẫy).",
+   "Là bé nghi ngờ người lớn (không có ý xấu): dùng 16 hoặc 24."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "24",
+    "16"
+   ],
+   "manh_hon": [
+    "96",
+    "46"
+   ],
+   "gan_nghia": [
+    "24",
+    "32",
+    "18"
+   ]
+  },
+  "tu_khoa": [
+   "sơ hở",
+   "kẽ hở",
+   "liếc",
+   "nhận ra",
+   "tính kế",
+   "nhướn mày",
+   "cười nửa miệng",
+   "lợi dụng"
+  ]
+ },
+ "95": {
+  "ten": "Ra hiệu kín",
+  "cam_xuc": "Ngầm ra hiệu cho đồng bọn bằng ánh mắt, mặt vẫn lạnh để người ngoài không biết.",
+  "muc_do": 1,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí trên nặng; con ngươi liếc sang trái rồi cả hai mắt giữ hướng liếc ngang.",
+   "may": "Mày trái thấp, dày, phẳng; mày phải nhướn cao, cong; nhướn rồi hạ nhanh một nhịp rồi giữ.",
+   "mieng": "Một vạch ngắn, thẳng, kín, không đổi.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: mắt nửa khép, mày phải cao. Trong ~0,3 giây con ngươi đảo ngang và mày phải giật xuống rồi nhướn lại. Chạy khoảng 0,95 giây, từ đó mặt gần như không đổi. Miệng không động từ đầu đến cuối.",
+  "dung_khi": [
+   "Người lớn liếc đồng bọn để báo 'đừng nói gì trước mặt đứa trẻ'.",
+   "Hai kẻ trong chợ đen ra hiệu chốt giá điểm khi có người lạ đi qua.",
+   "Cô giáo liếc người gác cổng: 'đưa em này đi, đừng để em nghe luật'."
+  ],
+  "khong_dung_khi": [
+   "Cần ra hiệu bằng cách thì thầm (mắt đảo quanh, có miệng nói): dùng 34.",
+   "Cần lườm đe doạ có lực: dùng 36 hoặc 82."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "75",
+    "90"
+   ],
+   "manh_hon": [
+    "34",
+    "82"
+   ],
+   "gan_nghia": [
+    "34",
+    "66",
+    "82"
+   ]
+  },
+  "tu_khoa": [
+   "ra hiệu",
+   "liếc mắt",
+   "ngầm",
+   "đồng bọn",
+   "mật hiệu",
+   "bí mật",
+   "im lặng",
+   "mày nhướn"
+  ]
+ },
+ "96": {
+  "ten": "Thấy đối thủ mắc bẫy",
+  "cam_xuc": "Hả hê, chắc thắng khi kẻ kia sập bẫy; vẫn giữ vẻ lười nhác, thong thả.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí trên nặng, con ngươi to nhìn thẳng; mắt mở rộng nhẹ ở đầu rồi nheo lại.",
+   "may": "Mày mảnh, cong, đặt cao; hạ thấp nhẹ rồi trở lại, ít thay đổi.",
+   "mieng": "Từ nụ cười nhếch nhỏ một bên (lộ vài răng) thành nụ cười rộng lệch, lộ hàng răng, khoé phải kéo cao.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: nụ cười nhỏ lệch, mắt hơi mở. Trong ~0,5 giây miệng giãn thành nụ cười rộng, mắt nheo lại. Sau ~0,8 giây miệng chùng nhẹ rồi nảy lên. Hết 1,45 giây giữ nụ cười rộng lộ răng.",
+  "dung_khi": [
+   "Phản diện thấy đứa trẻ bước vào vùng cấm làm thanh máu tụt, hả hê.",
+   "Người lớn lừa được bé ký vào 'khế ước thanh máu' rồi cười mãn nguyện.",
+   "Kẻ lợi dụng luật nhìn đối thủ trượt vào lỗ hổng mình đào sẵn."
+  ],
+  "khong_dung_khi": [
+   "Cần cười gian rất nặng, mưu mô lộ rõ: dùng 46 hoặc 91.",
+   "Chỉ cần hả hê nhẹ, kín miệng: dùng 18."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "18",
+    "94"
+   ],
+   "manh_hon": [
+    "46",
+    "91"
+   ],
+   "gan_nghia": [
+    "18",
+    "46",
+    "98"
+   ]
+  },
+  "tu_khoa": [
+   "mắc bẫy",
+   "hả hê",
+   "đắc thắng",
+   "cười lộ răng",
+   "nham hiểm",
+   "thắng",
+   "cười nhếch",
+   "bẫy"
+  ]
+ },
+ "97": {
+  "ten": "Khinh ra mặt",
+  "cam_xuc": "Coi thường, chê người trước mặt; kẻ trên cơ, lười che giấu.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, nhìn xuống dưới; mi trên phẳng, hơi nặng; con ngươi dưới thấp.",
+   "may": "Mày trái thấp, dày, nghiêng; mày phải nhướn cao cong. Hai mày đổi nhịp: nhướn rồi hạ nhẹ rồi giữ.",
+   "mieng": "Miệng rất nhỏ, méo, một bên khoé nhếch lên, lộ chút răng như cười khẩy; không mở lớn.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: miệng chỉ là nét nhỏ xíu, mắt nhìn xuống, mày phải cao. Khoảng 0,35 giây mắt hạ thấp, mày phải rơi xuống, miệng xiên thành cái cười khẩy lộ răng. Hết 1,0 giây giữ nguyên.",
+  "dung_khi": [
+   "Phản diện nhìn xuống đứa trẻ có thanh máu thấp: 'đồ yếu'.",
+   "Người lớn khinh bé không biết luật, nhếch mép không buồn trả lời.",
+   "Kẻ giàu điểm trong thị trấn nhìn hạng thấp bằng ánh mắt coi thường."
+  ],
+  "khong_dung_khi": [
+   "Bé chê nhẹ, chán, không ác ý: dùng 19 (bĩu môi nghi ngờ) hoặc 01.",
+   "Cần lườm đe doạ chứ không khinh: dùng 36 hoặc 82."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "19",
+    "01"
+   ],
+   "manh_hon": [
+    "36",
+    "82"
+   ],
+   "gan_nghia": [
+    "19",
+    "27",
+    "36"
+   ]
+  },
+  "tu_khoa": [
+   "khinh",
+   "coi thường",
+   "cười khẩy",
+   "nhếch mép",
+   "nhìn xuống",
+   "kẻ trên",
+   "chê",
+   "kiêu"
+  ]
+ },
+ "98": {
+  "ten": "Cười để dọa",
+  "cam_xuc": "Nụ cười rộng nhưng mày hạ thấp, mắt lạnh: cười để làm người kia sợ, không phải vui.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, con ngươi nhỏ ở giữa, lườm; mở rộng một chút rồi nheo lại.",
+   "may": "Mày dày, hạ thấp, dốc xuống về giữa như giận; giữ như vậy.",
+   "mieng": "Vạch mỏng thành nụ cười cong rất rộng, khép môi, hai khoé kéo cao gần ra rìa mặt.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: mày nhíu thấp, mắt lườm, miệng chỉ là đường cong mỏng. Trong khoảng 1,0 giây nụ cười nở rộng dần, nét miệng dày lên. Hết 1,65 giây giữ nụ cười rộng với mày hạ, mắt nheo.",
+  "dung_khi": [
+   "Người điều hành thị trấn cười thật tươi nói 'luật là luật' để dọa không ai dám hỏi.",
+   "Phản diện đứng chắn cửa, cười nhìn đứa trẻ khi thanh máu bé sắp hết.",
+   "Người lớn cười rộng khi bé hỏi về bí mật, ý là 'đừng hỏi nữa'."
+  ],
+  "khong_dung_khi": [
+   "Cười gian có lộ kế hoạch (mày không dốc giận): dùng 46.",
+   "Cần đe doạ không cười, chỉ lườm: dùng 36 hoặc 82."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "93",
+    "67"
+   ],
+   "manh_hon": [
+    "46",
+    "91"
+   ],
+   "gan_nghia": [
+    "46",
+    "36",
+    "20"
+   ]
+  },
+  "tu_khoa": [
+   "cười dọa",
+   "cười đe doạ",
+   "mày hạ",
+   "cười lạnh",
+   "dọa nạt",
+   "ép",
+   "uy hiếp",
+   "nụ cười rộng"
+  ]
+ },
+ "99": {
+  "ten": "Lạnh mặt khi ra lệnh",
+  "cam_xuc": "Lạnh lùng, không cảm xúc, ra lệnh gọn; quyền lực, không cho cãi.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí trên phẳng, con ngươi ở giữa hơi lên; mắt hơi mở rồi thu lại, rất ít thay đổi.",
+   "may": "Mày dày, phẳng, nằm thấp; chỉ nhích rất nhẹ lên xuống.",
+   "mieng": "Một nét mỏng, rồi thành hình oval nhỏ hé mở, mở rồi khép vài lần như đang nói rồi dừng ở oval nhỏ.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: miệng gần như một nét mỏng. Khoảng 0,2 đến 0,3 giây miệng mở oval, rồi khép, mở, khép (nói vài tiếng ngắn) đến ~1,0 giây. Hết 1,16 giây giữ oval nhỏ hé. Mày và mắt hầu như đứng yên.",
+  "dung_khi": [
+   "Người điều hành nói 'Đứng lại. Giao điểm ra đây' bằng giọng đều đều.",
+   "Mẹ nuôi giả hay người gác cổng ra lệnh 'vào nhà trước giờ đếm ngược' mặt không đổi.",
+   "Phản diện ra lệnh cho đàn em mà không cần nâng giọng."
+  ],
+  "khong_dung_khi": [
+   "Quát lớn, giận dữ: dùng 15 hoặc 81.",
+   "Mặt lạnh nhưng không nói, chỉ nhìn: dùng 75 hoặc 82."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "75",
+    "68"
+   ],
+   "manh_hon": [
+    "15",
+    "82"
+   ],
+   "gan_nghia": [
+    "68",
+    "82",
+    "75"
+   ]
+  },
+  "tu_khoa": [
+   "ra lệnh",
+   "lạnh lùng",
+   "mặt lạnh",
+   "quyền lực",
+   "nói đều",
+   "ép buộc",
+   "uy",
+   "không cảm xúc"
+  ]
+ },
+ "100": {
+  "ten": "Nụ cười tắt ngấm",
+  "cam_xuc": "Đang cười đắc ý thì bất chợt khựng lại, cười tắt hẳn khi thấy điều không ngờ; sững lặng, hơi bàng hoàng.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Đầu clip mắt dẹt, nheo cười, con ngươi nhỏ; sau đó mở tròn to, con ngươi nhỏ nhìn thẳng.",
+   "may": "Mày cong nhẹ, nâng cao rồi hạ về vị trí thường.",
+   "mieng": "Nụ cười cong nhỏ nhanh chóng xẹp thành một vạch phẳng ngang.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: mắt dẹt, cười nhỏ, mày cao. Giữ khoảng 0,3 giây. Từ ~0,35 đến 0,5 giây nụ cười xẹp, mắt tròn mở to, mày hạ xuống. Hết 1,1 giây giữ mặt phẳng, mắt tròn.",
+  "dung_khi": [
+   "Phản diện đang cười chắc thắng, rồi thấy thanh đếm ngược của chính mình về 0.",
+   "Kẻ lợi dụng luật thấy đứa trẻ tìm ra kẽ hở ngược lại mình.",
+   "Người lớn đang cười giấu bí mật thì nghe bé nói đúng tên điều bị giấu."
+  ],
+  "khong_dung_khi": [
+   "Hoảng sợ rõ, run: dùng 101 hoặc 10.",
+   "Sốc mạnh, trợn mắt: dùng 40 hoặc 87."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "22",
+    "33"
+   ],
+   "manh_hon": [
+    "40",
+    "87"
+   ],
+   "gan_nghia": [
+    "40",
+    "101",
+    "75"
+   ]
+  },
+  "tu_khoa": [
+   "tắt nụ cười",
+   "khựng lại",
+   "đứng hình",
+   "bất ngờ",
+   "sững",
+   "hết cười",
+   "bị lộ",
+   "chột dạ"
+  ]
+ },
+ "101": {
+  "ten": "Hoảng nhưng cố giữ uy",
+  "cam_xuc": "Trong bụng hoảng loạn, bên ngoài cố giữ vẻ cứng; nghiến răng, mắt đảo, toát mồ hôi.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt không đều: mắt trái to, mắt phải nhỏ; hai con ngươi nhỏ đảo ngang qua lại, rồi nhìn sang phải.",
+   "may": "Mày cong nhíu lo lắng, đầu mày trong nhướn; rung lên xuống nhẹ trong khoảng nửa giây rồi giữ.",
+   "mieng": "Nghiến răng, miệng ngang mở hé lộ cả hàng răng, mép hơi méo; rung nhẹ.",
+   "ky_hieu": "Vài vạch nhỏ mồ hôi/giật mình ở gần mày phải, loé lên ở khoảng 0,35 đến 0,7 giây rồi tắt."
+  },
+  "nhip": "Khung đầu: mắt đảo, miệng nghiến răng, mày nhíu. Khoảng 0,15 đến 0,6 giây mắt đảo trái phải, mày rung, miệng co giãn nhẹ. Quanh giây 0,7 hiện vạch mồ hôi gần mày phải. Hết 1,55 giây giữ mặt nghiến răng, mắt liếc sang phải.",
+  "dung_khi": [
+   "Phản diện bị đứa trẻ vạch trần trước đám đông nhưng vẫn gượng 'ta không sợ'.",
+   "Người lớn giấu bí mật bị hỏi đúng chỗ, mắt đảo nhưng cố giữ vẻ uy nghiêm.",
+   "Kẻ cầm thanh đếm ngược thấy thanh của mình tụt mà không muốn để ai thấy."
+  ],
+  "khong_dung_khi": [
+   "Sợ thật, không giấu: dùng 10 hoặc 07.",
+   "Cười gượng xã giao, ít hoảng: dùng 20, 41 hoặc 67."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "66",
+    "20"
+   ],
+   "manh_hon": [
+    "09",
+    "10"
+   ],
+   "gan_nghia": [
+    "66",
+    "09",
+    "41"
+   ]
+  },
+  "tu_khoa": [
+   "hoảng",
+   "cố giữ uy",
+   "nghiến răng",
+   "toát mồ hôi",
+   "bị vạch trần",
+   "đảo mắt",
+   "mạnh miệng",
+   "chột dạ"
+  ]
+ },
+ "102": {
+  "ten": "Hù bật mặt",
+  "cam_xuc": "Bị hù bất ngờ: giật bắn người, trợn mắt há miệng rồi đứng sững.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Khung đầu hai mắt dẹt nhỏ như hai khe; bật mở thành hai mắt tròn rất to, tròng trắng rộng, con ngươi nhỏ ở giữa nhìn thẳng.",
+   "may": "Mày gai nhọn như tia chớp (răng cưa), đầu clip hạ thấp; bật lên cao rồi giữ.",
+   "mieng": "Từ một vạch mỏng kín thành miệng há to hết cỡ, lộ hàng răng trên và lưỡi hồng, giữ nguyên.",
+   "ky_hieu": "Hai vạch nhỏ như tia giật mình ở ngoài mỗi mắt, loé lên khoảng 0,25 đến 0,5 giây rồi tắt (bản trẻ em còn vài nét nhỏ ở khung cuối)."
+  },
+  "nhip": "Khung đầu: mắt hai khe, miệng vạch mỏng, mày gai thấp. Giữ khoảng 0,15 giây. Tại ~0,25 giây mọi thứ bật cùng lúc: mắt tròn to, miệng há, tia giật mình hiện. Đến ~0,65 giây tia tắt. Hết 1,1 giây giữ mắt trợn, miệng há.",
+  "dung_khi": [
+   "Đứa trẻ mở tủ, bất ngờ có người bật ra hù, em giật bắn mình.",
+   "Đang đi trong hầm tối thì thanh đếm ngược kêu 'bíp' ngay sau lưng.",
+   "Cả nhóm bạn bị người lớn hù sau cánh cửa khi đang lén xem luật."
+  ],
+  "khong_dung_khi": [
+   "Sốc bàng hoàng, mắt trợn nhưng không giật bật (mày cong thường): dùng 11 hoặc 40.",
+   "Hoảng sợ kéo dài, run, đổ mồ hôi: dùng 07 hoặc 10."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "11",
+    "22"
+   ],
+   "manh_hon": [
+    "07",
+    "12"
+   ],
+   "gan_nghia": [
+    "87",
+    "11",
+    "12"
+   ]
+  },
+  "tu_khoa": [
+   "hù",
+   "giật mình",
+   "bật mặt",
+   "hết hồn",
+   "trợn mắt",
+   "há miệng",
+   "bất ngờ",
+   "mày gai"
+  ]
+ },
+ "104": {
+  "ten": "Gằn lời cảnh cáo",
+  "cam_xuc": "Giận nén, nói qua kẽ răng để cảnh cáo; đe doạ lạnh, chưa bùng nổ.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí trên chúc xuống như nhíu; con ngươi nhỏ nhìn thẳng, hơi lệch sang bên khi nói.",
+   "may": "Mày dày, dốc xuống mạnh về phía giữa mặt như chữ V; giữ gần nguyên suốt, nhích nhẹ.",
+   "mieng": "Nghiến răng, miệng ngang rộng lộ cả hàng răng khít có vạch đứng; miệng mấp máy rất nhẹ, không mở to.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: mày dốc, mắt hơi mở, miệng nghiến răng. Trong khoảng 0,3 đến 1,0 giây mắt nheo lại, miệng co giãn nhẹ vài lần như gằn từng tiếng. Hết 1,35 giây giữ mặt nghiến răng, mày dốc.",
+  "dung_khi": [
+   "Người lớn nói khẽ 'đừng có đụng vào thanh máu của ta' qua kẽ răng.",
+   "Mẹ nuôi giả cảnh cáo bé 'lần cuối, về phòng ngay'.",
+   "Phản diện chặn cửa, gằn giọng bảo bé đừng hỏi thêm."
+  ],
+  "khong_dung_khi": [
+   "Quát to, miệng mở lớn: dùng 15 hoặc 127.",
+   "Chỉ nén giận, không nói, không cảnh cáo: dùng 14 hoặc 68."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "68",
+    "67"
+   ],
+   "manh_hon": [
+    "14",
+    "15"
+   ],
+   "gan_nghia": [
+    "14",
+    "36",
+    "82"
+   ]
+  },
+  "tu_khoa": [
+   "gằn giọng",
+   "cảnh cáo",
+   "nghiến răng",
+   "đe doạ",
+   "qua kẽ răng",
+   "giận nén",
+   "dọa khẽ",
+   "răng khít"
+  ]
+ },
+ "105": {
+  "ten": "Thì thầm đe dọa",
+  "cam_xuc": "Nói rất khẽ mà lạnh người; giọng nhỏ nhưng ý đe doạ, không cần nâng giọng.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí trên nặng, con ngươi nhỏ nhìn thẳng; gần như không đổi.",
+   "may": "Hai mày dày, phẳng, thấp; nhích lên xuống rất nhẹ rồi nằm phẳng.",
+   "mieng": "Một khe rất mảnh, hé ra khép lại nhiều lần; có lúc hé hơi rộng nhưng chỉ là khe mỏng, một chút lệch.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: miệng gần một nét. Trong khoảng 0,25 đến 1,2 giây miệng hé rồi khép từng nhịp như thì thầm. Mày và mắt hầu như không động. Hết 1,4 giây giữ khe miệng mảnh, mắt nặng.",
+  "dung_khi": [
+   "Người lớn cúi xuống thì thầm 'đừng nói với ai, nếu không thanh máu em về 0'.",
+   "Kẻ giữ bí mật nói khẽ vào tai bé ở phòng tối.",
+   "Phản diện đe doạ lúc xung quanh có người nghe."
+  ],
+  "khong_dung_khi": [
+   "Thì thầm bí mật kiểu bạn bè, mắt liếc quanh: dùng 34.",
+   "Ra lệnh dõng dạc, miệng oval rõ: dùng 99 hoặc 119."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "75",
+    "95"
+   ],
+   "manh_hon": [
+    "104",
+    "82"
+   ],
+   "gan_nghia": [
+    "34",
+    "99",
+    "95"
+   ]
+  },
+  "tu_khoa": [
+   "thì thầm",
+   "đe doạ",
+   "nói khẽ",
+   "giọng nhỏ",
+   "dọa lạnh",
+   "khe miệng",
+   "mắt nặng",
+   "bí mật"
+  ]
+ },
+ "110": {
+  "ten": "Cười khẩy vào mặt",
+  "cam_xuc": "Nhếch mép khinh, thách thức thẳng mặt; thong thả, tự tin hơn người.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí trên phẳng, con ngươi nhìn thẳng ra trước (không liếc ngang); hơi mở rồi nheo lại.",
+   "may": "Mày trái thấp, phẳng; mày phải cong như mái vòm, nhướn cao; hạ nhẹ rồi giữ.",
+   "mieng": "Một nét mảnh xiên, góc phải kéo cong lên thành nụ cười nhếch một bên, dài rộng; không lộ răng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: miệng nét ngắn xiên nhẹ, mắt mở hơn. Quanh 0,3 giây mắt nheo, miệng giãn dài nhếch lên phải. Khoảng 0,8 giây miệng chùng nhẹ rồi giữ. Hết 1,1 giây giữ nụ cười khẩy.",
+  "dung_khi": [
+   "Phản diện nhìn thẳng đứa trẻ nói 'thanh máu có 3% mà đòi cãi ta?' rồi cười khẩy.",
+   "Người lớn cười khẩy khi bé hỏi về luật vô lý.",
+   "Kẻ giàu điểm thách bé thử phá luật xem."
+  ],
+  "khong_dung_khi": [
+   "Liếc ngang, vừa phát hiện kẽ hở: dùng 94.",
+   "Khinh bằng mắt nhìn xuống, miệng có răng: dùng 97."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "94",
+    "19"
+   ],
+   "manh_hon": [
+    "97",
+    "96"
+   ],
+   "gan_nghia": [
+    "94",
+    "97",
+    "19"
+   ]
+  },
+  "tu_khoa": [
+   "cười khẩy",
+   "nhếch mép",
+   "khinh",
+   "thách thức",
+   "cười nửa miệng",
+   "kiêu",
+   "mỉa",
+   "coi thường"
+  ]
+ },
+ "113": {
+  "ten": "Cười hùa, liếc đồng bọn",
+  "cam_xuc": "Cười hùa theo kẻ cầm đầu, vừa cười vừa liếc xem đồng bọn có cười cùng; nịnh bợ, hả hê tập thể.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, hai con ngươi liếc hẳn sang một bên (phải); lúc đầu hơi nheo, sau mở hơn rồi giữ liếc ngang.",
+   "may": "Mày cong, mày phải nhướn cao hơn; lên xuống nhẹ vài nhịp rồi giữ.",
+   "mieng": "Từ nụ cười hé nhỏ thành miệng cười rộng lộ răng và lưỡi hồng, khép lại rồi mở rộng thêm lần nữa, cuối còn cười mỏng.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: cười nhỏ, mắt liếc ngang. Quanh 0,2 giây miệng bật rộng (ha), ~0,4 giây khép lại, ~0,55 giây bật rộng lần hai, ~0,7 giây khép dần. Mày nhảy theo nhịp cười. Hết 1,55 giây giữ nụ cười vừa, mắt vẫn liếc.",
+  "dung_khi": [
+   "Bọn đàn em cười hùa khi kẻ cầm đầu trêu đứa trẻ.",
+   "Người lớn cười theo nhau khi bé bị phạt vì quên luật.",
+   "Đồng bọn liếc nhau cười sau khi lừa được bé."
+  ],
+  "khong_dung_khi": [
+   "Cười đắc ý một mình, nhìn thẳng: dùng 96 hoặc 18.",
+   "Cười gian lộ kế hoạch: dùng 46 hoặc 91."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "18",
+    "94"
+   ],
+   "manh_hon": [
+    "46",
+    "96"
+   ],
+   "gan_nghia": [
+    "96",
+    "18",
+    "32"
+   ]
+  },
+  "tu_khoa": [
+   "cười hùa",
+   "liếc đồng bọn",
+   "nịnh",
+   "cười theo",
+   "bắt nạt",
+   "hả hê",
+   "cười ha ha",
+   "liếc ngang"
+  ]
+ },
+ "119": {
+  "ten": "Ra lệnh cụt lủn",
+  "cam_xuc": "Ra lệnh một tiếng gọn, rồi im; cộc, hơi bực, không giải thích.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí trên phẳng, con ngươi nhỏ nhìn thẳng; nheo thêm một nhịp rồi trở lại.",
+   "may": "Mày dày, phẳng, đặt thấp, nhích xuống rồi lên nhẹ; hơi nghiêng.",
+   "mieng": "Một vạch ngang dài, mép trên có nét răng trắng mảnh; mở bật một lần rất nhanh rồi khép lại.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: miệng vạch dài kín, mày nhíu nhẹ. Giữ khoảng 0,14 giây. Quanh 0,23 đến 0,3 giây miệng mở bật một lần (nói một tiếng). Từ ~0,4 giây khép lại và giữ vạch dài. Hết 0,94 giây là mặt lạnh, miệng kín.",
+  "dung_khi": [
+   "Người gác cổng ngắn gọn 'Giao thẻ' rồi đứng chờ.",
+   "Phản diện ra lệnh một chữ 'Vào' cho đàn em.",
+   "Mẹ ra lệnh 'Ngủ' khi đồng hồ đếm ngược chạy."
+  ],
+  "khong_dung_khi": [
+   "Ra lệnh đều giọng, nói nhiều tiếng, miệng oval: dùng 99.",
+   "Quát to: dùng 15 hoặc 127."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "75",
+    "99"
+   ],
+   "manh_hon": [
+    "104",
+    "15"
+   ],
+   "gan_nghia": [
+    "99",
+    "68",
+    "82"
+   ]
+  },
+  "tu_khoa": [
+   "ra lệnh",
+   "cụt lủn",
+   "cộc",
+   "một tiếng",
+   "ngắn gọn",
+   "lạnh",
+   "quyền lực",
+   "không giải thích"
+  ]
+ },
+ "125": {
+  "ten": "Sượng mặt khi bị cãi",
+  "cam_xuc": "Bị cãi lại bất ngờ nên khựng, ngơ ra, hơi quê và bực; chưa biết đáp thế nào.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Hai mắt tròn to, tròng trắng rộng, con ngươi nhỏ nhìn thẳng hoặc hơi lệch; đầu hơi dẹt rồi mở tròn ra.",
+   "may": "Mày không đều: mày trái cong nhướn cao, mày phải thấp phẳng, hơi xệ; nâng rồi hạ nhẹ.",
+   "mieng": "Miệng há nhỏ, méo xiên về một bên, lộ răng trên và lưỡi hồng; thu hẹp dần về cuối clip.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: mắt hơi dẹt, mày trái cao, miệng há xiên. Quanh 0,3 đến 0,45 giây mắt mở tròn hẳn, mày giật. Miệng nhíu hẹp lại rồi mở. Cuối clip miệng co nhỏ, mắt hơi nheo lại. Hết 1,3 giây giữ mặt ngơ, miệng xiên nhỏ.",
+  "dung_khi": [
+   "Phản diện nghe đứa trẻ cãi 'luật đó có kẽ hở' mà không đáp được.",
+   "Người lớn bị bé hỏi vặn đúng chỗ, mặt đơ ra.",
+   "Kẻ cầm đầu bị đàn em lần đầu cãi lại trước mặt mọi người."
+  ],
+  "khong_dung_khi": [
+   "Bị bắt quả tang, chột dạ, có mồ hôi: dùng 66 hoặc 101.",
+   "Ngơ vì không hiểu, miệng kín hoặc há tròn: dùng 17 hoặc 22."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "17",
+    "22"
+   ],
+   "manh_hon": [
+    "66",
+    "101"
+   ],
+   "gan_nghia": [
+    "17",
+    "66",
+    "40"
+   ]
+  },
+  "tu_khoa": [
+   "sượng",
+   "bị cãi",
+   "đơ ra",
+   "quê",
+   "hết lý",
+   "khựng",
+   "miệng xiên",
+   "cứng họng"
+  ]
+ },
+ "127": {
+  "ten": "Quát dồn hai nhịp",
+  "cam_xuc": "Quát hai tiếng liên tiếp, ngắt giữa; giận gắt, ra oai.",
+  "muc_do": 3,
+  "nhin_thay": {
+   "mat": "Mắt nửa khép, mí trên chúc xuống nhíu, con ngươi nhỏ nhìn thẳng; nheo thêm ở mỗi nhịp quát.",
+   "may": "Mày rất dày, dốc xuống mạnh về giữa mặt như chữ V; gần như giữ nguyên.",
+   "mieng": "Từ miệng nhỏ thành miệng mở hình thang, lộ răng trên và lưỡi hồng; khép lại gần như vạch, rồi mở rộng lần nữa, cuối khép thành miệng thấp xẹp.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: mày dốc, miệng nhỏ. Quanh 0,17 giây quát tiếng một (miệng mở rộng), ~0,4 giây khép gần kín. Quanh 0,64 giây quát tiếng hai (mở rộng hơn). Từ ~1,1 giây miệng khép thấp. Hết 1,28 giây giữ mày dốc, miệng xẹp.",
+  "dung_khi": [
+   "Người điều hành quát 'Đứng lại! Giao điểm ra!' hai tiếng liền.",
+   "Mẹ giận quát 'Về nhà! Ngay!' khi bé phá luật.",
+   "Phản diện hét 'Bắt nó! Chặn cửa!' ra lệnh gấp."
+  ],
+  "khong_dung_khi": [
+   "Quát kéo dài một hơi, miệng há rộng răng nhọn: dùng 15 hoặc 81.",
+   "Gằn khẽ qua kẽ răng, không há miệng to: dùng 104."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "104",
+    "14"
+   ],
+   "manh_hon": [
+    "15",
+    "81"
+   ],
+   "gan_nghia": [
+    "15",
+    "81",
+    "14"
+   ]
+  },
+  "tu_khoa": [
+   "quát",
+   "hai nhịp",
+   "hét",
+   "ra oai",
+   "giận gắt",
+   "quát tháo",
+   "mày dốc",
+   "liên tiếp"
+  ]
+ },
+ "131": {
+  "ten": "Đang quát thì khựng lại",
+  "cam_xuc": "Đang hét giận thì chợt thấy điều bất ngờ nên khựng, ngơ ra; sững, mở to mắt.",
+  "muc_do": 2,
+  "nhin_thay": {
+   "mat": "Đầu clip mắt trắng dẹt, con ngươi nhỏ liếc sang trái; sau đó mở tròn to, con ngươi nhỏ nhìn sang phải rồi giữ.",
+   "may": "Mày cong mảnh nâng cao (khung đầu mày không dốc giận); nhích xuống rồi nâng lại, giữ cong cao.",
+   "mieng": "Từ miệng há rộng lộ răng trên và lưỡi hồng (đang nói to), co lại thành một lỗ tròn nhỏ hình oval, giữ nguyên.",
+   "ky_hieu": ""
+  },
+  "nhip": "Khung đầu: mắt dẹt liếc trái, miệng há (đang quát). Quanh 0,2 đến 0,3 giây miệng mở khép như đang nói. Tại ~0,45 giây miệng bật thành lỗ tròn nhỏ, mắt mở tròn, liếc phải, mày nâng. Hết 1,34 giây giữ mặt sững, miệng tròn nhỏ.",
+  "dung_khi": [
+   "Kẻ đang quát bé thì bất chợt thấy thanh đếm ngược của chính mình tụt.",
+   "Người lớn đang mắng bé thì thấy con số lạ hiện trên đầu bé.",
+   "Phản diện đang hét ra lệnh thì cửa hầm bất ngờ mở ra."
+  ],
+  "khong_dung_khi": [
+   "Cười đang đắc ý rồi tắt hẳn, miệng thành vạch phẳng: dùng 100.",
+   "Sốc mạnh ngay từ đầu, không có đoạn quát: dùng 40 hoặc 11."
+  ],
+  "thay_the": {
+   "nhe_hon": [
+    "22",
+    "100"
+   ],
+   "manh_hon": [
+    "40",
+    "11"
+   ],
+   "gan_nghia": [
+    "100",
+    "40",
+    "22"
+   ]
+  },
+  "tu_khoa": [
+   "đang quát",
+   "khựng lại",
+   "đứng hình",
+   "sững",
+   "bất ngờ",
+   "ngơ",
+   "miệng tròn nhỏ",
+   "liếc"
+  ]
+ }
+}

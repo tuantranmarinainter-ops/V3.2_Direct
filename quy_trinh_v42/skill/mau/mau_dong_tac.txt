@@ -1,0 +1,27 @@
+# MẪU động tác theo câu (khâu 2.1, khuôn chung). Chép về <tập>/nguon/dong_tac.txt rồi viết lại cho tập.
+# Chạy: python -I -X utf8 -B tools/phim/dong_tac.py --tap <tập>   (soát + hình động R6 ra nguon/dong_tac_anh, _dong_tac_ghep.luau; thoát 1 = còn LỖI)
+#   Chỉ soát một file nháp: thêm --soat <file>. Cần nguon/ho_so.json và nguon/cam_xuc.txt (mặt không chép lại ở đây).
+# Luật: md 04 mục 5 (VD-085…091) và mục 8 (cách diễn). Đúng cặp vai × câu như cam_xuc.txt.
+# @MÃ_VAI mở khối. Dòng: câu|chuỗi động tác|đang làm gì
+#   chuỗi: tên→tên ở "chữ"→…  · tên lấy trong kho tools/kho_kit/DongTac.luau hoặc kho quy_trinh_v42/kho/dong_tac.json (tên trần, không tiền tố mixamo)
+#   tên lạ là LỖI; động tác mới của tập viết nháp ở <tập>/dong_tac_moi.luau (VD-087), không ghi vào kho chung
+#   chặng sau neo vào chữ NGUYÊN VĂN trong lời; ai đổi chỗ phải có động tác đi (walk, chay, step_backward…), ai đứng yên không dùng động tác đi (VD-089)
+#   tránh động tác vung tay che mặt khi câu cần thấy mặt; hai người chạm nhau (ôm, nắm tay) để Thử vai 4.2 đo
+# Tên Việt của động tác riêng tập (hiện trên thẻ) khai ở <tập>/tap_dong_tac.json khoá "ten" nếu cần; không bắt buộc.
+# --- VÍ DỤ (tập thử chung thu_chung_01, 8 câu, 3 vai). Xoá hết phần dưới, viết cho tập của bạn. ---
+@TOI
+2|chap_tay→thoughtful_head_shake ở "lắc đầu"|Chắp tay xin ông, bị lắc đầu thì cúi đầu lắc theo.
+3|walk→nervously_look_around ở "ôm cây sào"|Nhón chân đi lấy sào, rồi ôm sào liếc quanh coi ông về chưa.
+4|hands_forward_gesture→looking_around ở "vút lên trời"|Đưa hai tay ra với dây, rồi ngó theo bóng bay.
+5|nervously_look_around→tay_vao_tui ở "Cả ngày"|Liếc cô bán rau, rồi đút tay túi áo.
+6|standing_idle→nervously_look_around ở "đứng lặng"|Đứng im, rồi liếc quanh bối rối.
+7|standing_idle→chi_tay ở "chỉ lên trời"|Đứng cạnh ông, rồi chỉ tay lên trời theo ông.
+8|thoughtful_head_nod→hands_forward_gesture ở "đặt sợi dây"|Gật đầu, rồi đưa tay ra nhận dây.
+@ONG
+1|standing_idle→looking_around ở "cao hơn"|Đứng bán bóng, ngó chùm bóng trên sào.
+2|acknowledging→thoughtful_head_shake ở "lắc đầu"|Cười nói với cháu rồi lắc đầu.
+6|walk→standing_idle ở "đứng lặng"|Đi về tới, đứng lặng nhìn cây sào trống.
+7|sitting_idle→chi_tay ở "chỉ lên trời"|Ngồi xuống cạnh cháu, chỉ lên trời.
+8|hands_forward_gesture→chap_tay ở "đặt sợi dây"|Buộc bóng, đưa dây cho cháu, chắp tay mãn nguyện.
+@CO_RAU
+5|looking_around→acknowledging ở "lắc đầu"|Ngó theo bóng bay, rồi gật gù nhìn bé.

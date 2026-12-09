@@ -1,0 +1,13 @@
+{
+ "quy_trinh": "v32di",
+ "ten": "Bóng bay lời hứa 30 s (V3.2_Di phép thử 2)",
+ "giong": "tap_bong_bay_di/di/giong.mp3",
+ "giong_goc": "tap_bong_bay_loi_hua/giong_ghep/ca_bai.mp3",
+ "cat_s": [
+  0,
+  30
+ ],
+ "dai_s": 30,
+ "doi_chung": null,
+ "_ghi_chu": "không có bản V3.2 đối chứng; câu 1-8"
+}

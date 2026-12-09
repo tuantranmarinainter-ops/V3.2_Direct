@@ -1,0 +1,3095 @@
+{
+ "_ghi_chu_ascii_ten": "chung.ascii_ten(s): đ->d, NFD bỏ dấu, tách [^A-Za-z0-9]+, hoa chữ đầu mỗi từ, nối liền; [vào, ra]",
+ "ascii_ten": [
+  [
+   "Bạn gái",
+   "BanGai"
+  ],
+  [
+   "Đức Anh",
+   "DucAnh"
+  ],
+  [
+   "Nguyễn Văn A",
+   "NguyenVanA"
+  ],
+  [
+   "Trần Thị Bích Ngọc",
+   "TranThiBichNgoc"
+  ],
+  [
+   "đường-phố_01",
+   "DuongPho01"
+  ],
+  [
+   "Mẹ  Hằng",
+   "MeHang"
+  ],
+  [
+   "Ông Ba (cũ)",
+   "OngBaCu"
+  ],
+  [
+   "Thằng Tèo",
+   "ThangTeo"
+  ],
+  [
+   "ĐẶNG THÙY TRÂM",
+   "DANGTHUYTRAM"
+  ],
+  [
+   "chú Tư",
+   "ChuTu"
+  ],
+  [
+   "Cô giáo-Lan",
+   "CoGiaoLan"
+  ],
+  [
+   "Lê Quý Đôn",
+   "LeQuyDon"
+  ],
+  [
+   "Phương/Thảo",
+   "PhuongThao"
+  ],
+  [
+   "  khoảng trắng  ",
+   "KhoangTrang"
+  ],
+  [
+   "abc123",
+   "Abc123"
+  ],
+  [
+   "Xe_rửa 2",
+   "XeRua2"
+  ],
+  [
+   "",
+   ""
+  ],
+  [
+   "---",
+   ""
+  ],
+  [
+   "Ơn Nghĩa",
+   "OnNghia"
+  ],
+  [
+   "Ưu Tiên Ấy",
+   "UuTienAy"
+  ],
+  [
+   "đ",
+   "D"
+  ],
+  [
+   "Đ",
+   "D"
+  ],
+  [
+   "Nguyễn Thị Minh Khai",
+   "NguyenThiMinhKhai"
+  ],
+  [
+   "Người Bán Hàng Rong",
+   "NguoiBanHangRong"
+  ],
+  [
+   "Bác Sĩ Hoàng",
+   "BacSiHoang"
+  ]
+ ],
+ "_ghi_chu_round": "round(x[,n]) Python (half-even trên giá trị nhị phân); [x, n] -> ra; n=null là round(x) trả số nguyên; ra là số JSON (float có thể in 7.0 -> 7.0)",
+ "round": [
+  [
+   [
+    0.5,
+    null
+   ],
+   0
+  ],
+  [
+   [
+    1.5,
+    null
+   ],
+   2
+  ],
+  [
+   [
+    2.5,
+    null
+   ],
+   2
+  ],
+  [
+   [
+    3.5,
+    null
+   ],
+   4
+  ],
+  [
+   [
+    -0.5,
+    null
+   ],
+   0
+  ],
+  [
+   [
+    -1.5,
+    null
+   ],
+   -2
+  ],
+  [
+   [
+    0.49999,
+    null
+   ],
+   0
+  ],
+  [
+   [
+    2.675,
+    2
+   ],
+   2.67
+  ],
+  [
+   [
+    1.005,
+    2
+   ],
+   1.0
+  ],
+  [
+   [
+    0.285,
+    2
+   ],
+   0.28
+  ],
+  [
+   [
+    0.125,
+    2
+   ],
+   0.12
+  ],
+  [
+   [
+    0.375,
+    2
+   ],
+   0.38
+  ],
+  [
+   [
+    2.5,
+    0
+   ],
+   2.0
+  ],
+  [
+   [
+    0.5,
+    0
+   ],
+   0.0
+  ],
+  [
+   [
+    1.45,
+    1
+   ],
+   1.4
+  ],
+  [
+   [
+    0.15,
+    1
+   ],
+   0.1
+  ],
+  [
+   [
+    0.25,
+    1
+   ],
+   0.2
+  ],
+  [
+   [
+    0.35,
+    1
+   ],
+   0.3
+  ],
+  [
+   [
+    7.0,
+    1
+   ],
+   7.0
+  ],
+  [
+   [
+    0.0004999,
+    3
+   ],
+   0.0
+  ],
+  [
+   [
+    0.12345,
+    3
+   ],
+   0.123
+  ],
+  [
+   [
+    0.99995,
+    4
+   ],
+   1.0
+  ],
+  [
+   [
+    0.3333333333333333,
+    3
+   ],
+   0.333
+  ],
+  [
+   [
+    0.6666666666666666,
+    4
+   ],
+   0.6667
+  ],
+  [
+   [
+    0.0005,
+    3
+   ],
+   0.001
+  ],
+  [
+   [
+    5e-05,
+    4
+   ],
+   0.0001
+  ],
+  [
+   [
+    12.34567,
+    2
+   ],
+   12.35
+  ],
+  [
+   [
+    -2.675,
+    2
+   ],
+   -2.67
+  ],
+  [
+   [
+    3.0,
+    3
+   ],
+   3.0
+  ],
+  [
+   [
+    1e-07,
+    3
+   ],
+   0.0
+  ],
+  [
+   [
+    0.30000000000000004,
+    3
+   ],
+   0.3
+  ],
+  [
+   [
+    100.0,
+    1
+   ],
+   100.0
+  ],
+  [
+   [
+    0.8,
+    3
+   ],
+   0.8
+  ],
+  [
+   [
+    27.55,
+    1
+   ],
+   27.6
+  ],
+  [
+   [
+    46.95,
+    1
+   ],
+   47.0
+  ],
+  [
+   [
+    1.275,
+    2
+   ],
+   1.27
+  ],
+  [
+   [
+    2.175,
+    2
+   ],
+   2.17
+  ],
+  [
+   [
+    0.65,
+    1
+   ],
+   0.7
+  ],
+  [
+   [
+    0.7249999,
+    2
+   ],
+   0.72
+  ],
+  [
+   [
+    1.2349999,
+    3
+   ],
+   1.235
+  ],
+  [
+   [
+    59.99995,
+    4
+   ],
+   59.9999
+  ]
+ ],
+ "_ghi_chu_fmt_f": "f\"{x:.Nf}\" Python; [[x, N], chuỗi]",
+ "fmt_f": [
+  [
+   [
+    2.5,
+    0
+   ],
+   "2"
+  ],
+  [
+   [
+    0.5,
+    0
+   ],
+   "0"
+  ],
+  [
+   [
+    1.5,
+    0
+   ],
+   "2"
+  ],
+  [
+   [
+    3.5,
+    0
+   ],
+   "4"
+  ],
+  [
+   [
+    2.675,
+    2
+   ],
+   "2.67"
+  ],
+  [
+   [
+    1.005,
+    2
+   ],
+   "1.00"
+  ],
+  [
+   [
+    0.285,
+    2
+   ],
+   "0.28"
+  ],
+  [
+   [
+    0.125,
+    2
+   ],
+   "0.12"
+  ],
+  [
+   [
+    0.375,
+    2
+   ],
+   "0.38"
+  ],
+  [
+   [
+    0.30000000000000004,
+    3
+   ],
+   "0.300"
+  ],
+  [
+   [
+    0.3333333333333333,
+    3
+   ],
+   "0.333"
+  ],
+  [
+   [
+    0.6666666666666666,
+    3
+   ],
+   "0.667"
+  ],
+  [
+   [
+    0.0005,
+    3
+   ],
+   "0.001"
+  ],
+  [
+   [
+    12.0,
+    1
+   ],
+   "12.0"
+  ],
+  [
+   [
+    -0.0004,
+    3
+   ],
+   "-0.000"
+  ],
+  [
+   [
+    -0.0,
+    1
+   ],
+   "-0.0"
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   "7.00"
+  ],
+  [
+   [
+    0.9996,
+    3
+   ],
+   "1.000"
+  ],
+  [
+   [
+    9.9995,
+    3
+   ],
+   "9.999"
+  ],
+  [
+   [
+    1234.5678,
+    1
+   ],
+   "1234.6"
+  ],
+  [
+   [
+    0.0,
+    3
+   ],
+   "0.000"
+  ],
+  [
+   [
+    45.0,
+    1
+   ],
+   "45.0"
+  ],
+  [
+   [
+    15.0000000001,
+    1
+   ],
+   "15.0"
+  ],
+  [
+   [
+    1e-09,
+    3
+   ],
+   "0.000"
+  ],
+  [
+   [
+    -2.5,
+    0
+   ],
+   "-2"
+  ],
+  [
+   [
+    0.05,
+    1
+   ],
+   "0.1"
+  ],
+  [
+   [
+    0.15,
+    1
+   ],
+   "0.1"
+  ]
+ ],
+ "_ghi_chu_fmt_g": "f\"{x:g}\" Python (6 chữ số có nghĩa, bỏ số 0 cuối); [x, chuỗi]",
+ "fmt_g": [
+  [
+   3.0,
+   "3"
+  ],
+  [
+   3.5,
+   "3.5"
+  ],
+  [
+   0.1,
+   "0.1"
+  ],
+  [
+   100.0,
+   "100"
+  ],
+  [
+   1000000.0,
+   "1e+06"
+  ],
+  [
+   100000.0,
+   "100000"
+  ],
+  [
+   123456.0,
+   "123456"
+  ],
+  [
+   1234567.0,
+   "1.23457e+06"
+  ],
+  [
+   1e-05,
+   "1e-05"
+  ],
+  [
+   0.0001,
+   "0.0001"
+  ],
+  [
+   1.234e-05,
+   "1.234e-05"
+  ],
+  [
+   17.2,
+   "17.2"
+  ],
+  [
+   31.0,
+   "31"
+  ],
+  [
+   0.30000000000000004,
+   "0.3"
+  ],
+  [
+   0.3333333333333333,
+   "0.333333"
+  ],
+  [
+   120,
+   "120"
+  ],
+  [
+   59.999999,
+   "60"
+  ],
+  [
+   5.0,
+   "5"
+  ],
+  [
+   60.04,
+   "60.04"
+  ],
+  [
+   0.0,
+   "0"
+  ],
+  [
+   -0.0,
+   "-0"
+  ],
+  [
+   1e+16,
+   "1e+16"
+  ],
+  [
+   2.5e-07,
+   "2.5e-07"
+  ],
+  [
+   123456.789,
+   "123457"
+  ],
+  [
+   0.5,
+   "0.5"
+  ]
+ ],
+ "_ghi_chu_repr_float": "repr(float) Python (mạch ngắn nhất khứ hồi, \"3.0\" cho số nguyên); [x, chuỗi]",
+ "repr_float": [
+  [
+   3.0,
+   "3.0"
+  ],
+  [
+   1.0,
+   "1.0"
+  ],
+  [
+   0.1,
+   "0.1"
+  ],
+  [
+   0.30000000000000004,
+   "0.30000000000000004"
+  ],
+  [
+   0.3333333333333333,
+   "0.3333333333333333"
+  ],
+  [
+   1e+16,
+   "1e+16"
+  ],
+  [
+   1e-05,
+   "1e-05"
+  ],
+  [
+   100.0,
+   "100.0"
+  ],
+  [
+   0.5,
+   "0.5"
+  ],
+  [
+   2.675,
+   "2.675"
+  ],
+  [
+   7.0,
+   "7.0"
+  ],
+  [
+   1e+22,
+   "1e+22"
+  ],
+  [
+   123456789.12345679,
+   "123456789.12345679"
+  ],
+  [
+   5e-324,
+   "5e-324"
+  ],
+  [
+   1.7976931348623157e+308,
+   "1.7976931348623157e+308"
+  ],
+  [
+   -0.0,
+   "-0.0"
+  ],
+  [
+   0.30000000000000004,
+   "0.30000000000000004"
+  ],
+  [
+   12.5,
+   "12.5"
+  ],
+  [
+   45.0,
+   "45.0"
+  ]
+ ],
+ "_ghi_chu_json_dumps_sort_keys": "json.dumps(v, sort_keys=True) mặc định (ensure_ascii=True); [vào, chuỗi]",
+ "json_dumps_sort_keys": [
+  [
+   {
+    "b": 1,
+    "a": 1.0
+   },
+   "{\"a\": 1.0, \"b\": 1}"
+  ],
+  [
+   {
+    "x": 1.0
+   },
+   "{\"x\": 1.0}"
+  ],
+  [
+   {
+    "x": 1
+   },
+   "{\"x\": 1}"
+  ],
+  [
+   {
+    "x": [
+     1,
+     2.0,
+     3.5
+    ]
+   },
+   "{\"x\": [1, 2.0, 3.5]}"
+  ],
+  [
+   {
+    "z": true,
+    "y": null,
+    "a": "đ"
+   },
+   "{\"a\": \"\\u0111\", \"y\": null, \"z\": true}"
+  ],
+  [
+   {
+    "k": 0.30000000000000004
+   },
+   "{\"k\": 0.30000000000000004}"
+  ],
+  [
+   {
+    "k": 1e+16
+   },
+   "{\"k\": 1e+16}"
+  ],
+  [
+   {
+    "k": 1e-05
+   },
+   "{\"k\": 1e-05}"
+  ],
+  [
+   {
+    "n": 100.0
+   },
+   "{\"n\": 100.0}"
+  ]
+ ],
+ "_ghi_chu_nhay_cat": "b4.nhay_cat: [t, {c: int(round(t*30)), lo: max(1,c-2), khoa: str(round(t,2)), lam_tron: round(t,2)}]; hi = min(len(m)-2,c+3) phụ thuộc video nên không có ở đây",
+ "nhay_cat": [
+  [
+   0.05,
+   {
+    "c": 2,
+    "lo_so_c_tru_2": 0,
+    "khoa": "0.05",
+    "lam_tron": 0.05,
+    "round_1": 0.1
+   }
+  ],
+  [
+   0.0833,
+   {
+    "c": 2,
+    "lo_so_c_tru_2": 0,
+    "khoa": "0.08",
+    "lam_tron": 0.08,
+    "round_1": 0.1
+   }
+  ],
+  [
+   0.5,
+   {
+    "c": 15,
+    "lo_so_c_tru_2": 13,
+    "khoa": "0.5",
+    "lam_tron": 0.5,
+    "round_1": 0.5
+   }
+  ],
+  [
+   1.0,
+   {
+    "c": 30,
+    "lo_so_c_tru_2": 28,
+    "khoa": "1.0",
+    "lam_tron": 1.0,
+    "round_1": 1.0
+   }
+  ],
+  [
+   1.4999,
+   {
+    "c": 45,
+    "lo_so_c_tru_2": 43,
+    "khoa": "1.5",
+    "lam_tron": 1.5,
+    "round_1": 1.5
+   }
+  ],
+  [
+   2.0166,
+   {
+    "c": 60,
+    "lo_so_c_tru_2": 58,
+    "khoa": "2.02",
+    "lam_tron": 2.02,
+    "round_1": 2.0
+   }
+  ],
+  [
+   3.5,
+   {
+    "c": 105,
+    "lo_so_c_tru_2": 103,
+    "khoa": "3.5",
+    "lam_tron": 3.5,
+    "round_1": 3.5
+   }
+  ],
+  [
+   7.0,
+   {
+    "c": 210,
+    "lo_so_c_tru_2": 208,
+    "khoa": "7.0",
+    "lam_tron": 7.0,
+    "round_1": 7.0
+   }
+  ],
+  [
+   7.45,
+   {
+    "c": 224,
+    "lo_so_c_tru_2": 222,
+    "khoa": "7.45",
+    "lam_tron": 7.45,
+    "round_1": 7.5
+   }
+  ],
+  [
+   10.05,
+   {
+    "c": 302,
+    "lo_so_c_tru_2": 300,
+    "khoa": "10.05",
+    "lam_tron": 10.05,
+    "round_1": 10.1
+   }
+  ],
+  [
+   12.3333,
+   {
+    "c": 370,
+    "lo_so_c_tru_2": 368,
+    "khoa": "12.33",
+    "lam_tron": 12.33,
+    "round_1": 12.3
+   }
+  ],
+  [
+   0.0166,
+   {
+    "c": 0,
+    "lo_so_c_tru_2": -2,
+    "khoa": "0.02",
+    "lam_tron": 0.02,
+    "round_1": 0.0
+   }
+  ],
+  [
+   15.015,
+   {
+    "c": 450,
+    "lo_so_c_tru_2": 448,
+    "khoa": "15.02",
+    "lam_tron": 15.02,
+    "round_1": 15.0
+   }
+  ],
+  [
+   20.0,
+   {
+    "c": 600,
+    "lo_so_c_tru_2": 598,
+    "khoa": "20.0",
+    "lam_tron": 20.0,
+    "round_1": 20.0
+   }
+  ],
+  [
+   33.34,
+   {
+    "c": 1000,
+    "lo_so_c_tru_2": 998,
+    "khoa": "33.34",
+    "lam_tron": 33.34,
+    "round_1": 33.3
+   }
+  ],
+  [
+   59.9833,
+   {
+    "c": 1799,
+    "lo_so_c_tru_2": 1797,
+    "khoa": "59.98",
+    "lam_tron": 59.98,
+    "round_1": 60.0
+   }
+  ],
+  [
+   2.675,
+   {
+    "c": 80,
+    "lo_so_c_tru_2": 78,
+    "khoa": "2.67",
+    "lam_tron": 2.67,
+    "round_1": 2.7
+   }
+  ],
+  [
+   0.0449,
+   {
+    "c": 1,
+    "lo_so_c_tru_2": -1,
+    "khoa": "0.04",
+    "lam_tron": 0.04,
+    "round_1": 0.0
+   }
+  ],
+  [
+   0.0451,
+   {
+    "c": 1,
+    "lo_so_c_tru_2": -1,
+    "khoa": "0.05",
+    "lam_tron": 0.05,
+    "round_1": 0.0
+   }
+  ]
+ ],
+ "_ghi_chu_b2_ngoai_le": "kiem_b2.NGOAI_LE.search(s) is not None; (?<!\\w)(ôm|dìu)(?!\\w) re.I; [chuỗi, bool]",
+ "b2_ngoai_le": [
+  [
+   "Anh ôm cô ấy",
+   true
+  ],
+  [
+   "Cô dìu bà qua đường",
+   true
+  ],
+  [
+   "bôm bốp",
+   false
+  ],
+  [
+   "ÔM chặt",
+   true
+  ],
+  [
+   "Dìu",
+   true
+  ],
+  [
+   "dìu-dắt",
+   true
+  ],
+  [
+   "đôm đốp",
+   false
+  ],
+  [
+   "ôm",
+   true
+  ],
+  [
+   "hôm nay",
+   false
+  ],
+  [
+   "Họ ôm_nhau",
+   false
+  ],
+  [
+   "ôm, dìu",
+   true
+  ],
+  [
+   "cầm tay",
+   false
+  ],
+  [
+   "",
+   false
+  ],
+  [
+   "ômô",
+   false
+  ],
+  [
+   "Ôm.",
+   true
+  ],
+  [
+   "(dìu)",
+   true
+  ],
+  [
+   "nhàdìu",
+   false
+  ],
+  [
+   "ôm3",
+   false
+  ],
+  [
+   "dìu dắt người già",
+   true
+  ],
+  [
+   "DÌU",
+   true
+  ]
+ ],
+ "_ghi_chu_preset_A": "kiem_b4.preset_A(): đọc dòng \"- **Preset A\" của Roblox_Story_Director_Prompt_V3_2_Ro.md; vào = null; ra = {khoá: số|[r,g,b]|true}, theo thứ tự chèn; ra_khoa = thứ tự khoá",
+ "preset_A": [
+  [
+   null,
+   {
+    "dong": "- **Preset A, nhịp 1–5 (sáng, ấm vừa)**: ClockTime 16.3 để mặt trời ở độ cao 22–28 độ; chỉnh GeographicLatitude đến khi bóng dài vắt ngang phố chính và công trình biểu tượng được chiếu từ bên hông. Chọn vĩ độ bằng số đo: raycast từ lưới điểm trên mặt phố theo `Lighting:GetSunDirection()`, quét vĩ độ từ 0 đến 60 (bước 5), và chọn mức giữ độ cao mặt trời 22–28 độ với 35–55% mặt phố trong bóng. Lighting: Brightness 3.5, ExposureCompensation 0.2, EnvironmentDiffuseScale 1, EnvironmentSpecularScale 1, GlobalShadows bật, ShadowSoftness 0.05, Ambient (70,75,95), OutdoorAmbient (110,120,145), ColorShift_Top (255,236,205). ColorCorrection Saturation 0.25, Contrast 0.2, TintColor (255,248,238). Bloom Intensity 0.45, Threshold 1.8, Size 24. SunRays Intensity 0.25. Atmosphere Density 0.22, Offset 0.3, Haze 0.8, Glare 0.2, Color và Decay xanh nhạt.",
+    "ra": {
+     "ClockTime": 16.3,
+     "Brightness": 3.5,
+     "ExposureCompensation": 0.2,
+     "EnvironmentDiffuseScale": 1.0,
+     "EnvironmentSpecularScale": 1.0,
+     "GlobalShadows": true,
+     "ShadowSoftness": 0.05,
+     "Ambient": [
+      70,
+      75,
+      95
+     ],
+     "OutdoorAmbient": [
+      110,
+      120,
+      145
+     ],
+     "ColorShift_Top": [
+      255,
+      236,
+      205
+     ],
+     "ColorCorrection.Saturation": 0.25,
+     "ColorCorrection.Contrast": 0.2,
+     "ColorCorrection.TintColor": [
+      255,
+      248,
+      238
+     ],
+     "Bloom.Intensity": 0.45,
+     "Bloom.Threshold": 1.8,
+     "Bloom.Size": 24.0,
+     "SunRays.Intensity": 0.25,
+     "Atmosphere.Density": 0.22,
+     "Atmosphere.Offset": 0.3,
+     "Atmosphere.Haze": 0.8,
+     "Atmosphere.Glare": 0.2
+    },
+    "khoa_theo_thu_tu": [
+     "ClockTime",
+     "Brightness",
+     "ExposureCompensation",
+     "EnvironmentDiffuseScale",
+     "EnvironmentSpecularScale",
+     "GlobalShadows",
+     "ShadowSoftness",
+     "Ambient",
+     "OutdoorAmbient",
+     "ColorShift_Top",
+     "ColorCorrection.Saturation",
+     "ColorCorrection.Contrast",
+     "ColorCorrection.TintColor",
+     "Bloom.Intensity",
+     "Bloom.Threshold",
+     "Bloom.Size",
+     "SunRays.Intensity",
+     "Atmosphere.Density",
+     "Atmosphere.Offset",
+     "Atmosphere.Haze",
+     "Atmosphere.Glare"
+    ]
+   }
+  ]
+ ],
+ "preset_A_dong_mau": [
+  [
+   "- **Preset A** Lighting Brightness 2 ClockTime 14 ColorCorrection Saturation 0.1 TintColor (255, 250, 240) Bloom Intensity 0.4 SunRays bật Atmosphere Density 0.3",
+   {
+    "ra": {
+     "Brightness": 2.0,
+     "ClockTime": 14.0,
+     "ColorCorrection.Saturation": 0.1,
+     "ColorCorrection.TintColor": [
+      255,
+      250,
+      240
+     ],
+     "Bloom.Intensity": 0.4,
+     "Atmosphere.Density": 0.3
+    },
+    "khoa_theo_thu_tu": [
+     "Brightness",
+     "ClockTime",
+     "ColorCorrection.Saturation",
+     "ColorCorrection.TintColor",
+     "Bloom.Intensity",
+     "Atmosphere.Density"
+    ]
+   }
+  ]
+ ],
+ "_ghi_chu_b8_regex": "b8 L55/59/61/62 trên văn bản đọc bằng read_text (CRLF -> LF; vào lưu thô có \\r\\n, ra tính trên bản đã đổi \\r\\n->\\n): shot=findall(^SHOT (\\S+), re.M); cue=len(findall(^CUE , re.M)); loi=findall((?im)^.*(error|exception|lỗi).*$) (nhóm 1); done=\"DONE\" in C",
+ "b8_regex": [
+  [
+   "SHOT s01 start\r\nCUE a\r\nSHOT s02 start\r\nWarning: Lỗi tải ảnh\r\nCUE b\r\nsome ERROR: x\r\nException in thread\r\nSHOT 3b\r\nnormal line\r\nCUE c\r\nDONE\r\nlỗi cuối",
+   {
+    "shot": [
+     "s01",
+     "s02",
+     "3b"
+    ],
+    "cue": 3,
+    "loi": [
+     "Lỗi",
+     "ERROR",
+     "Exception",
+     "lỗi"
+    ],
+    "done": true
+   }
+  ],
+  [
+   "SHOT s01 start\nCUE a\nSHOT s02 start\nWarning: Lỗi tải ảnh\nCUE b\nsome ERROR: x\nException in thread\nSHOT 3b\nnormal line\nCUE c\nDONE\nlỗi cuối",
+   {
+    "shot": [
+     "s01",
+     "s02",
+     "3b"
+    ],
+    "cue": 3,
+    "loi": [
+     "Lỗi",
+     "ERROR",
+     "Exception",
+     "lỗi"
+    ],
+    "done": true
+   }
+  ],
+  [
+   "SHOT s1\nSHOT s2 extra\n SHOT s3\nCUE \nCUE x\nxCUE y\nDONE\n",
+   {
+    "shot": [
+     "s1",
+     "s2"
+    ],
+    "cue": 2,
+    "loi": [],
+    "done": true
+   }
+  ],
+  [
+   "không lỗi\nterror\nTERRORIST\nlỗimất\nLỖI\nLoi\n",
+   {
+    "shot": [],
+    "cue": 0,
+    "loi": [
+     "lỗi",
+     "error",
+     "ERROR",
+     "lỗi",
+     "LỖI"
+    ],
+    "done": false
+   }
+  ],
+  [
+   "",
+   {
+    "shot": [],
+    "cue": 0,
+    "loi": [],
+    "done": false
+   }
+  ],
+  [
+   "SHOT\nSHOT \nSHOT  s9\n",
+   {
+    "shot": [],
+    "cue": 0,
+    "loi": [],
+    "done": false
+   }
+  ],
+  [
+   "Play ok\nExceptional\nERRORS: 3\nđã DONEXX\n",
+   {
+    "shot": [],
+    "cue": 0,
+    "loi": [
+     "Exception",
+     "ERROR"
+    ],
+    "done": true
+   }
+  ],
+  [
+   "SHOT a·b\nSHOT Đ1\nCUE nbsp\n",
+   {
+    "shot": [
+     "a·b",
+     "Đ1"
+    ],
+    "cue": 0,
+    "loi": [],
+    "done": false
+   }
+  ]
+ ],
+ "_ghi_chu_b8_twist": "re.search(r\"twist\", s, re.I) is not None (b8 L127/166); [chuỗi, bool]",
+ "b8_twist": [
+  [
+   "Twist",
+   true
+  ],
+  [
+   "twist nhip",
+   true
+  ],
+  [
+   "TWIST",
+   true
+  ],
+  [
+   "no t wist",
+   false
+  ],
+  [
+   "xtwisty",
+   true
+  ],
+  [
+   "",
+   false
+  ],
+  [
+   "Twis",
+   false
+  ]
+ ],
+ "_ghi_chu_mktime": "time.mktime(time.strptime(s, \"%Y-%m-%d %H:%M:%S\")) giờ ĐỊA PHƯƠNG (tz máy chụp: ('SE Asia Standard Time', 'SE Asia Daylight Time'), UTC+7); ra là float giây",
+ "mktime": [
+  [
+   "2026-12-09 10:00:00",
+   1796785200.0
+  ],
+  [
+   "2026-01-01 00:00:00",
+   1767200400.0
+  ],
+  [
+   "2026-12-31 23:59:59",
+   1798736399.0
+  ],
+  [
+   "2026-03-29 02:30:00",
+   1774726200.0
+  ],
+  [
+   "2026-12-09 10:00:01",
+   1796785201.0
+  ],
+  [
+   "1970-01-02 00:00:00",
+   61200.0
+  ]
+ ],
+ "_ghi_chu_km_hinh": "kiem_km.hinh: re.split(r\"[·+]\", str(mat))[0]; [mat (null -> \"None\"), ra]",
+ "km_split": [
+  [
+   "10·2",
+   "10"
+  ],
+  [
+   "47+noi",
+   "47"
+  ],
+  [
+   "10·2+noi",
+   "10"
+  ],
+  [
+   "nghi_ngo",
+   "nghi_ngo"
+  ],
+  [
+   "",
+   ""
+  ],
+  [
+   "5",
+   "5"
+  ],
+  [
+   "·3",
+   ""
+  ],
+  [
+   "+x",
+   ""
+  ],
+  [
+   "12·3·4",
+   "12"
+  ],
+  [
+   "Đ·1",
+   "Đ"
+  ],
+  [
+   "abc·def+ghi",
+   "abc"
+  ],
+  [
+   null,
+   "None"
+  ]
+ ],
+ "_ghi_chu_km_finditer": "kiem_km L325-326: loi = text.lower(), chu = chu.lower(); cho=[m.start() for m in re.finditer(re.escape(chu), loi)] (chỉ số CODE POINT sau lower(); chu rỗng -> []); [[loi_goc, chu_goc], {loi_lower, chu_lower, len_cp, cho, giay_mau: round(10/max(1,len(loi)),6)}]",
+ "km_finditer": [
+  [
+   [
+    "Anh ôm cô ấy, ôm chặt",
+    "ôm"
+   ],
+   {
+    "loi_lower": "anh ôm cô ấy, ôm chặt",
+    "chu_lower": "ôm",
+    "len_cp": 21,
+    "cho": [
+     4,
+     14
+    ],
+    "giay_mau": 0.47619
+   }
+  ],
+  [
+   [
+    "ĐI ĐÂU ĐÓ đi",
+    "đi"
+   ],
+   {
+    "loi_lower": "đi đâu đó đi",
+    "chu_lower": "đi",
+    "len_cp": 12,
+    "cho": [
+     0,
+     10
+    ],
+    "giay_mau": 0.833333
+   }
+  ],
+  [
+   [
+    "Xin chào xin chào",
+    "Xin"
+   ],
+   {
+    "loi_lower": "xin chào xin chào",
+    "chu_lower": "xin",
+    "len_cp": 17,
+    "cho": [
+     0,
+     9
+    ],
+    "giay_mau": 0.588235
+   }
+  ],
+  [
+   [
+    "İstanbul i̇",
+    "i"
+   ],
+   {
+    "loi_lower": "i̇stanbul i̇",
+    "chu_lower": "i",
+    "len_cp": 12,
+    "cho": [
+     0,
+     10
+    ],
+    "giay_mau": 0.833333
+   }
+  ],
+  [
+   [
+    "aaaa",
+    "aa"
+   ],
+   {
+    "loi_lower": "aaaa",
+    "chu_lower": "aa",
+    "len_cp": 4,
+    "cho": [
+     0,
+     2
+    ],
+    "giay_mau": 2.5
+   }
+  ],
+  [
+   [
+    "Lỗi Tải",
+    "tải"
+   ],
+   {
+    "loi_lower": "lỗi tải",
+    "chu_lower": "tải",
+    "len_cp": 7,
+    "cho": [
+     4
+    ],
+    "giay_mau": 1.428571
+   }
+  ],
+  [
+   [
+    "",
+    "a"
+   ],
+   {
+    "loi_lower": "",
+    "chu_lower": "a",
+    "len_cp": 0,
+    "cho": [],
+    "giay_mau": 10.0
+   }
+  ],
+  [
+   [
+    "abc",
+    ""
+   ],
+   {
+    "loi_lower": "abc",
+    "chu_lower": "",
+    "len_cp": 3,
+    "cho": [],
+    "giay_mau": 3.333333
+   }
+  ],
+  [
+   [
+    "Bạn có khoẻ không? Khoẻ.",
+    "khoẻ"
+   ],
+   {
+    "loi_lower": "bạn có khoẻ không? khoẻ.",
+    "chu_lower": "khoẻ",
+    "len_cp": 24,
+    "cho": [
+     7,
+     19
+    ],
+    "giay_mau": 0.416667
+   }
+  ],
+  [
+   [
+    "a.b a.b",
+    "a.b"
+   ],
+   {
+    "loi_lower": "a.b a.b",
+    "chu_lower": "a.b",
+    "len_cp": 7,
+    "cho": [
+     0,
+     4
+    ],
+    "giay_mau": 1.428571
+   }
+  ],
+  [
+   [
+    "Ǆ dž",
+    "ǆ"
+   ],
+   {
+    "loi_lower": "ǆ dž",
+    "chu_lower": "ǆ",
+    "len_cp": 4,
+    "cho": [
+     0
+    ],
+    "giay_mau": 2.5
+   }
+  ],
+  [
+   [
+    "cô ấy ôm ấy",
+    "ấy"
+   ],
+   {
+    "loi_lower": "cô ấy ôm ấy",
+    "chu_lower": "ấy",
+    "len_cp": 11,
+    "cho": [
+     3,
+     9
+    ],
+    "giay_mau": 0.909091
+   }
+  ],
+  [
+   [
+    "😀 ôm 😀 ôm",
+    "ôm"
+   ],
+   {
+    "loi_lower": "😀 ôm 😀 ôm",
+    "chu_lower": "ôm",
+    "len_cp": 9,
+    "cho": [
+     2,
+     7
+    ],
+    "giay_mau": 1.111111
+   }
+  ],
+  [
+   [
+    "ẤY ấy",
+    "ấy"
+   ],
+   {
+    "loi_lower": "ấy ấy",
+    "chu_lower": "ấy",
+    "len_cp": 5,
+    "cho": [
+     0,
+     3
+    ],
+    "giay_mau": 2.0
+   }
+  ],
+  [
+   [
+    "ß SS ss",
+    "ss"
+   ],
+   {
+    "loi_lower": "ß ss ss",
+    "chu_lower": "ss",
+    "len_cp": 7,
+    "cho": [
+     2,
+     5
+    ],
+    "giay_mau": 1.428571
+   }
+  ]
+ ],
+ "_ghi_chu_bo_dau": "kiem_b5.bo_dau = lower, NFD, đ->d (đ sau lower; Đ đã thành đ), bỏ dấu Mn; [vào, ra]",
+ "bo_dau": [
+  [
+   "Nguyễn Văn Đức",
+   "nguyen van duc"
+  ],
+  [
+   "ĐẶNG",
+   "dang"
+  ],
+  [
+   "đ",
+   "d"
+  ],
+  [
+   "Đ",
+   "d"
+  ],
+  [
+   "Ơ Ư Ă Â Ê Ô",
+   "o u a a e o"
+  ],
+  [
+   "Mẹ",
+   "me"
+  ],
+  [
+   "ǅ",
+   "ǆ"
+  ],
+  [
+   "ß",
+   "ß"
+  ],
+  [
+   "İ",
+   "i"
+  ],
+  [
+   "abcXYZ019",
+   "abcxyz019"
+  ],
+  [
+   "",
+   ""
+  ],
+  [
+   "Trần  Thị-Bích_Ngọc",
+   "tran  thi-bich_ngoc"
+  ],
+  [
+   "Á Ả Ã Ạ",
+   "a a a a"
+  ],
+  [
+   "ﬃ",
+   "ﬃ"
+  ],
+  [
+   "½",
+   "½"
+  ],
+  [
+   "Nền (cũ)",
+   "nen (cu)"
+  ],
+  [
+   "Nhà Thờ Đức Bà",
+   "nha tho duc ba"
+  ]
+ ],
+ "_ghi_chu_mat_cam_bo_dau": "mat_cam._bo_dau = NFD(str(s).lower()) rồi đ->d (thứ tự KHÁC bo_dau của b5: ở đây replace sau NFD); [vào, ra]",
+ "mat_cam_bo_dau": [
+  [
+   "Nguyễn Văn Đức",
+   "nguyen van duc"
+  ],
+  [
+   "ĐẶNG",
+   "dang"
+  ],
+  [
+   "đ",
+   "d"
+  ],
+  [
+   "Đ",
+   "d"
+  ],
+  [
+   "Ơ Ư Ă Â Ê Ô",
+   "o u a a e o"
+  ],
+  [
+   "Mẹ",
+   "me"
+  ],
+  [
+   "ǅ",
+   "ǆ"
+  ],
+  [
+   "ß",
+   "ß"
+  ],
+  [
+   "İ",
+   "i"
+  ],
+  [
+   "abcXYZ019",
+   "abcxyz019"
+  ],
+  [
+   "",
+   ""
+  ],
+  [
+   "Trần  Thị-Bích_Ngọc",
+   "tran  thi-bich_ngoc"
+  ],
+  [
+   "Á Ả Ã Ạ",
+   "a a a a"
+  ],
+  [
+   "ﬃ",
+   "ﬃ"
+  ],
+  [
+   "½",
+   "½"
+  ],
+  [
+   "Nền (cũ)",
+   "nen (cu)"
+  ],
+  [
+   "Nhà Thờ Đức Bà",
+   "nha tho duc ba"
+  ]
+ ],
+ "_ghi_chu_chuan_vai": "kiem_b5.chuan_vai (L55-56): bỏ \"(...)\" trừ khi có \"nen\" (sau bo_dau), bo_dau, bỏ ký tự không [a-z0-9]; [vào, ra]",
+ "chuan_vai": [
+  [
+   "Bạn gái",
+   "bangai"
+  ],
+  [
+   "Đức Anh (nền)",
+   "ducanh"
+  ],
+  [
+   "Ông Ba (cũ)",
+   "ongbacu"
+  ],
+  [
+   "Cô Lan (Nền) x",
+   "colanx"
+  ],
+  [
+   "A (NỀN)",
+   "a"
+  ],
+  [
+   "A (nen b)",
+   "a"
+  ],
+  [
+   "Mẹ (1) (2)",
+   "me12"
+  ],
+  [
+   "chú  Tư-2",
+   "chutu2"
+  ],
+  [
+   "",
+   ""
+  ],
+  [
+   "(x)",
+   "x"
+  ],
+  [
+   "Khách (nền",
+   "khachnen"
+  ],
+  [
+   "Đ-Đ",
+   "dd"
+  ],
+  [
+   "A(b)(nền)(c)",
+   "abc"
+  ],
+  [
+   "Người bán hàng ((a)b)",
+   "nguoibanhangab"
+  ]
+ ],
+ "_ghi_chu_ten_canh_bao": "kiem_b5.ten_canh_bao = re.findall(r\"⚠\\s*([a-z_]+)\", s); [vào, list]",
+ "ten_canh_bao": [
+  [
+   "⚠ chay_nhanh, ⚠vay_tay ⚠  nghi_ngo",
+   [
+    "chay_nhanh",
+    "vay_tay",
+    "nghi_ngo"
+   ]
+  ],
+  [
+   "không có",
+   []
+  ],
+  [
+   "⚠ Chay",
+   []
+  ],
+  [
+   "⚠\tabc_1 ⚠x",
+   [
+    "abc_",
+    "x"
+   ]
+  ],
+  [
+   "⚠⚠ab",
+   [
+    "ab"
+   ]
+  ],
+  [
+   "⚠ đi",
+   []
+  ],
+  [
+   "⚠ a_b_c ⚠ d",
+   [
+    "a_b_c",
+    "d"
+   ]
+  ],
+  [
+   "⚠",
+   []
+  ],
+  [
+   "⚠ _a",
+   [
+    "_a"
+   ]
+  ]
+ ],
+ "_ghi_chu_b5_K1": "L149 re.search(r\"V4|tap_moi|tập mới\", s) is not None; L151 re.search(r\"Đã quét|chưa kiểm|CHƯA KIỂM\", s) is not None; [vào, bool]",
+ "b5_k1_v4": [
+  [
+   "V4.2 chạy",
+   true
+  ],
+  [
+   "tap_moi_1",
+   true
+  ],
+  [
+   "tập mới",
+   true
+  ],
+  [
+   "TẬP MỚI",
+   false
+  ],
+  [
+   "tap moi",
+   false
+  ],
+  [
+   "v4",
+   false
+  ],
+  [
+   "Tập Mới",
+   false
+  ],
+  [
+   "xV4",
+   true
+  ],
+  [
+   "",
+   false
+  ]
+ ],
+ "b5_k1_quet": [
+  [
+   "Đã quét place",
+   true
+  ],
+  [
+   "đã quét",
+   false
+  ],
+  [
+   "chưa kiểm",
+   true
+  ],
+  [
+   "CHƯA KIỂM",
+   true
+  ],
+  [
+   "Chưa kiểm",
+   false
+  ],
+  [
+   "ĐÃ QUÉT",
+   false
+  ],
+  [
+   "x chưa kiểm y",
+   true
+  ],
+  [
+   "",
+   false
+  ]
+ ],
+ "_ghi_chu_b5_fullmatch_cau": "L177/L256 re.fullmatch(r\"c?\\d{1,3}\", s) is not None; (\\d Unicode: gồm chữ số Ả Rập-Ấn ١); [vào, bool]",
+ "b5_fullmatch_cau": [
+  [
+   "c1",
+   true
+  ],
+  [
+   "12",
+   true
+  ],
+  [
+   "c123",
+   true
+  ],
+  [
+   "1234",
+   false
+  ],
+  [
+   "c",
+   false
+  ],
+  [
+   "",
+   false
+  ],
+  [
+   "C5",
+   false
+  ],
+  [
+   "c12a",
+   false
+  ],
+  [
+   " 5",
+   false
+  ],
+  [
+   "007",
+   true
+  ],
+  [
+   "c٣",
+   true
+  ],
+  [
+   "٣",
+   true
+  ],
+  [
+   "5\n",
+   false
+  ],
+  [
+   "cc1",
+   false
+  ]
+ ],
+ "_ghi_chu_b5_dat": "L184 re.match(r\"ĐẠT(?![\\w])\", NFC(s).strip(\"* \")) is not None; [vào, bool]",
+ "b5_dat": [
+  [
+   "ĐẠT",
+   true
+  ],
+  [
+   "**ĐẠT**",
+   true
+  ],
+  [
+   "ĐẠT (ok)",
+   true
+  ],
+  [
+   "ĐẠTX",
+   false
+  ],
+  [
+   "ĐẠT_",
+   false
+  ],
+  [
+   "ĐẠT.",
+   true
+  ],
+  [
+   "LỖI",
+   false
+  ],
+  [
+   "đạt",
+   false
+  ],
+  [
+   "ĐẠ̣T",
+   false
+  ],
+  [
+   "ĐĂT",
+   false
+  ],
+  [
+   "* ĐẠT *",
+   true
+  ],
+  [
+   "ĐẠTà",
+   false
+  ],
+  [
+   "ĐẠT1",
+   false
+  ],
+  [
+   "ĐẠT-",
+   true
+  ],
+  [
+   "",
+   false
+  ],
+  [
+   "x ĐẠT",
+   false
+  ],
+  [
+   "ĐẠT",
+   true
+  ]
+ ],
+ "_ghi_chu_b5_dong": "L191: [w for w in re.findall(r\"[A-Za-z]\\w*_?\\w*\", re.sub(r\"\\(.*?\\)\", \"\", hd)) if \"⚠\"+w not in hd.replace(\"⚠ \", \"⚠\")] nếu hd không trong (\"\", \"—\", \"-\") else []; [hd, list]",
+ "b5_dong": [
+  [
+   "nhay_nhanh ⚠vay_tay",
+   [
+    "nhay_nhanh"
+   ]
+  ],
+  [
+   "chay (nhanh) ⚠ ngoi_xuong",
+   [
+    "chay"
+   ]
+  ],
+  [
+   "—",
+   []
+  ],
+  [
+   "-",
+   []
+  ],
+  [
+   "",
+   []
+  ],
+  [
+   "đi bộ lùi",
+   [
+    "i",
+    "bộ",
+    "lùi"
+   ]
+  ],
+  [
+   "a_b c ⚠c",
+   [
+    "a_b"
+   ]
+  ],
+  [
+   "x1 y_2 z",
+   [
+    "x1",
+    "y_2",
+    "z"
+   ]
+  ],
+  [
+   "Run Walk (1) ⚠Walk",
+   [
+    "Run"
+   ]
+  ],
+  [
+   "chào ⚠chao_tay thêm",
+   [
+    "chào",
+    "thêm"
+   ]
+  ],
+  [
+   "a (b (c) d) e",
+   [
+    "a",
+    "d",
+    "e"
+   ]
+  ],
+  [
+   "tay_phải·1 ⚠ tay_trái",
+   [
+    "tay_phải"
+   ]
+  ]
+ ],
+ "_ghi_chu_b5_ma": "L192 set(re.findall(r\"(?<![\\d·])\\d{2,3}(?!\\d)\", s)) -> list sắp tăng dần theo chuỗi; [vào, list]",
+ "b5_ma": [
+  [
+   "47·2",
+   [
+    "47"
+   ]
+  ],
+  [
+   "10",
+   [
+    "10"
+   ]
+  ],
+  [
+   "10·2→nghi_ngo·1",
+   [
+    "10"
+   ]
+  ],
+  [
+   "5",
+   []
+  ],
+  [
+   "1234",
+   []
+  ],
+  [
+   "123",
+   [
+    "123"
+   ]
+  ],
+  [
+   "12 34 567",
+   [
+    "12",
+    "34",
+    "567"
+   ]
+  ],
+  [
+   "·47 47",
+   [
+    "47"
+   ]
+  ],
+  [
+   "TFE_47",
+   [
+    "47"
+   ]
+  ],
+  [
+   "47-x",
+   [
+    "47"
+   ]
+  ],
+  [
+   "",
+   []
+  ],
+  [
+   "3.14 22",
+   [
+    "14",
+    "22"
+   ]
+  ],
+  [
+   "١٢٣ 45",
+   [
+    "45",
+    "١٢٣"
+   ]
+  ],
+  [
+   "47,47,48",
+   [
+    "47",
+    "48"
+   ]
+  ],
+  [
+   "a99b",
+   [
+    "99"
+   ]
+  ]
+ ],
+ "_ghi_chu_b5_xuly": "L198 re.search(re.escape(w)+r\"[^\\n]*(→|thay|anim mới|đã làm)\", text) is not None; [[w, text], bool]",
+ "b5_xuly": [
+  [
+   [
+    "vay_tay",
+    "vay_tay → vẫy"
+   ],
+   true
+  ],
+  [
+   [
+    "vay_tay",
+    "vay_tay\n→ x"
+   ],
+   false
+  ],
+  [
+   [
+    "a.b",
+    "a.b thay"
+   ],
+   true
+  ],
+  [
+   [
+    "a.b",
+    "axb thay"
+   ],
+   false
+  ],
+  [
+   [
+    "x",
+    "x anim mới"
+   ],
+   true
+  ],
+  [
+   [
+    "x",
+    "x Đã làm"
+   ],
+   false
+  ],
+  [
+   [
+    "x",
+    "x đã làm"
+   ],
+   true
+  ],
+  [
+   [
+    "x",
+    ""
+   ],
+   false
+  ],
+  [
+   [
+    "hi",
+    "hi chào anim mới\nthay"
+   ],
+   true
+  ],
+  [
+   [
+    "Đ",
+    "Đ → d"
+   ],
+   true
+  ],
+  [
+   [
+    "(a)",
+    "(a) thay"
+   ],
+   true
+  ]
+ ],
+ "_ghi_chu_b5_k7": "L239 re.search(r\"khối xám\\s*\\**\\s*TẠM|khoi_xam.*tam\", s, re.I) is not None (. không khớp \\n); [vào, bool]",
+ "b5_k7": [
+  [
+   "khối xám TẠM",
+   true
+  ],
+  [
+   "khối xám **TẠM",
+   true
+  ],
+  [
+   "khối xám  ** TẠM",
+   true
+  ],
+  [
+   "Khối Xám tạm",
+   true
+  ],
+  [
+   "khoi_xam_tam",
+   true
+  ],
+  [
+   "khoi_xam x tam",
+   true
+  ],
+  [
+   "khoi_xam\ntam",
+   false
+  ],
+  [
+   "khối xám thật",
+   false
+  ],
+  [
+   "KHỐI XÁM  TẠM",
+   true
+  ],
+  [
+   "khối xám\nTẠM",
+   true
+  ],
+  [
+   "",
+   false
+  ],
+  [
+   "khoi_xamtam",
+   true
+  ]
+ ],
+ "_ghi_chu_chuan_ma": "mat_cam.chuan_ma (fullmatch [A-Za-z_\\- ]*?(\\d{1,3})(?:[·.\\-_ ].*)?) -> str(int(số)) hoặc null; [vào, ra]",
+ "chuan_ma": [
+  [
+   "47",
+   "47"
+  ],
+  [
+   "07",
+   "7"
+  ],
+  [
+   7,
+   "7"
+  ],
+  [
+   "TFE_47",
+   "47"
+  ],
+  [
+   "47·2",
+   "47"
+  ],
+  [
+   "tfe-47-x",
+   "47"
+  ],
+  [
+   " 47 ",
+   "47"
+  ],
+  [
+   "",
+   null
+  ],
+  [
+   "abc",
+   null
+  ],
+  [
+   "1234",
+   null
+  ],
+  [
+   "12.5",
+   "12"
+  ],
+  [
+   "0",
+   "0"
+  ],
+  [
+   "000",
+   "0"
+  ],
+  [
+   "Mặt 12",
+   null
+  ],
+  [
+   "x_7_y",
+   "7"
+  ],
+  [
+   "47·",
+   "47"
+  ],
+  [
+   "TFE 3 b",
+   "3"
+  ],
+  [
+   "9\n",
+   "9"
+  ],
+  [
+   "đ5",
+   null
+  ],
+  [
+   "007·1",
+   "7"
+  ]
+ ],
+ "_ghi_chu_ma_so_tu_o": "mat_cam.ma_so_tu_o: tách [→ , / ;], phần trước · , chuan_ma nếu có chữ số; [vào, list]",
+ "ma_so_tu_o": [
+  [
+   "10·2→nghi_ngo·1",
+   [
+    "10"
+   ]
+  ],
+  [
+   "47",
+   [
+    "47"
+   ]
+  ],
+  [
+   "7,8/9;10",
+   [
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  ],
+  [
+   "abc",
+   []
+  ],
+  [
+   "",
+   []
+  ],
+  [
+   "47·2",
+   [
+    "47"
+   ]
+  ],
+  [
+   "TFE_47→TFE_5",
+   [
+    "47",
+    "5"
+   ]
+  ],
+  [
+   "12→x→3",
+   [
+    "12",
+    "3"
+   ]
+  ],
+  [
+   "1·1,2·2",
+   [
+    "1",
+    "2"
+   ]
+  ],
+  [
+   "nghi_ngo",
+   []
+  ],
+  [
+   "5,abc,6",
+   [
+    "5",
+    "6"
+   ]
+  ],
+  [
+   " 8 ; 9 ",
+   [
+    "8",
+    "9"
+   ]
+  ]
+ ],
+ "_ghi_chu_mat_cam_tim": "mat_cam.tim(chuoi, ma_cam=list mã): regex động sắp theo độ dài giảm, sorted(set(findall)); [[chuoi, ma_cam], list]",
+ "mat_cam_tim": [
+  [
+   [
+    "mặt 64",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "64"
+   ]
+  ],
+  [
+   [
+    "64·2",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "64"
+   ]
+  ],
+  [
+   [
+    "TFE_64",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "64"
+   ]
+  ],
+  [
+   [
+    "164",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   []
+  ],
+  [
+   [
+    "64.5",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   []
+  ],
+  [
+   [
+    "1.64",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   []
+  ],
+  [
+   [
+    "64-nguoi-tre",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "64"
+   ]
+  ],
+  [
+   [
+    "25 28 25",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "25",
+    "28"
+   ]
+  ],
+  [
+   [
+    "·64",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   []
+  ],
+  [
+   [
+    "x64x",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "64"
+   ]
+  ],
+  [
+   [
+    "",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   []
+  ],
+  [
+   [
+    "64",
+    []
+   ],
+   []
+  ],
+  [
+   [
+    "47 4 47a 12 123",
+    [
+     "47",
+     "4",
+     "47a",
+     "12",
+     "123"
+    ]
+   ],
+   [
+    "12",
+    "123",
+    "4",
+    "47",
+    "47a"
+   ]
+  ],
+  [
+   [
+    "4747",
+    [
+     "47",
+     "4",
+     "47a",
+     "12",
+     "123"
+    ]
+   ],
+   []
+  ],
+  [
+   [
+    "4,47",
+    [
+     "47",
+     "4",
+     "47a",
+     "12",
+     "123"
+    ]
+   ],
+   [
+    "4",
+    "47"
+   ]
+  ],
+  [
+   [
+    "123.4 12.",
+    [
+     "47",
+     "4",
+     "47a",
+     "12",
+     "123"
+    ]
+   ],
+   [
+    "12"
+   ]
+  ],
+  [
+   [
+    "a47",
+    [
+     "47",
+     "4",
+     "47a",
+     "12",
+     "123"
+    ]
+   ],
+   [
+    "47"
+   ]
+  ],
+  [
+   [
+    1234,
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   []
+  ],
+  [
+   [
+    null,
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   []
+  ],
+  [
+   [
+    ".64",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "64"
+   ]
+  ],
+  [
+   [
+    "64.",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "64"
+   ]
+  ],
+  [
+   [
+    "64.x",
+    [
+     "25",
+     "28",
+     "29",
+     "64",
+     "69",
+     "74"
+    ]
+   ],
+   [
+    "64"
+   ]
+  ]
+ ],
+ "_ghi_chu_lop_mat": "loi_kit.lop_mat(tep): mp {tên tệp: nội dung}; mat_rect*: dòng \"@tuoi n k:v ...\" -> {tuoi: sorted(khoá trước \":\" của p[2:])}; mat_clip*: re.match(r\"(\\d{2,3}) \", dòng) -> sorted(mã); ra {\"rect\":..., \"clip\":...}",
+ "lop_mat": [
+  [
+   {
+    "mat_rect_a.txt": "@nguoi-tre 3 10:1 11:2 x:3\n@tre-em 1 5:1\nrác\n@tho 2 a b:c",
+    "mat_clip.txt": "47 abc\n5 x\n123 y\n1234 z\n 99 q"
+   },
+   {
+    "rect": {
+     "nguoi-tre": [
+      "10",
+      "11",
+      "x"
+     ],
+     "tre-em": [
+      "5"
+     ],
+     "tho": [
+      "b"
+     ]
+    },
+    "clip": [
+     "123",
+     "47"
+    ]
+   }
+  ],
+  [
+   {},
+   {
+    "rect": {},
+    "clip": []
+   }
+  ],
+  [
+   {
+    "khac.txt": "@a 1 2:3"
+   },
+   {
+    "rect": {},
+    "clip": []
+   }
+  ],
+  [
+   {
+    "mat_rect.txt": "@a 1 k:1\n@a 2 m:2 :3"
+   },
+   {
+    "rect": {
+     "a": [
+      "",
+      "k",
+      "m"
+     ]
+    },
+    "clip": []
+   }
+  ],
+  [
+   {
+    "mat_clip_1.txt": "10 a\n10 b\n99\n99 "
+   },
+   {
+    "rect": {},
+    "clip": [
+     "10",
+     "99"
+    ]
+   }
+  ]
+ ],
+ "_ghi_chu_km_nguong": "hằng L20-41 của tools/v32/km/kiem_km.py (tuple -> mảng, dict giữ khoá); KIEM_KM.NGUONG phải bằng đúng",
+ "km_nguong": {
+  "BAN_T1": 2,
+  "DIEM_MAT": 9,
+  "HUONG_MIN": 0.26,
+  "TAY_VUA": [
+   2,
+   2
+  ],
+  "TAY_NANG": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    6
+   ]
+  ],
+  "TAY_15": [
+   [
+    [
+     6,
+     3
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "CHE_MAX": 0.35,
+  "SAN_VUA": 0.15,
+  "SAN_NANG": 0.3,
+  "SAN_KHUNG": 3,
+  "NHAY": {
+   "nhay_lui": 1.2
+  },
+  "LUN_VUA": 0.25,
+  "LUN_NANG": 0.45,
+  "LUN_HAI_VAI": 0.2,
+  "MIEN_DE_XUAT": [
+   "khoanh_tay",
+   "chi_nguc",
+   "gai_dau"
+  ],
+  "KHOI": [
+   "Torso",
+   "Head",
+   "Left Arm",
+   "Right Arm",
+   "Left Leg",
+   "Right Leg"
+  ],
+  "CAP_TRONG": [
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "NHIP_BIEN": 0.05,
+  "NHIP_TRE": 0.25,
+  "TEN_TAY": [
+   "Left Arm",
+   "Right Arm",
+   "TayAo"
+  ],
+  "LOI_SOM": 0.5,
+  "LOI_TRE": 0.4,
+  "LOI_VANG": 0.2,
+  "CAM_DAU": 0.2,
+  "CAM_THAN": 0.35,
+  "CAM_KHUNG": 3,
+  "CAM_DAU_CO": 0.85,
+  "CAM_BO": [
+   "TayAo",
+   "NapTay",
+   "RUY_BANG",
+   "Vong",
+   "GangTay"
+  ]
+ }
+}

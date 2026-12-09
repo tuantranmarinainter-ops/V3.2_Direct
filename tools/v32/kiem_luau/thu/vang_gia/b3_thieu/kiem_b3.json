@@ -1,0 +1,92 @@
+{
+ "muc": [
+  {
+   "ten": "số đo thế giới B3",
+   "do": null,
+   "nguong": "có",
+   "dat": false,
+   "thieu": "thiếu b3/do/do_b3.json (xuất bằng tools/v32/kiem/do_b3.luau)"
+  },
+  {
+   "ten": "khối xám giữ chỗ so với B2",
+   "do": null,
+   "nguong": "<= 0.15",
+   "dat": false,
+   "thieu": "thiếu b3/do_sau.json khoá \"khoi\" (+ b2/khoi_xam.json) (xuất bằng tools/v32/kiem/do_b3.luau (cfg.khoi_ten))"
+  },
+  {
+   "ten": "số loại / số món trong bán kính 150 (ĐẦY ĐỦ)",
+   "do": null,
+   "nguong": ">= 30 loại, >= 150 món",
+   "dat": false
+  },
+  {
+   "ten": "part xám trơn / part nhìn thấy",
+   "do": null,
+   "nguong": "<= 5%",
+   "dat": false
+  },
+  {
+   "ten": "vật liệu: số loại Material; Decal + Texture + SurfaceAppearance",
+   "do": null,
+   "nguong": ">= 8 vật liệu, >= 150",
+   "dat": false
+  },
+  {
+   "ten": "Cobblestone hoặc Pavement phủ mặt đường",
+   "do": null,
+   "nguong": ">= 80%",
+   "dat": false,
+   "thieu": "thiếu b3/do_sau.json khoá \"duong_phu\" (xuất bằng tools/v32/kiem/do_b3.luau (cfg.duong))"
+  },
+  {
+   "ten": "terrain",
+   "do": null,
+   "nguong": ">= 3 vật liệu, đồi >= 30 stud ở >= 3 hướng",
+   "dat": false,
+   "thieu": "thiếu b3/do_sau.json khoá \"terrain\" (xuất bằng tools/v32/kiem/do_b3.luau)"
+  },
+  {
+   "ten": "chân trời: 5 máy x 36 hướng, tia 400 stud chạm",
+   "do": null,
+   "nguong": ">= 80% chạm, đủ 180 tia",
+   "dat": false
+  },
+  {
+   "ten": "nhà cốt truyện >= 40 part",
+   "do": null,
+   "nguong": ">= 40",
+   "dat": false,
+   "thieu": "thiếu b3/do_sau.json khoá \"b3.nha\" (xuất bằng tools/v32/kiem/do_b3.luau (cfg.nha))"
+  },
+  {
+   "ten": "chữ: TextLabel có dấu mà font thiếu tiếng Việt",
+   "do": null,
+   "nguong": "0 lỗi",
+   "dat": false
+  },
+  {
+   "ten": "ô trống: ô 20x20 bán kính 120 có < 3 món",
+   "do": null,
+   "nguong": "<= 25% số ô",
+   "dat": false,
+   "thieu": "thiếu b3/do_sau.json khoá \"o_trong\" (xuất bằng tools/v32/kiem/do_b3.luau)"
+  },
+  {
+   "ten": "B3.901 B3 làm sau KM (số đo B3 mới hơn km/video_nhap.mp4)",
+   "do": null,
+   "nguong": "> 0 s",
+   "dat": false
+  },
+  {
+   "ten": "B3.902 mảng chồng cả map sau khi lắp (NẶNG); có đo trước khi lắp; đo sau lần đo thế giới",
+   "do": null,
+   "nguong": "0 cặp, 0 trùng, có đo trước, đo lại sau cùng",
+   "dat": false,
+   "thieu": "thiếu b3/do/do_chong.json (xuất bằng tools/v32/kiem/do_chong.luau, kieu=\"chong\")"
+  }
+ ],
+ "nguon_do": {
+  "b2/khoi_xam.json": "có"
+ }
+}

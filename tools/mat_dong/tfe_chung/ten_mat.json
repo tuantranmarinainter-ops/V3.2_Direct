@@ -1,0 +1,436 @@
+{
+ "nguon": "Tuan Emotion Face: data.json + phan-dien/pd18-data.json, áp quyet-dinh.json (24/11/2026)",
+ "bo": [
+  "25",
+  "28",
+  "29"
+ ],
+ "tuoi": [
+  "tre-em",
+  "nguoi-tre",
+  "trung-nien",
+  "cao-tuoi"
+ ],
+ "ma": {
+  "00": {
+   "ten": "Bình thường",
+   "bo": "anime"
+  },
+  "01": {
+   "ten": "Ơ thờ",
+   "bo": "anime"
+  },
+  "02": {
+   "ten": "Cười răng thỏ",
+   "bo": "anime"
+  },
+  "03": {
+   "ten": "Cười ra nước mắt",
+   "bo": "anime"
+  },
+  "04": {
+   "ten": "Phấn khích",
+   "bo": "anime"
+  },
+  "05": {
+   "ten": "Nài nỉ (mắt long lanh)",
+   "bo": "anime"
+  },
+  "06": {
+   "ten": "Buồn rưng rưng",
+   "bo": "anime"
+  },
+  "07": {
+   "ten": "Kinh hãi",
+   "bo": "anime"
+  },
+  "08": {
+   "ten": "Quê đỏ mặt",
+   "bo": "anime"
+  },
+  "09": {
+   "ten": "Rén, đổ mồ hôi",
+   "bo": "anime"
+  },
+  "10": {
+   "ten": "Hoảng sợ",
+   "bo": "anime"
+  },
+  "11": {
+   "ten": "Sốc há hốc",
+   "bo": "anime"
+  },
+  "12": {
+   "ten": "La hét Cái gì thế này, Trời ơi",
+   "bo": "anime"
+  },
+  "13": {
+   "ten": "Mệt mỏi",
+   "bo": "anime"
+  },
+  "14": {
+   "ten": "Nghiến răng tức giận",
+   "bo": "anime"
+  },
+  "15": {
+   "ten": "Quát",
+   "bo": "anime"
+  },
+  "16": {
+   "ten": "Nghi ngờ",
+   "bo": "anime"
+  },
+  "17": {
+   "ten": "Bối rối, What?",
+   "bo": "anime"
+  },
+  "18": {
+   "ten": "Cười đắc ý",
+   "bo": "anime"
+  },
+  "19": {
+   "ten": "Bĩu môi nghi ngờ",
+   "bo": "anime"
+  },
+  "20": {
+   "ten": "Nhe răng cười gượng",
+   "bo": "anime"
+  },
+  "21": {
+   "ten": "Kiệt sức",
+   "bo": "anime"
+  },
+  "22": {
+   "ten": "Ngơ ngác",
+   "bo": "anime"
+  },
+  "23": {
+   "ten": "Buồn ngủ",
+   "bo": "anime"
+  },
+  "24": {
+   "ten": "Nghi ngờ 1 điều gì đó",
+   "bo": "anime"
+  },
+  "26": {
+   "ten": "Ngẫm nghĩ",
+   "bo": "anime"
+  },
+  "27": {
+   "ten": "Thiệt hả?",
+   "bo": "anime"
+  },
+  "30": {
+   "ten": "Đảo mắt",
+   "bo": "anime"
+  },
+  "31": {
+   "ten": "Bán tín bán nghi",
+   "bo": "anime"
+  },
+  "32": {
+   "ten": "Nhịn cười",
+   "bo": "anime"
+  },
+  "33": {
+   "ten": "Im lặng khó xử",
+   "bo": "anime"
+  },
+  "34": {
+   "ten": "Thì thầm",
+   "bo": "anime"
+  },
+  "35": {
+   "ten": "Thở phào",
+   "bo": "anime"
+  },
+  "36": {
+   "ten": "Nháy mắt",
+   "bo": "anime"
+  },
+  "37": {
+   "ten": "Lạnh run",
+   "bo": "anime"
+  },
+  "38": {
+   "ten": "Gắng sức",
+   "bo": "anime"
+  },
+  "39": {
+   "ten": "Khó chịu",
+   "bo": "anime"
+  },
+  "40": {
+   "ten": "Sững sờ",
+   "bo": "anime"
+  },
+  "41": {
+   "ten": "Cười toát mồ hôi",
+   "bo": "anime"
+  },
+  "42": {
+   "ten": "Cười tủm tỉm má hồng",
+   "bo": "anime"
+  },
+  "43": {
+   "ten": "Mắt trái tim",
+   "bo": "anime"
+  },
+  "44": {
+   "ten": "Chu môi hôn",
+   "bo": "anime"
+  },
+  "45": {
+   "ten": "Gửi nụ hôn",
+   "bo": "anime"
+  },
+  "46": {
+   "ten": "Cười nham hiểm",
+   "bo": "anime"
+  },
+  "47": {
+   "ten": "Lè lưỡi",
+   "bo": "anime"
+  },
+  "48": {
+   "ten": "Nháy mắt lè lưỡi",
+   "bo": "anime"
+  },
+  "49": {
+   "ten": "Liếm môi",
+   "bo": "anime"
+  },
+  "50": {
+   "ten": "Chảy nước miếng",
+   "bo": "anime"
+  },
+  "51": {
+   "ten": "Mắt hình tiền",
+   "bo": "anime"
+  },
+  "52": {
+   "ten": "Phì hơi qua mũi",
+   "bo": "anime"
+  },
+  "53": {
+   "ten": "Giận đỏ mặt",
+   "bo": "anime"
+  },
+  "54": {
+   "ten": "Đang ngủ",
+   "bo": "anime"
+  },
+  "55": {
+   "ten": "Choáng váng",
+   "bo": "anime"
+  },
+  "56": {
+   "ten": "Chóng mặt mắt xoáy",
+   "bo": "anime"
+  },
+  "57": {
+   "ten": "Buồn nôn",
+   "bo": "anime"
+  },
+  "58": {
+   "ten": "Mắt ngôi sao",
+   "bo": "anime"
+  },
+  "59": {
+   "ten": "Mặt nhí nhố",
+   "bo": "anime"
+  },
+  "60": {
+   "ten": "Thâm quầng",
+   "bo": "anime"
+  },
+  "61": {
+   "ten": "Nóng bức",
+   "bo": "anime"
+  },
+  "62": {
+   "ten": "Lơ mơ",
+   "bo": "anime"
+  },
+  "63": {
+   "ten": "Giả vờ vô tội",
+   "bo": "anime"
+  },
+  "65": {
+   "ten": "Chợt hiểu ra",
+   "bo": "anime"
+  },
+  "66": {
+   "ten": "Chột dạ bị bắt quả tang",
+   "bo": "anime"
+  },
+  "67": {
+   "ten": "Nghiến răng cười xã giao",
+   "bo": "anime"
+  },
+  "68": {
+   "ten": "Nén giận",
+   "bo": "anime"
+  },
+  "70": {
+   "ten": "Ghen tị",
+   "bo": "anime"
+  },
+  "71": {
+   "ten": "Quyết tâm (nhìn thẳng)",
+   "bo": "anime"
+  },
+  "72": {
+   "ten": "Áy náy, muốn xin lỗi",
+   "bo": "anime"
+  },
+  "73": {
+   "ten": "Mong chờ kết quả",
+   "bo": "anime"
+  },
+  "75": {
+   "ten": "Trơn (vô cảm)",
+   "bo": "anime"
+  },
+  "76": {
+   "ten": "Mắt lấp lánh",
+   "bo": "anime"
+  },
+  "77": {
+   "ten": "Miệng mèo :3",
+   "bo": "anime"
+  },
+  "78": {
+   "ten": "Khóc thác",
+   "bo": "anime"
+  },
+  "79": {
+   "ten": "Mắt T_T",
+   "bo": "anime"
+  },
+  "80": {
+   "ten": "Ngủ có Bong bóng mũi hài hước",
+   "bo": "anime"
+  },
+  "81": {
+   "ten": "Răng nhọn quát",
+   "bo": "anime"
+  },
+  "82": {
+   "ten": "Mắt bóng tối",
+   "bo": "anime"
+  },
+  "83": {
+   "ten": "Chibi la làng",
+   "bo": "anime"
+  },
+  "84": {
+   "ten": "Đỏ mặt bốc hơi",
+   "bo": "anime"
+  },
+  "85": {
+   "ten": "Xấu hổ nhắm chặt",
+   "bo": "anime"
+  },
+  "86": {
+   "ten": "Vạch dọc trán",
+   "bo": "anime"
+  },
+  "87": {
+   "ten": "Mắt trắng sốc",
+   "bo": "anime"
+  },
+  "88": {
+   "ten": "Sốc Hàm rớt",
+   "bo": "anime"
+  },
+  "89": {
+   "ten": "Mặt xanh tái",
+   "bo": "anime"
+  },
+  "90": {
+   "ten": "Mắt -_-",
+   "bo": "anime"
+  },
+  "91": {
+   "ten": "Kính loé cười gian xảo",
+   "bo": "anime"
+  },
+  "92": {
+   "ten": "Gân bực kìm nén",
+   "bo": "anime"
+  },
+  "93": {
+   "ten": "Tử tế giả tạo",
+   "bo": "phan-dien"
+  },
+  "94": {
+   "ten": "Nhìn ra sơ hở",
+   "bo": "phan-dien"
+  },
+  "95": {
+   "ten": "Ra hiệu kín",
+   "bo": "phan-dien"
+  },
+  "96": {
+   "ten": "Thấy đối thủ mắc bẫy",
+   "bo": "phan-dien"
+  },
+  "97": {
+   "ten": "Khinh ra mặt",
+   "bo": "phan-dien"
+  },
+  "98": {
+   "ten": "Cười để dọa",
+   "bo": "phan-dien"
+  },
+  "99": {
+   "ten": "Lạnh mặt khi ra lệnh",
+   "bo": "phan-dien"
+  },
+  "100": {
+   "ten": "Nụ cười tắt ngấm",
+   "bo": "phan-dien"
+  },
+  "101": {
+   "ten": "Hoảng nhưng cố giữ uy",
+   "bo": "phan-dien"
+  },
+  "102": {
+   "ten": "Hù bật mặt",
+   "bo": "phan-dien"
+  },
+  "104": {
+   "ten": "Gằn lời cảnh cáo",
+   "bo": "phan-dien"
+  },
+  "105": {
+   "ten": "Thì thầm đe dọa",
+   "bo": "phan-dien"
+  },
+  "110": {
+   "ten": "Cười khẩy vào mặt",
+   "bo": "phan-dien"
+  },
+  "113": {
+   "ten": "Cười hùa, liếc đồng bọn",
+   "bo": "phan-dien"
+  },
+  "119": {
+   "ten": "Ra lệnh cụt lủn",
+   "bo": "phan-dien"
+  },
+  "125": {
+   "ten": "Sượng mặt khi bị cãi",
+   "bo": "phan-dien"
+  },
+  "127": {
+   "ten": "Quát dồn hai nhịp",
+   "bo": "phan-dien"
+  },
+  "131": {
+   "ten": "Đang quát thì khựng lại",
+   "bo": "phan-dien"
+  }
+ }
+}

@@ -1,0 +1,4 @@
+BAI
+1|1|1|K|Chào buổi sáng.
+2|1|2|SU|Hôm nay mình đi học.
+3|2|1|K|Tạm biệt nhé!

@@ -1,0 +1,250 @@
+{
+ "sinh_boi": "../tools/v32/kiem/kiem_b3.py",
+ "muc": [
+  {
+   "ten": "khối xám giữ chỗ so với B2 (lệch hộp bao lớn nhất, stud; khối cứng thiếu)",
+   "do": {
+    "max": 3.496,
+    "tai": "NGO_B",
+    "thieu": []
+   },
+   "nguong": "<= 0.15 và thiếu []",
+   "dat": false
+  },
+  {
+   "ten": "số loại / số món trong bán kính 150 (ĐẦY ĐỦ)",
+   "do": {
+    "loai": 128,
+    "mon": 394
+   },
+   "nguong": ">= 30 loại, >= 150 món",
+   "dat": true
+  },
+  {
+   "ten": "part xám trơn / part nhìn thấy",
+   "do": {
+    "xam": 5,
+    "tong": 3979,
+    "ty_le": 0.0013
+   },
+   "nguong": "<= 5%",
+   "dat": true
+  },
+  {
+   "ten": "vật liệu: số loại Material; Decal + Texture + SurfaceAppearance",
+   "do": {
+    "vat_lieu": 18,
+    "be_mat": 0
+   },
+   "nguong": ">= 8 vật liệu, >= 150",
+   "dat": false
+  },
+  {
+   "ten": "Cobblestone hoặc Pavement phủ mặt đường",
+   "do": 1,
+   "nguong": ">= 0.80",
+   "dat": true
+  },
+  {
+   "ten": "terrain: số vật liệu; số hướng có đồi >= 30 stud",
+   "do": {
+    "vat_lieu": 3,
+    "huong_doi_30": 4
+   },
+   "nguong": ">= 3 vật liệu, >= 3 hướng",
+   "dat": true
+  },
+  {
+   "ten": "chân trời: 5 máy x 36 hướng, tia 400 stud chạm",
+   "do": {
+    "tong": 180,
+    "cham": 180
+   },
+   "nguong": ">= 80% chạm, đủ 180 tia",
+   "dat": true
+  },
+  {
+   "ten": "nhà cốt truyện >= 40 part; mái không phải 1 part phẳng",
+   "do": {
+    "nha": {
+     "Nha_So_8": 152,
+     "Tiem_CoMi": 83
+    },
+    "it_part": [],
+    "mai_phang": []
+   },
+   "nguong": "mỗi nhà >= 40 part, 0 mái phẳng",
+   "dat": true
+  },
+  {
+   "ten": "chữ: TextLabel có dấu mà font thiếu tiếng Việt",
+   "do": {
+    "nhan": 23,
+    "loi": []
+   },
+   "nguong": "0 lỗi",
+   "dat": true
+  },
+  {
+   "ten": "ô trống: ô 20x20 bán kính 120 có < 3 món",
+   "do": {
+    "o_thieu_mon": 25,
+    "so_o": 112,
+    "ty_le": 0.22321428571428573,
+    "o_vuot_tran": 4,
+    "ds": [
+     [
+      -1700,
+      -1640,
+      2
+     ],
+     [
+      -1680,
+      -1680,
+      2
+     ],
+     [
+      -1680,
+      -1540,
+      2
+     ],
+     [
+      -1660,
+      -1620,
+      1
+     ],
+     [
+      -1640,
+      -1680,
+      2
+     ],
+     [
+      -1640,
+      -1660,
+      2
+     ],
+     [
+      -1640,
+      -1640,
+      0
+     ],
+     [
+      -1620,
+      -1680,
+      0
+     ],
+     [
+      -1620,
+      -1660,
+      1
+     ],
+     [
+      -1600,
+      -1660,
+      2
+     ],
+     [
+      -1600,
+      -1640,
+      2
+     ],
+     [
+      -1580,
+      -1640,
+      0
+     ],
+     [
+      -1580,
+      -1620,
+      2
+     ],
+     [
+      -1560,
+      -1720,
+      2
+     ],
+     [
+      -1540,
+      -1600,
+      0
+     ],
+     [
+      -1540,
+      -1520,
+      2
+     ],
+     [
+      -1520,
+      -1700,
+      2
+     ],
+     [
+      -1520,
+      -1600,
+      1
+     ],
+     [
+      -1520,
+      -1580,
+      1
+     ],
+     [
+      -1520,
+      -1520,
+      2
+     ],
+     [
+      -1500,
+      -1680,
+      1
+     ],
+     [
+      -1500,
+      -1580,
+      2
+     ],
+     [
+      -1500,
+      -1560,
+      0
+     ],
+     [
+      -1500,
+      -1540,
+      2
+     ],
+     [
+      -1480,
+      -1580,
+      2
+     ]
+    ]
+   },
+   "nguong": "<= 25% số ô",
+   "dat": true
+  },
+  {
+   "ten": "B3.901 B3 làm sau KM (số đo B3 mới hơn km/video_nhap.mp4)",
+   "do": 1482,
+   "nguong": "> 0 s",
+   "dat": true
+  },
+  {
+   "ten": "B3.902 mảng chồng cả map sau khi lắp (NẶNG); có đo trước khi lắp; đo sau lần đo thế giới",
+   "do": {
+    "cap": 0,
+    "trung": 0,
+    "so_part": 2870,
+    "luc": 1796695992,
+    "co_do_truoc": true,
+    "moi": true
+   },
+   "nguong": "0 cặp, 0 trùng, có đo trước, đo lại sau cùng",
+   "dat": true
+  }
+ ],
+ "nguon_do": {
+  "b3/do/do_b3.json": "có",
+  "b2/khoi_xam.json": "có"
+ }
+}

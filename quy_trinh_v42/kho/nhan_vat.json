@@ -1,0 +1,1921 @@
+{
+ "loai": "nhan_vat",
+ "phien_ban": 2,
+ "muc": [
+  {
+   "id": "gio_ngu:ba_tu",
+   "tap": "gio_ngu",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 2019
+   },
+   "ten_goi": [
+    "BaChu",
+    "Bà Tư",
+    "DV03_BaTu"
+   ],
+   "so_shot": 19,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": "trung-nien",
+   "giong_chung_tap": "v3_1_test/giong",
+   "mat_hay_dung": [
+    {
+     "ma": "06",
+     "ten": "buon_rung_rung",
+     "n": 7
+    },
+    {
+     "ma": "33",
+     "ten": "im_lang_kho_xu",
+     "n": 4
+    },
+    {
+     "ma": "67",
+     "ten": "cuoi_xa_giao",
+     "n": 3
+    },
+    {
+     "ma": "18",
+     "ten": "cuoi_dac_y",
+     "n": 3
+    },
+    {
+     "ma": "16",
+     "ten": "nghi_ngo",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "hands_forward_gesture",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "hands_forward_gesture",
+     "n": 1
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "gio_ngu"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "gio_ngu:be",
+   "tap": "gio_ngu",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "Be",
+    "Bé",
+    "DV01_Be"
+   ],
+   "so_shot": 80,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": "tre-em",
+   "giong_chung_tap": "v3_1_test/giong",
+   "mat_hay_dung": [
+    {
+     "ma": "16",
+     "ten": "nghi_ngo",
+     "n": 14
+    },
+    {
+     "ma": "73",
+     "ten": "mong_cho",
+     "n": 11
+    },
+    {
+     "ma": "42",
+     "ten": "cuoi_tum_tim",
+     "n": 9
+    },
+    {
+     "ma": "22",
+     "ten": "ngo_ngac",
+     "n": 8
+    },
+    {
+     "ma": "71",
+     "ten": "quyet_tam_chac",
+     "n": 7
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "standing_idle",
+     "n": 24
+    },
+    {
+     "anim": "hands_forward_gesture",
+     "n": 4
+    },
+    {
+     "anim": "thoughtful_head_shake",
+     "n": 2
+    },
+    {
+     "anim": "step_backward",
+     "n": 2
+    },
+    {
+     "anim": "thinking",
+     "n": 2
+    },
+    {
+     "anim": "hard_head_nod",
+     "n": 2
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "hands_forward_gesture",
+     "n": 4
+    },
+    {
+     "anim": "step_backward",
+     "n": 2
+    },
+    {
+     "anim": "walk",
+     "n": 2
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "gio_ngu"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "gio_ngu:dam_dong",
+   "tap": "gio_ngu",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 4296
+   },
+   "ten_goi": [
+    "DV08_DamDong",
+    "DV09_DamDong",
+    "DV10_DamDong",
+    "DV11_DamDong",
+    "DV12_DamDong",
+    "DV13_DamDong",
+    "DamDong",
+    "Người phố",
+    "Người phố 2",
+    "Người phố 3"
+   ],
+   "so_shot": 14,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": null,
+   "giong_chung_tap": "v3_1_test/giong",
+   "mat_hay_dung": [
+    {
+     "ma": "23",
+     "ten": "buon_ngu",
+     "n": 5
+    },
+    {
+     "ma": "06",
+     "ten": "buon_rung_rung",
+     "n": 3
+    },
+    {
+     "ma": "40",
+     "ten": "sung_so",
+     "n": 3
+    },
+    {
+     "ma": "02",
+     "ten": "cuoi_rang_tho",
+     "n": 2
+    },
+    {
+     "ma": "54",
+     "ten": "dang_ngu",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "yawn",
+     "n": 2
+    },
+    {
+     "anim": "looking_around",
+     "n": 2
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "gio_ngu"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "gio_ngu:nguoi_ban",
+   "tap": "gio_ngu",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 4296
+   },
+   "ten_goi": [
+    "DV04_NguoiBan",
+    "DV07_NguoiBan",
+    "NguoiBan"
+   ],
+   "so_shot": 6,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": null,
+   "giong_chung_tap": "v3_1_test/giong",
+   "mat_hay_dung": [],
+   "anim_hay_dung": [
+    {
+     "anim": "idle",
+     "n": 4
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "gio_ngu"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "gio_ngu:ong",
+   "tap": "gio_ngu",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "DV02_Ong",
+    "Ong",
+    "Ông",
+    "Ông 2"
+   ],
+   "so_shot": 84,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": "cao-tuoi",
+   "giong_chung_tap": "v3_1_test/giong",
+   "mat_hay_dung": [
+    {
+     "ma": "13",
+     "ten": "met_moi",
+     "n": 21
+    },
+    {
+     "ma": "21",
+     "ten": "kiet_suc",
+     "n": 12
+    },
+    {
+     "ma": "62",
+     "ten": "lo_mo",
+     "n": 12
+    },
+    {
+     "ma": "22",
+     "ten": "ngo_ngac",
+     "n": 11
+    },
+    {
+     "ma": "20",
+     "ten": "cuoi_guong",
+     "n": 8
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "sitting_idle",
+     "n": 20
+    },
+    {
+     "anim": "sitting_disbelief",
+     "n": 4
+    },
+    {
+     "anim": "sitting_dazed",
+     "n": 4
+    },
+    {
+     "anim": "dizzy_idle",
+     "n": 4
+    },
+    {
+     "anim": "sitting_rubbing_arm",
+     "n": 2
+    },
+    {
+     "anim": "sitting_laughing",
+     "n": 2
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "old_man_walk",
+     "n": 2
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "gio_ngu"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:ban_gai",
+   "tap": "rua_xe",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b6/dope_sheet.json",
+    "dong": 93
+   },
+   "ten_goi": [
+    "Bạn gái"
+   ],
+   "so_shot": 20,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": null,
+   "giong_chung_tap": "29.11 BAO TEST V3.2 RUA XE MOI/b0/dau_vao/giong_rua_sieu_xe.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "24",
+     "ten": "quyet_tam",
+     "n": 6
+    },
+    {
+     "ma": "113",
+     "ten": null,
+     "n": 5
+    },
+    {
+     "ma": "66",
+     "ten": "chot_da",
+     "n": 4
+    },
+    {
+     "ma": "30",
+     "ten": "dao_mat",
+     "n": 4
+    },
+    {
+     "ma": "85",
+     "ten": null,
+     "n": 4
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "standing_idle",
+     "n": 40
+    },
+    {
+     "anim": "walk",
+     "n": 9
+    },
+    {
+     "anim": "thoughtful_head_shake",
+     "n": 3
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "walk",
+     "n": 9
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "rua_xe"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:co_mi",
+   "tap": "rua_xe",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b6/dope_sheet.json",
+    "dong": 1501
+   },
+   "ten_goi": [
+    "Cô Mì"
+   ],
+   "so_shot": 5,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": null,
+   "giong_chung_tap": "29.11 BAO TEST V3.2 RUA XE MOI/b0/dau_vao/giong_rua_sieu_xe.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "24",
+     "ten": "quyet_tam",
+     "n": 3
+    },
+    {
+     "ma": "00",
+     "ten": "binh_thuong",
+     "n": 2
+    },
+    {
+     "ma": "39",
+     "ten": "kho_chiu",
+     "n": 2
+    },
+    {
+     "ma": "22",
+     "ten": "ngo_ngac",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "standing_idle",
+     "n": 11
+    },
+    {
+     "anim": "thoughtful_head_shake",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "rua_xe"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:no",
+   "tap": "rua_xe",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b6/dope_sheet.json",
+    "dong": 93
+   },
+   "ten_goi": [
+    "Nó"
+   ],
+   "so_shot": 20,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": null,
+   "giong_chung_tap": "29.11 BAO TEST V3.2 RUA XE MOI/b0/dau_vao/giong_rua_sieu_xe.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "18",
+     "ten": "cuoi_dac_y",
+     "n": 9
+    },
+    {
+     "ma": "110",
+     "ten": null,
+     "n": 7
+    },
+    {
+     "ma": "97",
+     "ten": null,
+     "n": 5
+    },
+    {
+     "ma": "46",
+     "ten": "cuoi_nham_hiem",
+     "n": 3
+    },
+    {
+     "ma": "09",
+     "ten": "ren_do_mo_hoi",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "standing_idle",
+     "n": 36
+    },
+    {
+     "anim": "walk",
+     "n": 9
+    },
+    {
+     "anim": "cuoi_dung",
+     "n": 2
+    },
+    {
+     "anim": "khoanh_tay",
+     "n": 2
+    },
+    {
+     "anim": "cuoi_ngua_dung",
+     "n": 2
+    },
+    {
+     "anim": "thoughtful_head_nod",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "walk",
+     "n": 9
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "rua_xe"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "rua_xe:toi",
+   "tap": "rua_xe",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b6/dope_sheet.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "Tôi"
+   ],
+   "so_shot": 21,
+   "so_do": {
+    "dang_than": null,
+    "ghi": "dope không ghi số đo; lấy từ hồ sơ lưới R6_Chuan"
+   },
+   "tuoi": null,
+   "giong_chung_tap": "29.11 BAO TEST V3.2 RUA XE MOI/b0/dau_vao/giong_rua_sieu_xe.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "63",
+     "ten": "gia_vo_vo_toi",
+     "n": 7
+    },
+    {
+     "ma": "22",
+     "ten": "ngo_ngac",
+     "n": 6
+    },
+    {
+     "ma": "42",
+     "ten": "cuoi_tum_tim",
+     "n": 4
+    },
+    {
+     "ma": "77",
+     "ten": null,
+     "n": 3
+    },
+    {
+     "ma": "94",
+     "ten": null,
+     "n": 3
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "standing_idle",
+     "n": 47
+    },
+    {
+     "anim": "lau_xe",
+     "n": 4
+    },
+    {
+     "anim": "looking_around",
+     "n": 2
+    },
+    {
+     "anim": "thoughtful_head_nod",
+     "n": 2
+    },
+    {
+     "anim": "thoughtful_head_shake",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "rua_xe"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:b",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1556
+   },
+   "ten_goi": [
+    "B",
+    "Bố"
+   ],
+   "so_shot": 37,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "trung-nien",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "10",
+     "ten": "hoang_so",
+     "n": 10
+    },
+    {
+     "ma": "71",
+     "ten": "quyet_tam_chac",
+     "n": 9
+    },
+    {
+     "ma": "30",
+     "ten": "dao_mat",
+     "n": 8
+    },
+    {
+     "ma": "62",
+     "ten": "lo_mo",
+     "n": 6
+    },
+    {
+     "ma": "54",
+     "ten": "dang_ngu",
+     "n": 6
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "chay",
+     "n": 6
+    },
+    {
+     "anim": "ngu_gat",
+     "n": 4
+    },
+    {
+     "anim": "hands_forward_gesture",
+     "n": 4
+    },
+    {
+     "anim": "standing_idle",
+     "n": 3
+    },
+    {
+     "anim": "dong_cua",
+     "n": 3
+    },
+    {
+     "anim": "cam_can",
+     "n": 3
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "chay",
+     "n": 6
+    },
+    {
+     "anim": "hands_forward_gesture",
+     "n": 4
+    },
+    {
+     "anim": "nhay_lui",
+     "n": 2
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:bb",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1694
+   },
+   "ten_goi": [
+    "BB",
+    "Bà bún"
+   ],
+   "so_shot": 4,
+   "so_do": {
+    "dang_than": "nguoi_gia",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "cao-tuoi",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "38",
+     "ten": "gang_suc",
+     "n": 5
+    },
+    {
+     "ma": "02",
+     "ten": "cuoi_rang_tho",
+     "n": 2
+    },
+    {
+     "ma": "11",
+     "ten": "soc_ha_hoc",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "ghi_can",
+     "n": 2
+    },
+    {
+     "anim": "keo_len",
+     "n": 1
+    },
+    {
+     "anim": "dizzy_idle",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:c9",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 2092
+   },
+   "ten_goi": [
+    "C9",
+    "Cụ 90"
+   ],
+   "so_shot": 2,
+   "so_do": {
+    "dang_than": "nguoi_gia",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "cao-tuoi",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "04",
+     "ten": "phan_khich",
+     "n": 3
+    },
+    {
+     "ma": "62",
+     "ten": "lo_mo",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "cam_can",
+     "n": 1
+    },
+    {
+     "anim": "ghi_can",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:cd",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1188
+   },
+   "ten_goi": [
+    "CD",
+    "Cô dâu"
+   ],
+   "so_shot": 1,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "nguoi-tre",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "24",
+     "ten": "quyet_tam",
+     "n": 2
+    },
+    {
+     "ma": "32",
+     "ten": "nhin_cuoi",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "ghi_can",
+     "n": 1
+    },
+    {
+     "anim": "keo_len",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:cr",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1188
+   },
+   "ten_goi": [
+    "CR",
+    "Chú rể"
+   ],
+   "so_shot": 2,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "nguoi-tre",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "38",
+     "ten": "gang_suc",
+     "n": 3
+    },
+    {
+     "ma": "40",
+     "ten": "sung_so",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "ghi_can",
+     "n": 1
+    },
+    {
+     "anim": "dizzy_idle",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:d1",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "D1",
+    "Dân 1"
+   ],
+   "so_shot": 20,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "nguoi-tre",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "04",
+     "ten": "phan_khich",
+     "n": 7
+    },
+    {
+     "ma": "58",
+     "ten": "mat_ngoi_sao",
+     "n": 3
+    },
+    {
+     "ma": "03",
+     "ten": "cuoi_ra_nuoc_mat",
+     "n": 3
+    },
+    {
+     "ma": "22",
+     "ten": "ngo_ngac",
+     "n": 3
+    },
+    {
+     "ma": "10",
+     "ten": "hoang_so",
+     "n": 3
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "keo_len",
+     "n": 3
+    },
+    {
+     "anim": "looking_around",
+     "n": 3
+    },
+    {
+     "anim": "vac_can",
+     "n": 3
+    },
+    {
+     "anim": "chay_hoang",
+     "n": 3
+    },
+    {
+     "anim": "cuoi_dung",
+     "n": 2
+    },
+    {
+     "anim": "cam_can",
+     "n": 2
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "chay_hoang",
+     "n": 3
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:d2",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "D2",
+    "Dân 2 (Người kể)"
+   ],
+   "so_shot": 17,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "trung-nien",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "34",
+     "ten": "thi_tham",
+     "n": 2
+    },
+    {
+     "ma": "04",
+     "ten": "phan_khich",
+     "n": 1
+    },
+    {
+     "ma": "03",
+     "ten": "cuoi_ra_nuoc_mat",
+     "n": 1
+    },
+    {
+     "ma": "22",
+     "ten": "ngo_ngac",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "ghi_can",
+     "n": 1
+    },
+    {
+     "anim": "vac_can",
+     "n": 1
+    },
+    {
+     "anim": "sitting_talking",
+     "n": 1
+    },
+    {
+     "anim": "het",
+     "n": 1
+    },
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:d3",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "D3",
+    "Dân 3"
+   ],
+   "so_shot": 15,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "nguoi-tre",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "22",
+     "ten": "ngo_ngac",
+     "n": 2
+    },
+    {
+     "ma": "03",
+     "ten": "cuoi_ra_nuoc_mat",
+     "n": 1
+    },
+    {
+     "ma": "12",
+     "ten": "la_het",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "vac_can",
+     "n": 1
+    },
+    {
+     "anim": "step_backward",
+     "n": 1
+    },
+    {
+     "anim": "het",
+     "n": 1
+    },
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "step_backward",
+     "n": 1
+    },
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:d4",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "D4",
+    "Dân 4 (Chủ nhà 4)"
+   ],
+   "so_shot": 12,
+   "so_do": {
+    "dang_than": "hoc_sinh",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "nguoi-tre",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "32",
+     "ten": "nhin_cuoi",
+     "n": 2
+    },
+    {
+     "ma": "17",
+     "ten": "boi_roi",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "vac_can",
+     "n": 1
+    },
+    {
+     "anim": "treo_len",
+     "n": 1
+    },
+    {
+     "anim": "standing_idle",
+     "n": 1
+    },
+    {
+     "anim": "het",
+     "n": 1
+    },
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:d5",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "D5",
+    "Dân 5 (Cha)"
+   ],
+   "so_shot": 9,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "trung-nien",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "02",
+     "ten": "cuoi_rang_tho",
+     "n": 2
+    },
+    {
+     "ma": "12",
+     "ten": "la_het",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "vac_can",
+     "n": 1
+    },
+    {
+     "anim": "hands_forward_gesture",
+     "n": 1
+    },
+    {
+     "anim": "het",
+     "n": 1
+    },
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "hands_forward_gesture",
+     "n": 1
+    },
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:d6",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3
+   },
+   "ten_goi": [
+    "D6",
+    "Dân 6 (Mẹ)"
+   ],
+   "so_shot": 8,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "nguoi-tre",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "02",
+     "ten": "cuoi_rang_tho",
+     "n": 2
+    },
+    {
+     "ma": "12",
+     "ten": "la_het",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "head_nod_yes",
+     "n": 1
+    },
+    {
+     "anim": "het",
+     "n": 1
+    },
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:d7",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3637
+   },
+   "ten_goi": [
+    "D7",
+    "Dân 7"
+   ],
+   "so_shot": 3,
+   "so_do": {
+    "dang_than": "nguoi_gia",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "trung-nien",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [],
+   "anim_hay_dung": [
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:d8",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3637
+   },
+   "ten_goi": [
+    "D8",
+    "Dân 8 (Khách quán)"
+   ],
+   "so_shot": 3,
+   "so_do": {
+    "dang_than": "hoc_sinh",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "nguoi-tre",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [],
+   "anim_hay_dung": [
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "chay_hoang",
+     "n": 1
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:eb",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 804
+   },
+   "ten_goi": [
+    "EB",
+    "Em bé"
+   ],
+   "so_shot": 2,
+   "so_do": {
+    "dang_than": "tre_em",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "tre-em",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "42",
+     "ten": "cuoi_tum_tim",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "lying_down",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:g",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 2394
+   },
+   "ten_goi": [
+    "G",
+    "Gà"
+   ],
+   "so_shot": 62,
+   "so_do": {
+    "dang_than": "tre_em",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "tre-em",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "06",
+     "ten": "buon_rung_rung",
+     "n": 12
+    },
+    {
+     "ma": "22",
+     "ten": "ngo_ngac",
+     "n": 11
+    },
+    {
+     "ma": "24",
+     "ten": "quyet_tam",
+     "n": 9
+    },
+    {
+     "ma": "11",
+     "ten": "soc_ha_hoc",
+     "n": 9
+    },
+    {
+     "ma": "73",
+     "ten": "mong_cho",
+     "n": 8
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "standing_idle",
+     "n": 15
+    },
+    {
+     "anim": "cam_can",
+     "n": 12
+    },
+    {
+     "anim": "walk",
+     "n": 6
+    },
+    {
+     "anim": "keo_len",
+     "n": 6
+    },
+    {
+     "anim": "thinking",
+     "n": 5
+    },
+    {
+     "anim": "chay",
+     "n": 5
+    }
+   ],
+   "dang_di": [
+    {
+     "anim": "walk",
+     "n": 6
+    },
+    {
+     "anim": "chay",
+     "n": 5
+    },
+    {
+     "anim": "step_backward",
+     "n": 4
+    }
+   ],
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:ht1",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1006
+   },
+   "ten_goi": [
+    "HT1",
+    "Học trò 1"
+   ],
+   "so_shot": 2,
+   "so_do": {
+    "dang_than": "tre_em",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "tre-em",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "02",
+     "ten": "cuoi_rang_tho",
+     "n": 2
+    },
+    {
+     "ma": "24",
+     "ten": "quyet_tam",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "sitting_idle",
+     "n": 1
+    },
+    {
+     "anim": "cam_can",
+     "n": 1
+    },
+    {
+     "anim": "cuoi_dung",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:ht2",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1006
+   },
+   "ten_goi": [
+    "HT2",
+    "Học trò 2"
+   ],
+   "so_shot": 2,
+   "so_do": {
+    "dang_than": "tre_em",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "tre-em",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "02",
+     "ten": "cuoi_rang_tho",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:ht3",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1006
+   },
+   "ten_goi": [
+    "HT3",
+    "Học trò 3"
+   ],
+   "so_shot": 2,
+   "so_do": {
+    "dang_than": "hoc_sinh",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "tre-em",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [],
+   "anim_hay_dung": [],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:ht4",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1006
+   },
+   "ten_goi": [
+    "HT4",
+    "Học trò 4"
+   ],
+   "so_shot": 1,
+   "so_do": {
+    "dang_than": "tre_em",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "tre-em",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [],
+   "anim_hay_dung": [],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:oc",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1916
+   },
+   "ten_goi": [
+    "OC",
+    "Ông cắt tóc"
+   ],
+   "so_shot": 3,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "trung-nien",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "26",
+     "ten": "ngam_nghi",
+     "n": 2
+    },
+    {
+     "ma": "38",
+     "ten": "gang_suc",
+     "n": 2
+    },
+    {
+     "ma": "40",
+     "ten": "sung_so",
+     "n": 2
+    },
+    {
+     "ma": "42",
+     "ten": "cuoi_tum_tim",
+     "n": 1
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "cao_rau",
+     "n": 1
+    },
+    {
+     "anim": "cam_can",
+     "n": 1
+    },
+    {
+     "anim": "ghi_can",
+     "n": 1
+    },
+    {
+     "anim": "dizzy_idle",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:th",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1006
+   },
+   "ten_goi": [
+    "TH",
+    "Thầy"
+   ],
+   "so_shot": 1,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "trung-nien",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "27",
+     "ten": "thiet_ha",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "cam_can",
+     "n": 1
+    },
+    {
+     "anim": "hard_head_nod",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:tn",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 2394
+   },
+   "ten_goi": [
+    "TN",
+    "Tí Nị"
+   ],
+   "so_shot": 4,
+   "so_do": {
+    "dang_than": "hoc_sinh",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "tre-em",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "18",
+     "ten": "cuoi_dac_y",
+     "n": 2
+    },
+    {
+     "ma": "47",
+     "ten": "le_luoi",
+     "n": 2
+    },
+    {
+     "ma": "36",
+     "ten": "nhay_mat",
+     "n": 2
+    },
+    {
+     "ma": "07",
+     "ten": "khoc_oa",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "dan_giay",
+     "n": 2
+    },
+    {
+     "anim": "keo_len",
+     "n": 1
+    },
+    {
+     "anim": "hat_cam",
+     "n": 1
+    },
+    {
+     "anim": "cuoi_dung",
+     "n": 1
+    },
+    {
+     "anim": "khoc_thet",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vua_cau_ca:tt",
+   "tap": "vua_cau_ca",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 2269
+   },
+   "ten_goi": [
+    "TT",
+    "Thị trưởng"
+   ],
+   "so_shot": 5,
+   "so_do": {
+    "dang_than": "chuan",
+    "ghi": "số đo xương theo lưới R6/R12 chuẩn (dope không ghi số đo riêng)"
+   },
+   "tuoi": "trung-nien",
+   "giong_chung_tap": "bao_test_v32/b0/dau_vao/giong_vua_cau_ca.mp3",
+   "mat_hay_dung": [
+    {
+     "ma": "37",
+     "ten": "lanh_run",
+     "n": 3
+    },
+    {
+     "ma": "67",
+     "ten": "cuoi_xa_giao",
+     "n": 2
+    },
+    {
+     "ma": "14",
+     "ten": "nghien_rang_tuc_gian",
+     "n": 2
+    },
+    {
+     "ma": "12",
+     "ten": "la_het",
+     "n": 2
+    },
+    {
+     "ma": "40",
+     "ten": "sung_so",
+     "n": 2
+    }
+   ],
+   "anim_hay_dung": [
+    {
+     "anim": "truot",
+     "n": 2
+    },
+    {
+     "anim": "acknowledging",
+     "n": 1
+    },
+    {
+     "anim": "ghi_can",
+     "n": 1
+    },
+    {
+     "anim": "bo_len",
+     "n": 1
+    },
+    {
+     "anim": "thoughtful_head_shake",
+     "n": 1
+    }
+   ],
+   "dang_di": null,
+   "nhan": {
+    "la_nguoi": true,
+    "tap_nguon": "vua_cau_ca"
+   },
+   "trang_thai": "chua_duyet"
+  }
+ ],
+ "so_muc": 32
+}

@@ -1,0 +1,92 @@
+{
+ "muc": [
+  {
+   "ten": "shot list",
+   "do": null,
+   "nguong": "có",
+   "dat": false,
+   "thieu": "thiếu b6/shotlist.json (xuất bằng B6)"
+  },
+  {
+   "ten": "cổng kiểm sớm: B0 B1 B2 B5 B6 KM B3 B7 B4 xanh",
+   "do": [
+    "B0",
+    "B1",
+    "B2",
+    "B5",
+    "B6",
+    "KM",
+    "B3",
+    "B7",
+    "B4"
+   ],
+   "nguong": "[]",
+   "dat": false
+  },
+  {
+   "ten": "Play thật: SHOT in đủ, đúng thứ tự",
+   "do": null,
+   "nguong": "0/0",
+   "dat": false,
+   "thieu": "thiếu b8/console.txt (xuất bằng Play + đọc console (get_console_output))"
+  },
+  {
+   "ten": "Play phủ cả phim + chuyển shot",
+   "do": null,
+   "nguong": "mẫu <= 0,1 s",
+   "dat": false,
+   "thieu": "thiếu b8/do/do_chay.json (xuất bằng script đo client trong Play (mẫu {t, shot, ...}))"
+  },
+  {
+   "ten": "L6 tất định 20 mốc",
+   "do": null,
+   "nguong": "giống",
+   "dat": false,
+   "thieu": "thiếu b7/tat_dinh.json (xuất bằng tools/v32/kiem/tua_nguoc.luau (Play x2) + tua_nguoc.py)"
+  },
+  {
+   "ten": "B8.901 mảng chồng cả phim (NẶNG)",
+   "do": null,
+   "nguong": "0 cặp, 0 trùng",
+   "dat": false,
+   "thieu": "thiếu b8/do/do_chong.json (xuất bằng tools/v32/kiem/do_chong.luau, kieu=\"chong\")"
+  },
+  {
+   "ten": "B8.901 xuyên vật cả phim: bộ phận diễn viên sâu > 0,25 stud (NẶNG)",
+   "do": null,
+   "nguong": "0 cặp",
+   "dat": false,
+   "thieu": "thiếu b8/do/do_xuyen.json (xuất bằng tools/v32/kiem/do_chong.luau, kieu=\"xuyen\")"
+  },
+  {
+   "ten": "quét Play (chìm, thông thủy, lộ sớm, VFX)",
+   "do": null,
+   "nguong": "có",
+   "dat": false,
+   "thieu": "thiếu b8/do/do_play.json (xuất bằng script quét Play của tập (đặt theo t, 0,05 s))"
+  },
+  {
+   "ten": "B8.902 khung chụp từ Play bằng máy quay thật, mới hơn dữ liệu dope/layout/*Data.luau",
+   "do": null,
+   "nguong": ">= 5 khung mới hơn",
+   "dat": false
+  },
+  {
+   "ten": "không có shot nghiêng: góc nghiêng máy lớn nhất (độ)",
+   "do": null,
+   "nguong": "<= 1°",
+   "dat": false,
+   "thieu": "thiếu góc nghiêng (b6/do_km*.json hoặc mẫu do_chay \"nghieng\")"
+  },
+  {
+   "ten": "script.txt, shots.json, captions.txt: có trên đĩa (b8/) và khớp StringValue ServerStorage",
+   "do": {
+    "dia": {},
+    "serverstorage": null
+   },
+   "nguong": "3 tệp, cỡ khớp",
+   "dat": false
+  }
+ ],
+ "nguon_do": {}
+}

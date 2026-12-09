@@ -1,0 +1,65 @@
+{
+ "_ghi_chu": "Khuôn M2 bản 40 (người dùng chốt 04/12/2026). Mọi trang tập: đủ thẻ, nhóm, chỗ gắn 3D này; Hồ sơ luôn có người Gà R6. Tập bảng 2 (tap.json so_do 2): thêm the_moi và nhóm nhom_2. Rút bằng: trang_m2.py khuon",
+ "the": [
+  "tong",
+  "duyet",
+  "so-do",
+  "so-do-kt",
+  "khau-loi",
+  "bat-loi",
+  "kich-ban",
+  "gai-tra",
+  "ho-so",
+  "cam-xuc",
+  "dong-tac",
+  "hoi-dong-dt",
+  "phan-canh",
+  "boi-canh",
+  "dao-cu",
+  "phan-vai",
+  "phan-vai-day",
+  "kho-dien",
+  "kiem-vai",
+  "thu-vai",
+  "layout",
+  "storyboard",
+  "am-vfx",
+  "dope",
+  "phat-thu",
+  "loi-sua",
+  "thoi-gian",
+  "nhat-ky"
+ ],
+ "nhom": [
+  "Xem trước",
+  "Dải 1 · Nguồn chung",
+  "Dải 2 · Động tác, đồ vật, tiếng",
+  "Dải 3 · Phân vai, bối cảnh",
+  "Dải 4 · Thử vai, shot, dope",
+  "Theo dõi"
+ ],
+ "cho": {
+  "gn-nhan-vat": "ho-so",
+  "gn-boi-canh": "boi-canh",
+  "gn-phan-vai": "phan-vai",
+  "gn-thu-vai": "thu-vai",
+  "gn-shot": "layout",
+  "gn-dope": "dope"
+ },
+ "nguoi_3d": true,
+ "the_moi": [
+  "am-tam",
+  "chia-shot",
+  "animatic",
+  "duyet-nhip",
+  "quay"
+ ],
+ "nhom_2": [
+  "Xem trước",
+  "Dải 1 · Câu chuyện",
+  "Dải 2 · Tiền kỳ hình, khoá nhịp",
+  "Dải 3 · Tài sản",
+  "Dải 4 · Layout, diễn, cổng, quay",
+  "Theo dõi"
+ ]
+}

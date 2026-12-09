@@ -1,0 +1,101 @@
+{
+ "sinh_boi": "../tools/v32/kiem/kiem_b2.py",
+ "muc": [
+  {
+   "ten": "số khối xám",
+   "do": 32,
+   "nguong": "> 0",
+   "dat": true
+  },
+  {
+   "ten": "mốc phân cảnh có toạ độ (moc_dau, moc_cuoi, đường đi mọi vai mọi câu)",
+   "do": [],
+   "nguong": "[]",
+   "dat": true
+  },
+  {
+   "ten": "B2.901 người cách người nhỏ nhất (đầu/cuối câu, trừ câu ôm/dìu), stud",
+   "do": {
+    "min": 2.82,
+    "duoi_3": [
+     "câu 4 moc_dau: Nó–Bạn gái 2.82",
+     "câu 4 moc_cuoi: Nó–Bạn gái 2.82",
+     "câu 7 moc_dau: Nó–Bạn gái 2.82"
+    ]
+   },
+   "nguong": ">= 3.0",
+   "dat": false
+  },
+  {
+   "ten": "B2.901 lượt đi cắt khối cứng (đệm thân 1.0 stud)",
+   "do": {
+    "so_luot": 6,
+    "cat": []
+   },
+   "nguong": "0 cắt",
+   "dat": true
+  },
+  {
+   "ten": "khối cứng chồng thể tích (hộp trục)",
+   "do": [],
+   "nguong": "[]",
+   "dat": true
+  },
+  {
+   "ten": "điểm máy đánh dấu: số máy; máy trong khối cứng; máy sát mốc người < 1 stud",
+   "do": {
+    "so_may": 20,
+    "trong": [],
+    "sat": []
+   },
+   "nguong": ">= 1 máy, 0 trong khối, 0 sát",
+   "dat": true
+  },
+  {
+   "ten": "hướng trục phố chính lệch trục X (độ)",
+   "do": null,
+   "nguong": "30–60",
+   "dat": false,
+   "thieu": "thiếu khoá \"truc_pho_do\" trong b2/khoi_xam.json (xuất bằng agent B2 ghi góc khi dựng (đo hướng dãy nhà trong Studio))"
+  },
+  {
+   "ten": "số bối cảnh (THỬ)",
+   "do": 3,
+   "nguong": "3–4",
+   "dat": true
+  },
+  {
+   "ten": "LUẬT 29/11 ý 1: mảng chồng cuối B2 (cặp mặt cùng phẳng chồng ≥ 0,25 stud², trùng tên trùng chỗ)",
+   "do": null,
+   "nguong": "0 cặp, 0 trùng",
+   "dat": false,
+   "thieu": "thiếu b2/do/do_chong.json (xuất bằng tools/v32/kiem/do_chong.luau, kieu=\"chong\")"
+  },
+  {
+   "ten": "B2.902 xuyên vật lần đầu (bộ phận diễn viên sâu > 0,25 stud vào vật)",
+   "do": null,
+   "nguong": "0 cặp",
+   "dat": false,
+   "thieu": "thiếu b2/do/do_xuyen.json (xuất bằng tools/v32/kiem/do_chong.luau, kieu=\"xuyen\")"
+  },
+  {
+   "ten": "luật dự án: không có part quanh (0,0,0) |x|,|z| <= 300 và x 300..1030",
+   "do": {
+    "trong": {
+     "quanh_0_0_0": 0,
+     "x_300_1030": 0
+    },
+    "tong": 285,
+    "nguon": "b2/do_studio.json (tập cũ)"
+   },
+   "nguong": "0 part",
+   "dat": true
+  }
+ ],
+ "nguon_do": {
+  "b2/khoi_xam.json": "có",
+  "b1/the.json": "có",
+  "b1/phan_canh.json": "có",
+  "b2/do_studio.json": "có"
+ }
+}

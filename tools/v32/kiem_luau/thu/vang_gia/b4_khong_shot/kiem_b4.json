@@ -1,0 +1,47 @@
+{
+ "muc": [
+  {
+   "ten": "thuộc tính Lighting + hậu kỳ so preset A",
+   "do": null,
+   "nguong": "sai = []",
+   "dat": false,
+   "thieu": "thiếu b4/do/do_anh_sang_A.json (xuất bằng tools/v32/kiem/do_anh_sang.luau)"
+  },
+  {
+   "ten": "độ cao mặt trời preset A (độ)",
+   "do": null,
+   "nguong": "22–28",
+   "dat": false,
+   "thieu": "thiếu b4/do/do_anh_sang_A.json (xuất bằng tools/v32/kiem/do_anh_sang.luau)"
+  },
+  {
+   "ten": "LightingStyle",
+   "do": null,
+   "nguong": "Realistic",
+   "dat": false,
+   "thieu": "thiếu b4/do/do_anh_sang_A.json (xuất bằng tools/v32/kiem/do_anh_sang.luau)"
+  },
+  {
+   "ten": "độ sáng 4 góc preset A",
+   "do": null,
+   "nguong": "95–125",
+   "dat": false,
+   "thieu": "thiếu b4/anh/goc_A_*.png (có 0/4) (xuất bằng chụp CN (noi_chung.luau, cho = 5) sau Ap(\"A\"))"
+  },
+  {
+   "ten": "preset B thấp hơn A",
+   "do": null,
+   "nguong": "5–15",
+   "dat": false,
+   "thieu": "thiếu b4/anh/goc_B_*.png (xuất bằng chụp CN sau Ap(\"B\"))"
+  },
+  {
+   "ten": "B4.902 nháy sáng ở chỗ cắt trên video nháp",
+   "do": null,
+   "nguong": "<= 20",
+   "dat": false,
+   "thieu": "thiếu km/video_nhap.mp4 (xuất bằng quay nháp KM)"
+  }
+ ],
+ "nguon_do": {}
+}

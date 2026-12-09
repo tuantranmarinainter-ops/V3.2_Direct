@@ -1,0 +1,352 @@
+{
+ "q1_phu_kien_cao": {
+  "gia_tri": 0.6,
+  "muc": "B",
+  "bo": "Q1",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:69",
+  "khong_dung": true
+ },
+ "q1_phu_kien_rong": {
+  "gia_tri": 1.6,
+  "muc": "B",
+  "bo": "Q1",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:69",
+  "khong_dung": true
+ },
+ "q1_co_lech": {
+  "gia_tri": 0.05,
+  "muc": "B",
+  "bo": "Q1",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:70",
+  "khong_dung": true
+ },
+ "q2_dong_phang_cach": {
+  "gia_tri": 0.05,
+  "muc": "C",
+  "bo": "Q2",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:77",
+  "khong_dung": true
+ },
+ "q2_dong_phang_dt": {
+  "gia_tri": 0.25,
+  "muc": "C",
+  "bo": "Q2",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:77",
+  "khong_dung": true
+ },
+ "q2_xuyen": {
+  "gia_tri": 0.25,
+  "muc": "C",
+  "bo": "Q2",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:78",
+  "khong_dung": true
+ },
+ "q2_cua_cao": {
+  "gia_tri": 7.2,
+  "muc": "C",
+  "bo": "Q2",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:79",
+  "khong_dung": true
+ },
+ "q2_cua_rong": {
+  "gia_tri": 4,
+  "muc": "C",
+  "bo": "Q2",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:79",
+  "khong_dung": true
+ },
+ "q2_tren_dau": {
+  "gia_tri": 0.6,
+  "muc": "C",
+  "bo": "Q2",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:79",
+  "khong_dung": true
+ },
+ "q2_loi": {
+  "gia_tri": 6,
+  "muc": "C",
+  "bo": "Q2",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:79",
+  "khong_dung": true
+ },
+ "q3_mat_noi_ti_le": {
+  "gia_tri": 0.8,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:87"
+ },
+ "q3_che_can": {
+  "gia_tri": 0.95,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:89"
+ },
+ "q3_che_trung": {
+  "gia_tri": 0.9,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:89"
+ },
+ "q3_che_toan": {
+  "gia_tri": 0.7,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:89"
+ },
+ "q3_dau_x": {
+  "gia_tri": 0.85,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:91"
+ },
+ "q3_vat_thay": {
+  "gia_tri": 0.04,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:94"
+ },
+ "q3_vat_che": {
+  "gia_tri": 0.3,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:94"
+ },
+ "q3_dung_do_s": {
+  "gia_tri": 1.0,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:99"
+ },
+ "q3_khop_do": {
+  "gia_tri": 45,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:101"
+ },
+ "q3_chan_san": {
+  "gia_tri": 0.1,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:103"
+ },
+ "q3_bam_tay": {
+  "gia_tri": 0.1,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:105"
+ },
+ "q3_sub_vung": {
+  "gia_tri": 0.2,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:132",
+  "ghi": "phần cao nhất của khung bị phụ đề chiếm = 20% dưới; mâu thuẫn KM:38 (83–88%) so B8.014 (64–72%) giải bằng phép hộp phụ đề giao hộp mặt/chữ = 0, xem THE_LUAT_DI.md mục vùng sub (nguồn CL:263)"
+ },
+ "luoi_tia": {
+  "gia_tri": 5,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:87",
+  "ghi": "lưới tia >=5x5 trên mặt; ghi cạnh lưới"
+ },
+ "q4_mat_lech_s": {
+  "gia_tri": 0.2,
+  "muc": "C",
+  "bo": "Q4",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:114",
+  "khong_dung": true
+ },
+ "q4_mieng_mo": {
+  "gia_tri": 0.7,
+  "muc": "C",
+  "bo": "Q4",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:115",
+  "khong_dung": true
+ },
+ "q4_cau1_s": {
+  "gia_tri": 5,
+  "muc": "B",
+  "bo": "Q4",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:119",
+  "khong_dung": true
+ },
+ "q5_lech": {
+  "gia_tri": 0.0015,
+  "muc": "C",
+  "bo": "Q5",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:122",
+  "khong_dung": true
+ },
+ "q6_moc_px": {
+  "gia_tri": 2,
+  "muc": "C",
+  "bo": "Q6",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:127"
+ },
+ "q6_fps": {
+  "gia_tri": 24,
+  "muc": "C",
+  "bo": "Q6",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:128"
+ },
+ "q6_am_ms": {
+  "gia_tri": 42,
+  "muc": "C",
+  "bo": "Q6",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:129"
+ },
+ "q6_sang_min": {
+  "gia_tri": 80,
+  "muc": "C",
+  "bo": "Q6",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:130"
+ },
+ "q6_sang_max": {
+  "gia_tri": 225,
+  "muc": "C",
+  "bo": "Q6",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:130"
+ },
+ "q7_bat_toi_thieu": {
+  "gia_tri": 0.7692307692307693,
+  "muc": "C",
+  "bo": "Q7",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:138",
+  "ghi": "10/13"
+ },
+ "q7_bao_nham": {
+  "gia_tri": 0.3,
+  "muc": "C",
+  "bo": "Q7",
+  "nguon": "logs/doc_benchmark_02/v32_di/ke_hoach_chat_luong.md:138"
+ },
+ "vong_sua_toi_da": {
+  "gia_tri": 1,
+  "muc": "C",
+  "bo": "Q3",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:56",
+  "ghi": "bản 2: 1 vòng sửa (đổi từ 2) rồi ghi no.jsonl; tham số, bo=Q3 giữ từ T1"
+ },
+ "a1_dung_yen_s": {
+  "gia_tri": 0.8,
+  "muc": "C",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:84",
+  "ghi": "K.dung_yen; lỗi S7 BENCH02C 1,17 s"
+ },
+ "a2_chan_truot_stud": {
+  "gia_tri": 0.15,
+  "muc": "B",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:85; 08/12 đo Studio: đi khớp sải 0.946 ≈ tại chỗ 0.926 — chưa phân biệt được đi đúng/sai trên R6 cứng + clip đi đều có co_loi luot; hạ B, chờ đo lại khi có clip đi sạch"
+ },
+ "a2_chan_lo_lung_stud": {
+  "gia_tri": 0.1,
+  "muc": "C",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:85"
+ },
+ "a3_buoc_goc_do": {
+  "gia_tri": 90,
+  "muc": "C",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:86",
+  "ghi": "MX §2"
+ },
+ "a4_goi_nguoc_do": {
+  "gia_tri": 20,
+  "muc": "C",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:87",
+  "ghi": "MX §2"
+ },
+ "f1_sang_min": {
+  "gia_tri": 80,
+  "muc": "C",
+  "bo": "F",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:90",
+  "ghi": "bằng q6_sang_min; BENCH03:6"
+ },
+ "a5_bam_tay_stud": {
+  "gia_tri": 0.45,
+  "muc": "B",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:88",
+  "ghi": "DG BAN_GIAO §9"
+ },
+ "a6_lech_moc_s": {
+  "gia_tri": 0.3,
+  "muc": "B",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:89"
+ },
+ "f2_lung_do": {
+  "gia_tri": 110,
+  "muc": "B",
+  "bo": "F",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:91"
+ },
+ "tron_s": {
+  "gia_tri": 0.15,
+  "muc": "C",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:79",
+  "ghi": "trộn >=0,15 s giữa hai clip"
+ },
+ "tuong_duong_do": {
+  "gia_tri": 5,
+  "muc": "C",
+  "bo": "A",
+  "nguon": "logs/doc_benchmark_02/v32_di/thiet_ke_v32_di.md:123",
+  "ghi": "lệch góc <=5 độ giữa three.js và Studio, mỗi 0,1 s"
+ },
+ "k1_dung_sai": {
+  "gia_tri": 0.05,
+  "muc": "C",
+  "bo": "Q4",
+  "nguon": "logs/v32di/hoi_dong_khoi2/BAO_CAO.md"
+ },
+ "k1_giay_moi_shot": {
+  "gia_tri": 1.7,
+  "muc": "B",
+  "bo": "Q4",
+  "nguon": "logs/v32di/hoi_dong_khoi2/BAO_CAO.md"
+ },
+ "k1_shot_min": {
+  "gia_tri": 0.6,
+  "muc": "B",
+  "bo": "Q4",
+  "nguon": "logs/v32di/hoi_dong_khoi2/BAO_CAO.md"
+ },
+ "k1_shot_max": {
+  "gia_tri": 3.5,
+  "muc": "B",
+  "bo": "Q4",
+  "nguon": "logs/v32di/hoi_dong_khoi2/BAO_CAO.md"
+ },
+ "k1_shot_dau_max": {
+  "gia_tri": 1.5,
+  "muc": "B",
+  "bo": "Q4",
+  "nguon": "logs/v32di/hoi_dong_khoi2/BAO_CAO.md"
+ },
+ "k1_kho_vfx": {
+  "gia_tri": 774,
+  "duong": "logs/kho_vfx/muc_luc_giu.json",
+  "muc": "B",
+  "bo": "Q4",
+  "nguon": "T24: kho hiệu ứng V4.2, gia_tri = số mục đợi, duong = file mục lục"
+ },
+ "k1_cach_ngang_dau": {
+  "gia_tri": 1.2,
+  "muc": "B",
+  "bo": "Q4",
+  "nguon": "T24.3: che/lệch đầu khi hai đầu cách ngang dưới 1,2 đầu (kế hoạch nối 3 bộ V4.2, dòng 20)"
+ },
+ "k1_dau_stud": {
+  "gia_tri": 1.36,
+  "muc": "B",
+  "bo": "Q4",
+  "nguon": "T24.3: bề ngang đầu khối mẫu 1,36 stud (tools/khoi_mau.lua dòng 14-19)"
+ }
+}

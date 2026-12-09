@@ -1,0 +1,72 @@
+{
+ "muc": [
+  {
+   "ten": "thuộc tính Lighting + hậu kỳ so preset A của prompt (Exposure so mức đã dò)",
+   "do": {
+    "so_khoa": 21,
+    "sai": [
+     "Brightness: 3.511 ≠ 3.5",
+     "ExposureCompensation: 0.2 ≠ 0.3",
+     "ShadowSoftness: 0.062 ≠ 0.05"
+    ]
+   },
+   "nguong": "sai = []",
+   "dat": false
+  },
+  {
+   "ten": "độ cao mặt trời preset A (độ)",
+   "do": 22.0,
+   "nguong": "22–28",
+   "dat": false
+  },
+  {
+   "ten": "LightingStyle",
+   "do": "Unified",
+   "nguong": "Realistic (bản cũ: Technology = Future)",
+   "dat": false
+  },
+  {
+   "ten": "độ sáng 4 góc preset A (PIL kênh L, trung bình)",
+   "do": {
+    "tb": 200.0,
+    "tung_goc": [
+     200.0,
+     200.0,
+     200.0,
+     200.0
+    ]
+   },
+   "nguong": "95–125 (4 góc)",
+   "dat": false
+  },
+  {
+   "ten": "preset B thấp hơn A",
+   "do": 50.0,
+   "nguong": "5–15",
+   "dat": false
+  },
+  {
+   "ten": "L9: shot chỉnh sáng riêng (khác bộ mẫu chung) / số shot",
+   "do": {
+    "rieng": 0,
+    "shot": 1,
+    "ty_le": 0.0
+   },
+   "nguong": "<= 20%",
+   "dat": true
+  },
+  {
+   "ten": "B4.902 nháy sáng ở chỗ cắt trên video nháp (đỉnh 1–2 khung, 0–255)",
+   "do": {
+    "max": 0,
+    "tren_20": {}
+   },
+   "nguong": "<= 20 (ngưỡng tạm)",
+   "dat": true
+  }
+ ],
+ "nguon_do": {
+  "b4/do/do_anh_sang_A.json": "có",
+  "b4/dieu_chinh.json": "có"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "loai": "dang_tuoi",
+ "phien_ban": 2,
+ "muc": [
+  {
+   "id": "dang_tuoi:chuan",
+   "nguon": {
+    "file": "quy_trinh_v42/kit/r6/dang_tuoi.json",
+    "tap": "kit_r6"
+   },
+   "ten": "Người lớn",
+   "tuoi_mat_goi_y": "trung-nien",
+   "he_so": {
+    "h": 1.0,
+    "t": 1.0,
+    "w": 1.0,
+    "d": 1.0,
+    "db": 1.0,
+    "a": 1.0,
+    "l": 1.0,
+    "k": 1.0
+   },
+   "khoi": [
+    "dau",
+    "than",
+    "chan_T",
+    "chan_P",
+    "tay_T",
+    "tay_P"
+   ],
+   "sz": [
+    [
+     1.523,
+     1.456,
+     1.523
+    ],
+    [
+     2.0,
+     2.0,
+     1.0
+    ],
+    [
+     0.98,
+     2.0,
+     0.98
+    ],
+    [
+     0.98,
+     2.0,
+     0.98
+    ],
+    [
+     0.98,
+     2.0,
+     0.98
+    ],
+    [
+     0.98,
+     2.0,
+     0.98
+    ]
+   ],
+   "cao_stud": 5.456,
+   "lech_cao": 0.024,
+   "nhan": [
+    "dang_tuoi",
+    "chuan"
+   ],
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "dang_tuoi:hoc_sinh",
+   "nguon": {
+    "file": "quy_trinh_v42/kit/r6/dang_tuoi.json",
+    "tap": "kit_r6"
+   },
+   "ten": "Học sinh",
+   "tuoi_mat_goi_y": "nguoi-tre",
+   "he_so": {
+    "h": 0.95,
+    "t": 0.88,
+    "w": 0.9,
+    "d": 0.88,
+    "db": 0.88,
+    "a": 0.9,
+    "l": 0.92,
+    "k": 0.88
+   },
+   "khoi": [
+    "dau",
+    "than",
+    "chan_T",
+    "chan_P",
+    "tay_T",
+    "tay_P"
+   ],
+   "sz": [
+    [
+     1.447,
+     1.383,
+     1.447
+    ],
+    [
+     1.8,
+     1.76,
+     0.88
+    ],
+    [
+     0.862,
+     1.84,
+     0.862
+    ],
+    [
+     0.862,
+     1.84,
+     0.862
+    ],
+    [
+     0.862,
+     1.8,
+     0.862
+    ],
+    [
+     0.862,
+     1.8,
+     0.862
+    ]
+   ],
+   "cao_stud": 4.983,
+   "lech_cao": 0.017,
+   "nhan": [
+    "dang_tuoi",
+    "hoc_sinh"
+   ],
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "dang_tuoi:nguoi_gia",
+   "nguon": {
+    "file": "quy_trinh_v42/kit/r6/dang_tuoi.json",
+    "tap": "kit_r6"
+   },
+   "ten": "Người già",
+   "tuoi_mat_goi_y": "cao-tuoi",
+   "he_so": {
+    "h": 0.95,
+    "t": 0.9,
+    "w": 1.02,
+    "d": 1.0,
+    "db": 1.1,
+    "a": 0.95,
+    "l": 0.85,
+    "k": 0.88
+   },
+   "khoi": [
+    "dau",
+    "than",
+    "chan_T",
+    "chan_P",
+    "tay_T",
+    "tay_P"
+   ],
+   "sz": [
+    [
+     1.447,
+     1.383,
+     1.447
+    ],
+    [
+     2.04,
+     1.8,
+     1.1
+    ],
+    [
+     0.862,
+     1.7,
+     0.862
+    ],
+    [
+     0.862,
+     1.7,
+     0.862
+    ],
+    [
+     0.862,
+     1.9,
+     0.862
+    ],
+    [
+     0.862,
+     1.9,
+     0.862
+    ]
+   ],
+   "cao_stud": 4.883,
+   "lech_cao": 0.017,
+   "nhan": [
+    "dang_tuoi",
+    "nguoi_gia"
+   ],
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "dang_tuoi:tre_em",
+   "nguon": {
+    "file": "quy_trinh_v42/kit/r6/dang_tuoi.json",
+    "tap": "kit_r6"
+   },
+   "ten": "Trẻ em",
+   "tuoi_mat_goi_y": "tre-em",
+   "he_so": {
+    "h": 1.0,
+    "t": 0.65,
+    "w": 0.85,
+    "d": 0.85,
+    "db": 0.9,
+    "a": 0.62,
+    "l": 0.6,
+    "k": 0.85
+   },
+   "khoi": [
+    "dau",
+    "than",
+    "chan_T",
+    "chan_P",
+    "tay_T",
+    "tay_P"
+   ],
+   "sz": [
+    [
+     1.523,
+     1.456,
+     1.523
+    ],
+    [
+     1.7,
+     1.3,
+     0.9
+    ],
+    [
+     0.833,
+     1.2,
+     0.833
+    ],
+    [
+     0.833,
+     1.2,
+     0.833
+    ],
+    [
+     0.833,
+     1.24,
+     0.833
+    ],
+    [
+     0.833,
+     1.24,
+     0.833
+    ]
+   ],
+   "cao_stud": 3.956,
+   "lech_cao": 0.024,
+   "nhan": [
+    "dang_tuoi",
+    "tre_em"
+   ],
+   "trang_thai": "chua_duyet"
+  }
+ ],
+ "so_muc": 4
+}

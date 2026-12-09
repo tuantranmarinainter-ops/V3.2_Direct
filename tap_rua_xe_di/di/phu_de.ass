@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Segoe UI Black,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,8,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.48,Sub,,0,0,0,,{\pos(540,1640)}Tôi đang rửa con {\c&H2F3BFF&}siêu xe{\c&HFFFFFF&} trước nhà
+Dialogue: 0,0:00:01.48,0:00:04.73,Sub,,0,0,0,,{\pos(540,1640)}thì một thằng đeo dây chuyền vàng to bằng sợi xích chó đi ngang qua.
+Dialogue: 0,0:00:05.10,0:00:06.27,Sub,,0,0,0,,{\pos(540,1640)}Nó nhìn tôi, nhếch mép
+Dialogue: 0,0:00:06.27,0:00:09.75,Sub,,0,0,0,,{\pos(540,1640)}ê, ông chủ mày có biết ông ấy thuê một {\c&H2F3BFF&}thằng ngố{\c&HFFFFFF&} không?
+Dialogue: 0,0:00:10.10,0:00:11.87,Sub,,0,0,0,,{\pos(540,1640)}Bạn gái nó cười khúc khích.
+Dialogue: 0,0:00:12.14,0:00:12.65,Sub,,0,0,0,,{\pos(540,1640)}Tôi bảo
+Dialogue: 0,0:00:12.65,0:00:14.11,Sub,,0,0,0,,{\pos(540,1640)}ừ, không biết.
+Dialogue: 0,0:00:14.36,0:00:15.65,Sub,,0,0,0,,{\pos(540,1640)}Nhưng nếu anh cần rửa xe
+Dialogue: 0,0:00:15.65,0:00:17.13,Sub,,0,0,0,,{\pos(540,1640)}em rửa {\c&H2F3BFF&}nhanh lắm{\c&HFFFFFF&}.
+Dialogue: 0,0:00:17.56,0:00:18.57,Sub,,0,0,0,,{\pos(540,1640)}Nó cười sặc sụa
+Dialogue: 0,0:00:18.57,0:00:19.97,Sub,,0,0,0,,{\pos(540,1640)}ê, {\c&H2F3BFF&}xe tao{\c&HFFFFFF&} á?
+Dialogue: 0,0:00:20.32,0:00:20.94,Sub,,0,0,0,,{\pos(540,1640)}Mày rửa cả đời
+Dialogue: 0,0:00:20.94,0:00:23.19,Sub,,0,0,0,,{\pos(540,1640)}cũng không mua nổi {\c&H2F3BFF&}cái bánh xe{\c&HFFFFFF&} của tao.
+Dialogue: 0,0:00:23.56,0:00:24.15,Sub,,0,0,0,,{\pos(540,1640)}Tôi hỏi
+Dialogue: 0,0:00:24.15,0:00:25.85,Sub,,0,0,0,,{\pos(540,1640)}thế xe anh đâu?
+Dialogue: 0,0:00:26.32,0:00:27.46,Sub,,0,0,0,,{\pos(540,1640)}Nó chỉ ra {\c&H2F3BFF&}đầu ngõ{\c&HFFFFFF&}.
+Dialogue: 0,0:00:27.46,0:00:27.68,Sub,,0,0,0,,{\pos(540,1640)}Ngõ?
+Dialogue: 0,0:00:27.68,0:00:30.00,Sub,,0,0,0,,{\pos(540,1640)}Một chiếc {\c&H2F3BFF&}xe máy{\c&HFFFFFF&} dán đầy chữ Lamborghini.

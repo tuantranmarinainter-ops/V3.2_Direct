@@ -1,0 +1,22 @@
+# MẪU kịch bản VFX (khâu 2.4, khuôn chung). Chép về <tập>/am_vfx/nguon_vfx.txt rồi viết lại cho tập.
+# Chạy: python -I -X utf8 -B tools/phim/am_vfx.py --tap <tập>, rồi python -I -X utf8 -B tools/phim/tra_kho_vfx.py --tap <tập> (máy tự chọn mã kho VFX)
+# Luật: md 06 mục 4 (VX-049…058). Rà mọi câu có va chạm đất/nước, vật vỡ, khói, bụi, sợi đứt: có VFX hoặc dòng X lý do.
+# Dòng (cột cách nhau |):
+#   N|nhóm|mô tả nhóm            (nhóm: N nước, K kéo lê/bụi, B hạt/bọt/khói, Q sinh vật lớn; được thêm nhóm, ví dụ G gió)
+#   M|mã mẫu|tên|cách dựng       (hạt Roblox 3D: ParticleEmitter Rate/Emit, Lifetime, Size, Transparency)
+#   V|id|nhóm|câu|từ chữ|tới chữ|loại (tên hạt, danh từ chính đứng ĐẦU để tra kho khớp)|mẫu|nguồn phát (xương/đạo cụ/điểm)|hướng|cỡ stud|(R,G,B)|số lượng|sinh (ai/vật gây ra)|phản ứng: "<số frame lệch> <ai làm gì>" hoặc "0 <lý do không ai phản ứng>"|khoá chữ=việc|ghi
+#   X|câu|lý do cố ý không VFX   (mỗi câu không có V phải có X)
+# id track không trùng; mỗi V phải có tiếng ở nguon_sfx.txt. "KHÔNG CÓ TRONG KHO" của tra_kho_vfx là nợ, không chặn.
+# --- VÍ DỤ (tập thử chung thu_chung_01, 8 câu). Xoá hết phần dưới, viết cho tập của bạn. ---
+N|K|Bụi sát đất
+N|G|Gió và dây
+M|M4|Bụi chân|ParticleEmitter hạt tròn nhỏ, Rate 0, Emit ở khoá; Lifetime 0,6 giây, Size lớn dần, Transparency tăng tới 1
+M|M5|Bụi gió|ParticleEmitter Rate 12, hạt nhỏ trôi ngang theo hướng gió, Lifetime 1,2 giây
+V|K3|K|3|ôm cây sào|het|Bụi theo đầu sào kéo đất|M4|đầu cây sào tre|sát đất, theo hướng kéo|0,5 stud|(196,178,150)|Emit 3 mỗi bước|Tôi kéo sào|0 Ông đi mua bánh mì, không ai ở đó|ôm cây sào=Emit 3|
+V|G4|G|4|Gió thổi|một cái|Gió cuốn bụi ngang sân chợ|M5|mặt đất sân chợ|từ trái sang phải|0,5 stud|(196,178,150)|Rate 12|Gió|0 Tôi còn đang giữ dây, chưa phản ứng|Gió thổi=Rate 12|
+X|1|Cảnh giới thiệu, chỉ cần thấy rõ chùm bóng trên sào.
+X|2|Ông cười và lắc đầu, hạt sẽ che mặt ông.
+X|5|Cô bán rau nói với bé, cần thấy mặt, không có va chạm.
+X|6|Ông đứng lặng, cảnh phải trơ và yên để thấy cây sào trống.
+X|7|Ông ngồi xuống cạnh cháu, chỉ cần thấy hai ông cháu.
+X|8|Trao sợi dây là khoảnh khắc nhẹ, hạt sẽ che bàn tay.

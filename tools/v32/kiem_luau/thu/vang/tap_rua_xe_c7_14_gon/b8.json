@@ -1,0 +1,177 @@
+{
+ "sinh_boi": "../tools/v32/kiem/kiem_b8.py",
+ "muc": [
+  {
+   "ten": "cổng kiểm sớm: K1 K2 K3 K4 xanh",
+   "do": [],
+   "nguong": "[]",
+   "dat": true
+  },
+  {
+   "ten": "bằng chứng Play mới hơn lần chốt K4 (chạy lại Play sau khi sửa)",
+   "do": [],
+   "nguong": "[]",
+   "dat": true
+  },
+  {
+   "ten": "Play thật (b8/console.txt): SHOT in đủ, đúng thứ tự",
+   "do": "17/17",
+   "nguong": "đủ 17/17, đúng thứ tự",
+   "dat": true
+  },
+  {
+   "ten": "Play thật: CUE đạo cụ in console = cue trong dope sheet",
+   "do": "19/19",
+   "nguong": "đủ",
+   "dat": true
+  },
+  {
+   "ten": "Play thật: DONE và 0 dòng lỗi",
+   "do": "True; 0",
+   "nguong": "có; 0",
+   "dat": true
+  },
+  {
+   "ten": "Play phủ 0→27.646 s (mẫu client, b8/do/do_chay.json)",
+   "do": "553 mẫu; 0.018..27.617; khoảng lớn nhất 0.084",
+   "nguong": ">= 276 mẫu, khoảng <= 0,1 s, phủ 0,1..27.546",
+   "dat": true
+  },
+  {
+   "ten": "chuyển shot trong Play: 17 mốc, lệch lớn nhất (s), thứ tự",
+   "do": "0.058; thứ tự đúng=True",
+   "nguong": "<= 0,1 s và đúng thứ tự",
+   "dat": true
+  },
+  {
+   "ten": "L6 tất định: tua xuôi = tua ngược, Play lần hai khớp, 20 mốc",
+   "do": {
+    "so_moc": 20,
+    "giong": true,
+    "max_lech": 0.0,
+    "lan2": true
+   },
+   "nguong": ">= 20 mốc, giống, lệch 0",
+   "dat": true
+  },
+  {
+   "ten": "B8.901 mảng chồng cả phim (NẶNG)",
+   "do": {
+    "cap": 0,
+    "trung": 0,
+    "so_part": 2871,
+    "luc": 1796754481
+   },
+   "nguong": "0 cặp, 0 trùng",
+   "dat": true
+  },
+  {
+   "ten": "B8.901 xuyên vật cả phim: bộ phận diễn viên sâu > 0,25 stud (NẶNG)",
+   "do": {
+    "cap": 0,
+    "so_moc": 111,
+    "sau_nguong": 0.25
+   },
+   "nguong": "0 cặp",
+   "dat": true
+  },
+  {
+   "ten": "không rơi/chìm sàn: bộ phận diễn viên và hạt VFX tâm Y < -0,05",
+   "do": {
+    "bo_phan": 0,
+    "vfx_min": null
+   },
+   "nguong": "0; vfx >= -0,05",
+   "dat": true
+  },
+  {
+   "ten": "thông thủy trên đỉnh đầu mọi vai (stud)",
+   "do": "không có vật phía trên",
+   "nguong": ">= 0,6",
+   "dat": true
+  },
+  {
+   "ten": "lộ sớm vật bất ngờ (part hiện trước mốc)",
+   "do": {
+    "DUI_nguyen_som": 0,
+    "THE_900_som": 0
+   },
+   "nguong": "mọi vật 0",
+   "dat": true
+  },
+  {
+   "ten": "VFX: mọi track của dope_sheet_vfx có hạt hiện lúc Play",
+   "do": {
+    "can": 1,
+    "co": 1,
+    "thieu": []
+   },
+   "nguong": "thiếu []",
+   "dat": true
+  },
+  {
+   "ten": "B8.902 khung chụp từ Play bằng máy quay thật, mới hơn dữ liệu dope/layout/*Data.luau",
+   "do": {
+    "khung": 5,
+    "moi_hon_du_lieu": 5
+   },
+   "nguong": ">= 5 khung mới hơn",
+   "dat": true
+  },
+  {
+   "ten": "không có shot nghiêng: góc nghiêng máy lớn nhất (độ)",
+   "do": 0,
+   "nguong": "<= 1°",
+   "dat": true
+  },
+  {
+   "ten": "bảng Rô: tổng thời lượng (bản THỬ ~30 s)",
+   "do": 27.646,
+   "nguong": "27–33",
+   "dat": true
+  },
+  {
+   "ten": "bảng Rô: shot/phút",
+   "do": 36.9,
+   "nguong": "27,6–47,1",
+   "dat": true
+  },
+  {
+   "ten": "bảng Rô: shot trung bình (s)",
+   "do": 1.63,
+   "nguong": "1,27–2,18",
+   "dat": true
+  },
+  {
+   "ten": "bảng Rô: luật nói xong trước giây 5 (câu 1 hết, s)",
+   "do": 3.687,
+   "nguong": "<= 5",
+   "dat": true
+  },
+  {
+   "ten": "script.txt, shots.json, captions.txt: có trên đĩa (b8/) và khớp StringValue ServerStorage",
+   "do": {
+    "dia": {
+     "script.txt": 696,
+     "shots.json": 4384,
+     "captions.txt": 1209
+    },
+    "serverstorage": {
+     "script.txt": 696,
+     "shots.json": 4384,
+     "captions.txt": 1209
+    }
+   },
+   "nguong": "3 tệp, cỡ khớp",
+   "dat": true
+  }
+ ],
+ "nguon_do": {
+  "logs/cong.json": "có",
+  "b6/dope_sheet.json": "có",
+  "b8/do/do_chay.json": "có",
+  "b7/tat_dinh.json": "có",
+  "b8/do/do_play.json": "có",
+  "b6/dope_sheet_vfx.json": "có"
+ }
+}

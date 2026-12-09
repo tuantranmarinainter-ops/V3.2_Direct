@@ -1,0 +1,26 @@
+# MẪU đường mặt theo câu (khâu 1.3 Đường cảm xúc, dải 1 sau hồ sơ 1.2; dải 2 chỉ sửa ngược ở 2.2; khuôn chung). Chép về <tập>/nguon/cam_xuc.txt rồi viết lại cho tập.
+# Chạy soát: python -I -X utf8 -B tools/phim/cam_xuc.py --tap <tập>   (thoát 1 = còn LỖI). Cần nguon/ho_so.json trước.
+# Luật: md 04 mục 4 (VD-060…077). Mỗi vai × mỗi câu vai có mặt (ô xuat_hien của Hồ sơ) một dòng.
+# @MÃ_VAI mở khối của một vai (mã như Hồ sơ). Dòng: câu|chuỗi mặt|vì sao
+#   chuỗi mặt: mã·mức→mã·mức ở "chữ"→…  · mã 2 chữ số trong bộ 105 mã (tools/mat_dong/tfe_chung/ten_mat.json)
+#   mức 1 nhẹ, 2 rõ, 3 hết cỡ · chặng đầu không có "ở"; mỗi chặng sau neo vào chữ NGUYÊN VĂN có trong lời câu đó
+#   cấm 20 25 28 29 64 69 74; 88 chỉ dùng ở cận; khóc dùng 06, 78, 79 (07 là kinh hãi)
+#   vì sao = chữ hoặc việc trong câu làm mặt đổi, không viết cảm xúc chung chung
+# Vai chính cần đủ buồn, sợ, vui, giận trong cả tập (VD-075). Lời đã khoá: không sửa lời cho khớp mặt.
+# --- VÍ DỤ (tập thử chung thu_chung_01, 8 câu, 3 vai). Xoá hết phần dưới, viết cho tập của bạn. ---
+@TOI
+2|05·2→06·1 ở "lắc đầu"|Xin ông mà bị lắc đầu, tủi một chút.
+3|00·1→09·2 ở "lén"|Lén lấy sào, hồi hộp sợ ông về.
+4|00·1→09·2 ở "sợi dây"→40·3 ở "vút lên trời"|Dây tuột, bóng bay hết, sững người.
+5|40·2→08·2 ở "lắc đầu"|Bị cô nói thẳng, quê đỏ mặt.
+6|08·2→06·2 ở "đứng lặng"|Thấy ông lặng thinh, hối hận, sắp khóc.
+7|06·2→26·1 ở "chỉ lên trời"→42·1 ở "cả chợ"|Nghe ông nói, bắt đầu hiểu.
+8|26·1→04·2 ở "lần này"→42·2 ở "đặt sợi dây"|Được ông tin giao dây, mừng rồi cười hiền.
+@ONG
+1|00·1→42·1 ở "bán bóng bay"→02·1 ở "cao hơn"|Ông bán bóng, hiền hậu.
+2|42·2→33·2 ở "lắc đầu"|Cười với cháu rồi lắc đầu, chưa dám giao sào.
+6|00·1→40·3 ở "thấy cây sào"→06·2 ở "đứng lặng"|Về thấy sào trống, sững rồi lặng.
+7|06·1→02·2 ở "chỉ lên trời"→42·2 ở "cả chợ"|Chuyển từ buồn sang dỗ cháu bằng nụ cười.
+8|42·2|Ông buộc bóng mới, cười hiền.
+@CO_RAU
+5|22·1→33·2 ở "nhìn tôi"→31·2 ở "Cả ngày"|Nhìn bóng bay đi, nhìn bé, nói thẳng nhưng không giận.

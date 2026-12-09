@@ -1,0 +1,64 @@
+{
+ "dat": true,
+ "loi": [
+  {
+   "ma": "K1-11",
+   "muc": "BAO",
+   "shot": "",
+   "mo_ta": "câu 1 nói 3.68 s cần ít nhất 3 shot (mỗi 1.7 s), đang có 1",
+   "cau": 1
+  },
+  {
+   "ma": "K1-11",
+   "muc": "BAO",
+   "shot": "",
+   "mo_ta": "câu 3 nói 3.89 s cần ít nhất 3 shot (mỗi 1.7 s), đang có 1",
+   "cau": 3
+  },
+  {
+   "ma": "K1-11",
+   "muc": "BAO",
+   "shot": "",
+   "mo_ta": "câu 5 nói 3.48 s cần ít nhất 3 shot (mỗi 1.7 s), đang có 1",
+   "cau": 5
+  },
+  {
+   "ma": "K1-11",
+   "muc": "BAO",
+   "shot": "",
+   "mo_ta": "câu 7 nói 3.48 s cần ít nhất 3 shot (mỗi 1.7 s), đang có 1",
+   "cau": 7
+  },
+  {
+   "ma": "K1-11",
+   "muc": "BAO",
+   "shot": "",
+   "mo_ta": "câu 8 nói 2.71 s cần ít nhất 2 shot (mỗi 1.7 s), đang có 1",
+   "cau": 8
+  },
+  {
+   "ma": "K1-12",
+   "muc": "BAO",
+   "shot": "S01",
+   "mo_ta": "shot S01 dài 4.120 s, ngoài khoảng 0.6-3.5 s"
+  },
+  {
+   "ma": "K1-12",
+   "muc": "BAO",
+   "shot": "S07",
+   "mo_ta": "shot S07 dài 3.900 s, ngoài khoảng 0.6-3.5 s"
+  },
+  {
+   "ma": "K1-12",
+   "muc": "BAO",
+   "shot": "S12",
+   "mo_ta": "shot S12 dài 3.600 s, ngoài khoảng 0.6-3.5 s"
+  },
+  {
+   "ma": "K1-13",
+   "muc": "BAO",
+   "shot": "S01",
+   "mo_ta": "shot đầu S01 dài 4.120 s, quá 1.5 s (cần móc mở sớm)"
+  }
+ ]
+}

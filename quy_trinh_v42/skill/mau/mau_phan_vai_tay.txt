@@ -1,0 +1,18 @@
+# MẪU tay, thân, đầu theo câu (khâu 3.1, khuôn chung). Chép về <tập>/nguon/phan_vai_tay.txt rồi viết lại cho tập. phan_vai.py đọc cùng phan_vai.txt.
+# Dòng: câu VAI|tay trái; tay phải; thân; đầu|"neo" tay trái; tay phải; thân; đầu|…   (nhịp đầu không neo; mỗi nhịp sau neo vào chữ NGUYÊN VĂN trong lời)
+#   "giữ:" ở đầu một ô = không đổi so với nhịp trước. Ghi số đo khi có (cúi 12°, dướn 0,1 stud). Tay cầm phải khớp sổ đạo cụ (dao_cu.json, ô so) — md 04 mục 9.
+# Luật: md 04 mục 8 (cách diễn) và 10 (mức dày tối thiểu: máy đếm, chặn bản mỏng). Mỗi dòng V của phan_vai.txt nên có một dòng ở đây.
+# --- VÍ DỤ (tập thử chung thu_chung_01). Xoá phần dưới, viết cho tập của bạn. ---
+1 ONG|buông cạnh đùi; nắm cán sào dựng thẳng; đứng thẳng, hơi ưỡn ngực; ngẩng nhìn chùm bóng|"cao hơn" chống lên hông; siết cán sào; thả lỏng vai; quay ra phía cổng chợ
+2 ONG|thả lỏng cạnh sườn; nắm cán sào chắc tay; ưỡn ngực nhẹ; cúi 10° về cháu|"lắc đầu" giữ: thả lỏng cạnh sườn; siết cán sào hơn; nghiêng người 4°; lắc đầu chậm hai lần
+2 TOI|chắp trước ngực; chắp trước ngực; dướn lên 0,1 stud; ngước 20° về ông|"lắc đầu" gãi sau đầu; hạ xuống vạt áo; co vai 6°; cúi 12° về cây sào
+3 TOI|buông thõng bên hông; đưa ra trước, nắm lấy cây sào; nhón người, nghiêng 8°; liếc quanh rồi nhìn về lều|"ôm cây sào" ôm ghì cây sào vào ngực; ôm ghì cây sào, tay kia đỡ; nghiêng ra sau 6°; ngẩng nhìn ngọn sào
+4 TOI|nắm cây sào; nắm cây sào; chúi nhẹ 4°; ngẩng nhìn chùm bóng|"vút lên trời" giơ cao theo sợi dây; buông thõng, bàn tay còn mở; ngả sau 10°; ngửa nhìn lên trời
+5 TOI|thả dọc thân; chạm gấu áo; đứng im, vai hơi co; ngước nhìn về phía cô|"Cả ngày" nắm gấu áo; nắm gấu áo; co vai 8°; cúi 20° về mặt đất
+5 CO_RAU|buông cạnh người; cầm bó rau muống; đứng thẳng sau sạp; ngẩng nhìn lên trời|"nhìn tôi" chống lên sạp; đưa bó rau lên một chút; nghiêng 5° về phía bé; quay xuống nhìn bé
+6 ONG|rũ nhẹ theo bước; đung đưa theo bước; bước chậm, lưng hơi còng; nhìn về cây sào|"ông đứng lặng" duỗi dọc thân; duỗi dọc thân, lòng bàn tay ra sau; đứng yên, vai sụp 5°; ngẩng nhìn ngọn sào trống
+6 TOI|buông trước người; nắm gấu áo; đứng nép sau ông; cúi 24° về mặt đất|"đứng lặng" giữ: thả trước người; siết gấu áo; co vai 6°; ngước nhanh về ông rồi cúi xuống
+7 ONG|thõng nhẹ bên hông ngoài; chống nhẹ lên chân đã gập; hạ thấp người ngang tầm bé; nhìn về bé|"chỉ lên trời" đặt lên vai bé; giơ thẳng lên trời; nghiêng 8° về bé; ngẩng nhìn lên trời
+7 TOI|buông trước người, bàn tay khép; thả dọc theo thân người; đứng cúi người nhẹ về trước; cúi 16° nhìn xuống mặt đất|"chỉ lên trời" buông xuôi, bàn tay duỗi thẳng ra; thả xuôi bên hông, lòng bàn tay mở; thẳng người dần lên; ngước 20° lên trời theo tay ông
+8 ONG|rũ xuống cạnh người; nắm sợi dây thắt vào trái bóng; cúi nhẹ 10°; nhìn vào trái bóng đỏ|"đặt sợi dây" nâng bàn tay bé; đưa sợi dây về phía bé; cúi 14° về bé; nhìn bàn tay bé
+8 TOI|buông cạnh người; mở bàn tay chờ; đứng thẳng, nhón nhẹ; nhìn sợi dây|"đặt sợi dây" giữ: buông cạnh người; nắm chặt sợi dây; dướn lên 0,1 stud; ngước nhìn ông

@@ -1,0 +1,6 @@
+# V3.2_Direct: gói pip cần (Python 3.10+). Cài: python -m pip install -r requirements.txt
+numpy
+scipy
+Pillow
+# Tuỳ chọn, chỉ cho khâu kịch bản nhánh B (nhập video + sub): opencv-python, faster-whisper
+# Tuỳ chọn (devtool tự lồng tiếng, KHÔNG bắt buộc): vieneu, soundfile (chạy trong venv riêng, đặt VIENEU_PY)

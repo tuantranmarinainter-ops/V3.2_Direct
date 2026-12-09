@@ -1,0 +1,3130 @@
+{
+ "loai": "dao_cu",
+ "phien_ban": 2,
+ "muc": [
+  {
+   "id": "the:anh_ba_me",
+   "ten": "Ảnh ba mẹ trên tường",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 3
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     1.7,
+     1.4,
+     0.1
+    ],
+    "do_cung": "cung",
+    "mot_ban": 2
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:bang_gia",
+   "ten": "Bảng giá",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 4
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     1.9,
+     1.2,
+     0.1
+    ],
+    "do_cung": "cung",
+    "mot_ban": 4
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:bang_ron",
+   "ten": "Băng rôn chợ",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     18.4,
+     3.6,
+     0.1
+    ],
+    "do_cung": "mem",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:bat_com",
+   "ten": "Bát cơm",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.7,
+     0.3,
+     0.7
+    ],
+    "do_cung": "cung",
+    "mot_ban": 2
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:but",
+   "ten": "Cây bút",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.9,
+     0.07,
+     0.07
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:cua_tiem",
+   "ten": "Cửa tiệm ban đêm",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     5,
+     9.4,
+     0.3
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:dao_vot",
+   "ten": "Dao vót tre",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.1,
+     0.9,
+     0.1
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:den_dau",
+   "ten": "Đèn dầu",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 10
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.6,
+     1.4,
+     0.6
+    ],
+    "do_cung": "cung",
+    "mot_ban": 2
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:den_ngu",
+   "ten": "Đèn ngủ",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 4
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     1.2,
+     2.2,
+     1.2
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:dong_ho",
+   "ten": "Đồng hồ treo tường",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 2
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.16,
+     1.7,
+     1.7
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:giay_cu",
+   "ten": "Đôi giày cũ rách của Bé",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.6,
+     0.4,
+     0.7
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:giay_moi",
+   "ten": "Đôi giày mới",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 3
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.7,
+     0.5,
+     0.8
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:goi",
+   "ten": "Gối",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 5
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     2,
+     0.5,
+     1
+    ],
+    "do_cung": "cung",
+    "mot_ban": 4
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:hop_giay",
+   "ten": "Hộp giày mới",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 2
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     1.46,
+     0.8,
+     1.01
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:ken_tre",
+   "ten": "Cái kèn tre",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 5
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     1.2,
+     0.16,
+     0.16
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:lich",
+   "ten": "Tờ lịch có vòng đỏ",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     1.6,
+     1.7,
+     0.08
+    ],
+    "do_cung": "mem",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:may_quet",
+   "ten": "Máy quẹt",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 11
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.5,
+     1.05,
+     0.24
+    ],
+    "do_cung": "cung",
+    "mot_ban": 3
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:men_giuong",
+   "ten": "Mền trên giường",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 5
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     4,
+     0.1,
+     5
+    ],
+    "do_cung": "mem",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:nuoc_mat",
+   "ten": "Giọt nước mắt",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 2
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.16,
+     0.22,
+     0.16
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:so_do",
+   "ten": "Cuốn sổ đỏ",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 7
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     1.5,
+     0.12,
+     1
+    ],
+    "do_cung": "mem",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:the_nguc",
+   "ten": "Thẻ ngực giờ ngủ",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 22
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     1.3,
+     0.8,
+     0.1
+    ],
+    "do_cung": "cung",
+    "mot_ban": 20
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:trang_lat",
+   "ten": "Tờ sổ đang lật",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 2
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.7,
+     0.02,
+     0.92
+    ],
+    "do_cung": "mem",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:trang_xe",
+   "ten": "Tờ giấy nợ bị xé",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.8,
+     0.02,
+     0.62
+    ],
+    "do_cung": "mem",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:tui_gao",
+   "ten": "Túi gạo",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 5
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.85,
+     1.2,
+     0.6
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:vet_gao",
+   "ten": "Vệt gạo đổ",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.1,
+     0.5,
+     0.6
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "the:vo_tre",
+   "ten": "Vỏ tre vót ra",
+   "nguon": {
+    "file": "tools/the_dao_cu/tap/gio_ngu_the.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": {
+    "co": [
+     0.35,
+     0.04,
+     0.08
+    ],
+    "do_cung": "cung",
+    "mot_ban": true
+   },
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false,
+    "the_dao_cu": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Bap",
+   "ten": "Bap",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 4626
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 2
+   },
+   "lenh": [
+    {
+     "lenh": "Len",
+     "n": 1,
+     "mau_tham_so": "mặt nước → tay"
+    },
+    {
+     "lenh": "Gan",
+     "n": 1,
+     "mau_tham_so": "sau balo"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "\"tè\"",
+    "phố làng xa, chim (sáng)",
+    "chân sáo"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:BenGo",
+   "ten": "BenGo",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 7324
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Bien",
+     "n": 1,
+     "mau_tham_so": "6→0 cột"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "nước đổ",
+    "gỗ gãy"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Bot",
+   "ten": "Bot",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 6554
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Lan",
+     "n": 1,
+     "mau_tham_so": "r 1→5"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "sôi trầm"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:But",
+   "ten": "But",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d3.json",
+    "dong": 667
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:CaNhay",
+   "ten": "CaNhay",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 288
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 2
+   },
+   "lenh": [
+    {
+     "lenh": "Vot",
+     "n": 2,
+     "mau_tham_so": "qua đầu"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "nhạc vui vào"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:CaNho",
+   "ten": "CaNho",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 2394
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Vao",
+     "n": 1,
+     "mau_tham_so": "xô"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "bõm",
+    "tách cân"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Ca_CanhXe",
+   "ten": "Ca_CanhXe",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 2190
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Roi",
+     "n": 1,
+     "mau_tham_so": "y 14→4"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Ca_NhaSan",
+   "ten": "Ca_NhaSan",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 535
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Troi",
+     "n": 1,
+     "mau_tham_so": "y −8→0"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:CanNho",
+   "ten": "CanNho",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 944
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Dat",
+     "n": 1,
+     "mau_tham_so": "cạnh em bé"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "cười nhỏ"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:CanRoi",
+   "ten": "CanRoi",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3613
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Roi",
+     "n": 1,
+     "mau_tham_so": "y 5→3"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:CanTre",
+   "ten": "CanTre",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 11340
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Treo",
+     "n": 1,
+     "mau_tham_so": ""
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "móc sắt"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:DUI",
+   "ten": "DUI",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b6/dope_sheet.json",
+    "dong": 93
+   },
+   "so_lan_dung": {
+    "rua_xe": 3
+   },
+   "lenh": [
+    {
+     "lenh": "DoiTrangThai",
+     "n": 3,
+     "mau_tham_so": "cắn 1"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "cắn gà",
+    "rụp cắn gà"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Dao_Ong",
+   "ten": "Dao_Ong",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 1588
+   },
+   "so_lan_dung": {
+    "gio_ngu": 7
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 6,
+     "mau_tham_so": [
+      true
+     ]
+    },
+    {
+     "lenh": "Vot",
+     "n": 1,
+     "mau_tham_so": [
+      "KenTre_Ong",
+      2.35,
+      0.3
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": {
+    "da_do": false,
+    "goi_y_tu_tay": [
+     "vót kèn",
+     "ôm kèn"
+    ]
+   },
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Day",
+   "ten": "Day",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 9219
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 2
+   },
+   "lenh": [
+    {
+     "lenh": "DatSo",
+     "n": 1,
+     "mau_tham_so": "3→1 thớ"
+    },
+    {
+     "lenh": "Dut",
+     "n": 1,
+     "mau_tham_so": "1→0"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "phựt",
+    "rồi im bặt"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:DayVua",
+   "ten": "DayVua",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 9310
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 2
+   },
+   "lenh": [
+    {
+     "lenh": "Bay",
+     "n": 1,
+     "mau_tham_so": "chòi → cá"
+    },
+    {
+     "lenh": "Moc",
+     "n": 1,
+     "mau_tham_so": "trúng"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Dep",
+   "ten": "Dep",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 4437
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Len",
+     "n": 1,
+     "mau_tham_so": "mặt nước → tay"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "\"tè\" của thẻ"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Giay",
+   "ten": "Giay",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 4814
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Dan",
+     "n": 1,
+     "mau_tham_so": "bảng tin"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "giấy đập"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:GiayMoi_BeOm",
+   "ten": "GiayMoi_BeOm",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d3.json",
+    "dong": 1396
+   },
+   "so_lan_dung": {
+    "gio_ngu": 2
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:HopGiay_Dong",
+   "ten": "HopGiay_Dong",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d3.json",
+    "dong": 782
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:HopGiay_Roi",
+   "ten": "HopGiay_Roi",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d3.json",
+    "dong": 836
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:HuGiun",
+   "ten": "HuGiun",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 4163
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 2
+   },
+   "lenh": [
+    {
+     "lenh": "Day",
+     "n": 1,
+     "mau_tham_so": "ra trước bố"
+    },
+    {
+     "lenh": "Vo",
+     "n": 1,
+     "mau_tham_so": ""
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "hũ đặt cộp",
+    "hũ vỡ",
+    "gió"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:KenTre_Be",
+   "ten": "KenTre_Be",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 2278
+   },
+   "so_lan_dung": {
+    "gio_ngu": 5
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 5,
+     "mau_tham_so": [
+      false
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": {
+    "da_do": false,
+    "goi_y_tu_tay": [
+     "nhận kèn"
+    ]
+   },
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:KenTre_Ong",
+   "ten": "KenTre_Ong",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 1588
+   },
+   "so_lan_dung": {
+    "gio_ngu": 11
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 9,
+     "mau_tham_so": [
+      true
+     ]
+    },
+    {
+     "lenh": "DatCo",
+     "n": 2,
+     "mau_tham_so": []
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": {
+    "da_do": false,
+    "goi_y_tu_tay": [
+     "vót kèn",
+     "nhận kèn",
+     "ôm kèn"
+    ]
+   },
+   "vfx_kem": false,
+   "am_kem": [
+    "cuoi_gia"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:KenTre_Roi",
+   "ten": "KenTre_Roi",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d4.json",
+    "dong": 728
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:LopXe",
+   "ten": "LopXe",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 4537
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Len",
+     "n": 1,
+     "mau_tham_so": "mặt nước → tay"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "\"tè\""
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Luoc",
+   "ten": "Luoc",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 7595
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Gay",
+     "n": 1,
+     "mau_tham_so": ""
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "rắc"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Mau_NuocMat",
+   "ten": "Mau_NuocMat",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d5.json",
+    "dong": 3
+   },
+   "so_lan_dung": {
+    "gio_ngu": 1
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:MayQuet_BaTu",
+   "ten": "MayQuet_BaTu",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 2019
+   },
+   "so_lan_dung": {
+    "gio_ngu": 3
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 2,
+     "mau_tham_so": [
+      true
+     ]
+    },
+    {
+     "lenh": "DatSo",
+     "n": 1,
+     "mau_tham_so": [
+      "+00:00"
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "chuong_cua",
+    "tit"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:MayQuet_Be",
+   "ten": "MayQuet_Be",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 2278
+   },
+   "so_lan_dung": {
+    "gio_ngu": 6
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 4,
+     "mau_tham_so": [
+      false
+     ]
+    },
+    {
+     "lenh": "DatSo",
+     "n": 2,
+     "mau_tham_so": [
+      "+04:00"
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:MayQuet_BeBC2",
+   "ten": "MayQuet_BeBC2",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 2019
+   },
+   "so_lan_dung": {
+    "gio_ngu": 3
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 2,
+     "mau_tham_so": [
+      false
+     ]
+    },
+    {
+     "lenh": "DatSo",
+     "n": 1,
+     "mau_tham_so": [
+      "+00:00"
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "chuong_cua",
+    "tit"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:MayQuet_Ong",
+   "ten": "MayQuet_Ong",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 2278
+   },
+   "so_lan_dung": {
+    "gio_ngu": 14
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 6,
+     "mau_tham_so": [
+      true
+     ]
+    },
+    {
+     "lenh": "DatSo",
+     "n": 4,
+     "mau_tham_so": [
+      "+04:00"
+     ]
+    },
+    {
+     "lenh": "TatMay",
+     "n": 4,
+     "mau_tham_so": [
+      false
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": {
+    "da_do": false,
+    "goi_y_tu_tay": [
+     "nhận kèn"
+    ]
+   },
+   "vfx_kem": false,
+   "am_kem": [
+    "cuoi_gia",
+    "bip"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:MayQuet_Roi",
+   "ten": "MayQuet_Roi",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d4.json",
+    "dong": 800
+   },
+   "so_lan_dung": {
+    "gio_ngu": 9
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Moi",
+   "ten": "Moi",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 6524
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Cham",
+     "n": 1,
+     "mau_tham_so": "nước"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "tõm"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:NhumGao_Ong",
+   "ten": "NhumGao_Ong",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 3899
+   },
+   "so_lan_dung": {
+    "gio_ngu": 5
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 2,
+     "mau_tham_so": [
+      true
+     ]
+    },
+    {
+     "lenh": "Do",
+     "n": 2,
+     "mau_tham_so": [
+      true,
+      0
+     ]
+    },
+    {
+     "lenh": "Rung",
+     "n": 1,
+     "mau_tham_so": [
+      0.05,
+      2.6
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:NuocBan",
+   "ten": "NuocBan",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 3059
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 2
+   },
+   "lenh": [
+    {
+     "lenh": "Ban",
+     "n": 2,
+     "mau_tham_so": "vũng"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "nước tạt",
+    "trượt",
+    "tạch"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Ong_Cau10_11_NgoiHien",
+   "ten": "Ong_Cau10_11_NgoiHien",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 3
+   },
+   "so_lan_dung": {
+    "gio_ngu": 30
+   },
+   "lenh": [
+    {
+     "lenh": "LatThe",
+     "n": 19,
+     "mau_tham_so": [
+      false,
+      0
+     ]
+    },
+    {
+     "lenh": "DatSo",
+     "n": 10,
+     "mau_tham_so": [
+      "00:00"
+     ]
+    },
+    {
+     "lenh": "Chop",
+     "n": 1,
+     "mau_tham_so": [
+      "xanh",
+      0.4
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": {
+    "da_do": false,
+    "goi_y_tu_tay": [
+     "vót kèn",
+     "nhận kèn",
+     "ôm kèn"
+    ]
+   },
+   "vfx_kem": false,
+   "am_kem": [
+    "de",
+    "tit_tit_khe",
+    "cuoi_gia"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": true
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Ong_Cau20_21_PhoCho",
+   "ten": "Ong_Cau20_21_PhoCho",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 4296
+   },
+   "so_lan_dung": {
+    "gio_ngu": 6
+   },
+   "lenh": [
+    {
+     "lenh": "LatThe",
+     "n": 4,
+     "mau_tham_so": [
+      true,
+      0
+     ]
+    },
+    {
+     "lenh": "Truot",
+     "n": 2,
+     "mau_tham_so": [
+      "+(1,5;0;0)",
+      2.88
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "gao_xao_xac",
+    "cho_on",
+    "ngay_DV10"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:PT_OKhoa",
+   "ten": "PT_OKhoa",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 6258
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Bat",
+     "n": 1,
+     "mau_tham_so": "mở"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "xich nhảy số"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Phao",
+   "ten": "Phao",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 5560
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Yen",
+     "n": 1,
+     "mau_tham_so": "chậu"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:SoiBun",
+   "ten": "SoiBun",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 1694
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 3
+   },
+   "lenh": [
+    {
+     "lenh": "Cang",
+     "n": 1,
+     "mau_tham_so": "tay bà → miệng cá"
+    },
+    {
+     "lenh": "Rung",
+     "n": 1,
+     "mau_tham_so": "biên 0,1"
+    },
+    {
+     "lenh": "Dut",
+     "n": 1,
+     "mau_tham_so": ""
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "phố làng xa, chim (trưa, quán bún kê sát mương nối hồ)",
+    "sợi bún rung \"tưng\"",
+    "tưng–phựt"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:SoiChi",
+   "ten": "SoiChi",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 5489
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Dut",
+     "n": 1,
+     "mau_tham_so": "kéo căng"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Song",
+   "ten": "Song",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 10168
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Trum",
+     "n": 1,
+     "mau_tham_so": "mép mỏm"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "gió đồi (17:05)",
+    "sóng đập"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:TEM_YEM",
+   "ten": "TEM_YEM",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b6/dope_sheet.json",
+    "dong": 4729
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "DoiTrangThai",
+     "n": 1,
+     "mau_tham_so": "còn LAMBO"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "tem rụng phạch + trống kết"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:TrangLat",
+   "ten": "TrangLat",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d4.json",
+    "dong": 103
+   },
+   "so_lan_dung": {
+    "gio_ngu": 2
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:TrangXe",
+   "ten": "TrangXe",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_d5.json",
+    "dong": 295
+   },
+   "so_lan_dung": {
+    "gio_ngu": 2
+   },
+   "lenh": [],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:TuiGao_BC3",
+   "ten": "TuiGao_BC3",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 3899
+   },
+   "so_lan_dung": {
+    "gio_ngu": 2
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 2,
+     "mau_tham_so": [
+      true
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:TuiGao_Ong",
+   "ten": "TuiGao_Ong",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 4296
+   },
+   "so_lan_dung": {
+    "gio_ngu": 6
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 4,
+     "mau_tham_so": [
+      false
+     ]
+    },
+    {
+     "lenh": "Do",
+     "n": 2,
+     "mau_tham_so": [
+      true,
+      60
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "gao_xao_xac",
+    "cho_on",
+    "ngay_DV10"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:VachSon",
+   "ten": "VachSon",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 8764
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "KhoangCach",
+     "n": 1,
+     "mau_tham_so": "8→0,5"
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:VaiBoc",
+   "ten": "VaiBoc",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 10024
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Roi",
+     "n": 1,
+     "mau_tham_so": ""
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "vải bay"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:VetGao_BC1",
+   "ten": "VetGao_BC1",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 4296
+   },
+   "so_lan_dung": {
+    "gio_ngu": 3
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 2,
+     "mau_tham_so": [
+      false
+     ]
+    },
+    {
+     "lenh": "HienDan",
+     "n": 1,
+     "mau_tham_so": [
+      2.9
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "cho_on",
+    "ngay_DV10",
+    "gao_xao_xac"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:VoTre_BC4",
+   "ten": "VoTre_BC4",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 1588
+   },
+   "so_lan_dung": {
+    "gio_ngu": 6
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 6,
+     "mau_tham_so": [
+      true
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "cuoi_gia"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:VongNghi_BC4",
+   "ten": "VongNghi_BC4",
+   "nguon": {
+    "file": "v3_1_test/dope_sheet_30s_tiep.json",
+    "dong": 1257
+   },
+   "so_lan_dung": {
+    "gio_ngu": 3
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 2,
+     "mau_tham_so": [
+      false
+     ]
+    },
+    {
+     "lenh": "VongNghi",
+     "n": 1,
+     "mau_tham_so": [
+      1.4
+     ]
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:XE_MAY",
+   "ten": "XE_MAY",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b6/dope_sheet.json",
+    "dong": 3
+   },
+   "so_lan_dung": {
+    "rua_xe": 2
+   },
+   "lenh": [
+    {
+     "lenh": "Hien",
+     "n": 2,
+     "mau_tham_so": false
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "pô nguội tách tách"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vat:Xo",
+   "ten": "Xo",
+   "nguon": {
+    "file": "bao_test_v32/b6/dope_sheet.json",
+    "dong": 7798
+   },
+   "so_lan_dung": {
+    "vua_cau_ca": 1
+   },
+   "lenh": [
+    {
+     "lenh": "Do",
+     "n": 1,
+     "mau_tham_so": ""
+    }
+   ],
+   "kich_thuoc": null,
+   "diem_cam": null,
+   "vfx_kem": false,
+   "am_kem": [
+    "khóc thét"
+   ],
+   "nhan": {
+    "vfx": false,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_01_bot_lau",
+   "ten": "VFX_01_bot_lau",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 10 · 8 · 6"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "hạt 0,12–0,4 stud; vệt 1,6 × 0,5"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "miếng bọt ở tay phải Tôi",
+    "huong": "dạt hai bên đường miết, trôi xuống sườn",
+    "mau": [
+     245,
+     248,
+     255
+    ],
+    "luong": "Emit 10 · 8 · 6",
+    "sinh": "Tôi miết dọc mép capo",
+    "sinh_vai": "Tôi",
+    "phan_ung": [
+     {
+      "vai": "Nó",
+      "kieu": "khong",
+      "t": 0.72,
+      "khung": 0,
+      "lam": "đang đứng ngoài ngõ, chưa thấy"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_01_bui_chan",
+   "ten": "VFX_01_bui_chan",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 4 mỗi bước"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "0,3–0,7 stud"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "gót = đáy Left/Right Leg của Nó, xen kẽ",
+    "huong": "sát đất, ngược hướng đi (về Tây)",
+    "mau": [
+     214,
+     196,
+     160
+    ],
+    "luong": "Emit 4 mỗi bước",
+    "sinh": "dép Nó quẹt đất ngõ",
+    "sinh_vai": "Nó",
+    "phan_ung": [
+     {
+      "vai": "Bạn gái",
+      "kieu": "khong",
+      "t": 1.55,
+      "khung": 0,
+      "lam": "quen rồi, bước sau"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_01_giot_bot",
+   "ten": "VFX_01_giot_bot",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 3"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "giọt 0,1; gợn 0,1 → 0,5"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "đáy miếng bọt → nền cạnh chân Tôi",
+    "huong": "rơi thẳng",
+    "mau": [
+     190,
+     225,
+     255
+    ],
+    "luong": "Emit 3",
+    "sinh": "Tôi bóp bọt",
+    "sinh_vai": "Tôi",
+    "phan_ung": [
+     {
+      "vai": "Nó",
+      "kieu": "khong",
+      "t": 1.75,
+      "khung": 0,
+      "lam": "còn ở xa"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_02_giot_bot",
+   "ten": "VFX_02_giot_bot",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 2"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "giọt 0,1; gợn 0,1 → 0,5"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "đáy miếng bọt → nền trước chân Tôi",
+    "huong": "rơi thẳng",
+    "mau": [
+     190,
+     225,
+     255
+    ],
+    "luong": "Emit 2",
+    "sinh": "Tôi bóp bọt",
+    "sinh_vai": "Tôi",
+    "phan_ung": [
+     {
+      "vai": "Nó",
+      "kieu": "khong",
+      "t": 9.7,
+      "khung": 0,
+      "lam": "liếc tìm đồng minh, không để ý nước"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_03_bot_giay",
+   "ten": "VFX_03_bot_giay",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 3"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "mảnh 0,15–0,3 stud"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "mũi giày Tôi",
+    "huong": "ra trước, vòng cung thấp, rơi trong 1,2 stud",
+    "mau": [
+     245,
+     248,
+     255
+    ],
+    "luong": "Emit 3",
+    "sinh": "Tôi rũ giày",
+    "sinh_vai": "Tôi",
+    "phan_ung": [
+     {
+      "vai": "Bạn gái",
+      "kieu": "khong",
+      "t": 10.9,
+      "khung": 0,
+      "lam": "đang cười, càng chỉ"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_04_giot_giay",
+   "ten": "VFX_04_giot_giay",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 1 · 1"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "giọt 0,14; vành 0,35"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "đáy miếng bọt → mũi giày Tôi",
+    "huong": "rơi thẳng, bắn lên 0,15",
+    "mau": [
+     190,
+     225,
+     255
+    ],
+    "luong": "Emit 1 · 1",
+    "sinh": "Tôi bóp bọt",
+    "sinh_vai": "Tôi",
+    "phan_ung": [
+     {
+      "vai": "Nó",
+      "kieu": "khong",
+      "t": 13.9,
+      "khung": 0,
+      "lam": "đang gật mỉa mai"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_05_cung_nuoc",
+   "ten": "VFX_05_cung_nuoc",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 4 mỗi nửa vòng"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "vòng 0,44; giọt 0,06–0,12"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "miếng bọt đang quay ở tay phải Tôi",
+    "huong": "vòng tròn đứng, giọt văng theo tiếp tuyến ra trước ≤ 2 stud",
+    "mau": [
+     190,
+     225,
+     255
+    ],
+    "luong": "Emit 4 mỗi nửa vòng",
+    "sinh": "Tôi quệt vòng bọt",
+    "sinh_vai": "Tôi",
+    "phan_ung": [
+     {
+      "vai": "Bạn gái",
+      "kieu": "bat_ngo",
+      "t": 16.45,
+      "khung": 5,
+      "lam": "giơ tay trái che trán"
+     },
+     {
+      "vai": "Nó",
+      "kieu": "khong",
+      "t": 16.28,
+      "khung": 0,
+      "lam": "đang quệt mỡ vào áo"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_06_vun_ga",
+   "ten": "VFX_06_vun_ga",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 10 · 6"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "0,06–0,16 stud"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "miệng Nó (Head) đang ngửa",
+    "huong": "vọt lên 70° rồi rơi xuống mép sân trước chân Nó, không quá 1,8 stud",
+    "mau": [
+     190,
+     120,
+     50
+    ],
+    "luong": "Emit 10 · 6",
+    "sinh": "Nó cười phun",
+    "sinh_vai": "Nó",
+    "phan_ung": [
+     {
+      "vai": "Tôi",
+      "kieu": "bat_ngo",
+      "t": 18.287,
+      "khung": 5,
+      "lam": "ép bọt lên ngực che áo"
+     },
+     {
+      "vai": "Bạn gái",
+      "kieu": "khong",
+      "t": 18.12,
+      "khung": 0,
+      "lam": "đang vỗ tay hùa"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_07_dau_dep",
+   "ten": "VFX_07_dau_dep",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 5 mỗi lần chạm gót"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "dấu 0,5 × 1,1; bụi 0,4"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "đáy Left/Right Leg của Nó",
+    "huong": "toả sát sân",
+    "mau": [
+     214,
+     196,
+     160
+    ],
+    "luong": "Emit 5 mỗi lần chạm gót",
+    "sinh": "Nó bước qua vạch sân",
+    "sinh_vai": "Nó",
+    "phan_ung": [
+     {
+      "vai": "Tôi",
+      "kieu": "bat_ngo",
+      "t": 22.147,
+      "khung": 5,
+      "lam": "đưa bọt ra chỉ dấu dép"
+     },
+     {
+      "vai": "Bạn gái",
+      "kieu": "khong",
+      "t": 21.98,
+      "khung": 0,
+      "lam": "lo nhìn vạch dưới chân mình"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_09_giot_mo",
+   "ten": "VFX_09_giot_mo",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "Emit 1"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "giọt 0,12; vệt 0,3"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "đầu đùi gà ở tay phải Nó → nền sân",
+    "huong": "rơi thẳng",
+    "mau": [
+     200,
+     140,
+     40
+    ],
+    "luong": "Emit 1",
+    "sinh": "Nó duỗi tay chỉ",
+    "sinh_vai": "Nó",
+    "phan_ung": [
+     {
+      "vai": "Tôi",
+      "kieu": "khong",
+      "t": 27.04,
+      "khung": 0,
+      "lam": "đang nhìn ra ngõ"
+     },
+     {
+      "vai": "Bạn gái",
+      "kieu": "khong",
+      "t": 27.04,
+      "khung": 0,
+      "lam": "đỡ trán"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_10_tem_phat",
+   "ten": "VFX_10_tem_phat",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "1 tem, góc = hàm của giờ phim"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "nửa tem 0,9 × 0,45 stud"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "mép phải tem yếm xe máy (-34;-13,5)",
+    "huong": "bật ra trước yếm 35° rồi ép lại",
+    "mau": [
+     205,
+     205,
+     210
+    ],
+    "luong": "1 tem, góc = hàm của giờ phim",
+    "sinh": "gió đầu ngõ",
+    "sinh_vai": "vật",
+    "phan_ung": [
+     {
+      "vai": "Tôi",
+      "kieu": "khong",
+      "t": 28.86,
+      "khung": 0,
+      "lam": "ở xa 39 stud, mắt đang đọc chữ"
+     },
+     {
+      "vai": "Nó",
+      "kieu": "khong",
+      "t": 28.86,
+      "khung": 0,
+      "lam": "tự hào, không thấy gì sai"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  },
+  {
+   "id": "vfx:VFX_10_tem_rung",
+   "ten": "VFX_10_tem_rung",
+   "nguon": {
+    "file": "29.11 BAO TEST V3.2 RUA XE MOI/b1/dope_sheet_vfx.json",
+    "dong": null
+   },
+   "so_lan_dung": {
+    "rua_xe": 1
+   },
+   "lenh": [
+    {
+     "lenh": "VFX",
+     "n": 1,
+     "mau_tham_so": "1 tem, đường rơi = hàm của giờ phim"
+    }
+   ],
+   "kich_thuoc": {
+    "co": "nửa tem 0,9 × 0,45 stud"
+   },
+   "diem_cam": null,
+   "vfx_kem": true,
+   "vfx_chi_tiet": {
+    "nguon": "yếm xe máy → nền ngõ",
+    "huong": "rơi chao lá, lệch về phía sân (+z, bên phải khung S20) 0,5 stud",
+    "mau": [
+     205,
+     205,
+     210
+    ],
+    "luong": "1 tem, đường rơi = hàm của giờ phim",
+    "sinh": "keo khô bong",
+    "sinh_vai": "vật",
+    "phan_ung": [
+     {
+      "vai": "Bạn gái",
+      "kieu": "biet",
+      "t": 30.067,
+      "khung": -4,
+      "lam": "bưng trán trước khi tem rụng"
+     },
+     {
+      "vai": "Nó",
+      "kieu": "khong",
+      "t": 30.2,
+      "khung": 0,
+      "lam": "liếc Tôi đợi trầm trồ"
+     },
+     {
+      "vai": "Tôi",
+      "kieu": "khong",
+      "t": 30.2,
+      "khung": 0,
+      "lam": "đang nín cười"
+     }
+    ]
+   },
+   "am_kem": [],
+   "nhan": {
+    "vfx": true,
+    "cam_tay": false
+   },
+   "trang_thai": "chua_duyet"
+  }
+ ],
+ "so_muc": 92
+}

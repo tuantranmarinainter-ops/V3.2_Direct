@@ -1,0 +1,50 @@
+# MẪU hồ sơ vai (khuôn chung, không phải dữ liệu của tập nào). Chép về <tập>/nguon/ho_so.txt rồi sửa; chạy: python -I -X utf8 tools/phim/ho_so.py --tap <tập>
+# Dòng vai: @ mã | tên | màu áo | màu quần | màu tóc | dáng[,dáng] | cột tuỳ chọn dạng khoá=giá trị (cách nhau |)
+#   dáng: tre_em, hoc_sinh, chuan, nguoi_gia (nhóm mặt: tre-em, nguoi-tre, trung-nien, cao-tuoi; ô Tuổi phải ghi nhóm hợp dáng)
+#   da=<6 chữ hex>            màu da của vai (không ghi thì lấy theo dáng; vai TOI/Gà luôn da vàng)
+#   trang_phuc=<kiểu>         ve_sinh, giao_vien, ba_ba, ao_canh, so_mi, ao_phong (kiểu lạ: tool vẽ texture sẽ CẢNH BÁO và mặc áo trơn)
+#   mu=<kiểu>:<6 chữ hex>     mũ/khăn, ví dụ mu=vai:e8731a (hoặc JSON {"kieu":"vai","mau":"e8731a"})
+#   mo_hinh=<tên>             mô hình riêng nếu có (không ghi thì dùng R6 theo dáng)
+#   Cột không khai thì giữ giá trị cũ đã có trong nguon/ho_so.json khi chạy lại.
+# Dòng ô (18 ô mỗi vai, đúng thứ tự): khoá | nội dung | loại L lời / S suy từ lời / Đ tôi đặt | câu làm bằng chứng | chữ nguyên văn cách nhau ; | chú ý
+#   Loại L và S bắt buộc có câu + chữ nguyên văn có thật trong lời; loại Đ thì để trống hai cột đó.
+# Vai TOI (người kể) luôn tên "Gà", 11–12 tuổi (dáng hoc_sinh). Mỗi vai một màu áo riêng; ô Màu ghi lại đúng màu áo; Nét mặt ghi mã mặt (00, 42...) hợp lệ.
+@ TOI | Gà | 1fb5a3 | 4a5f78 | 2b2320 | hoc_sinh | da=ffe000 | trang_phuc=ao_phong | mu=vai:e8731a
+dang|hoc_sinh, ghi chiều cao theo dáng.|Đ|||
+tuoi|Con trai, 11 tuổi, lớp 5. Nhóm mặt nguoi-tre.|Đ|||
+chuc_nang|Việc của vai trong truyện, một câu.|Đ|||
+muon|Muốn gì (ghi cụ thể).|Đ|||
+so|Sợ gì.|Đ|||
+thiet|Chỗ thiệt của vai.|Đ|||
+bi_mat|Bí mật, hoặc 'Không có.'|Đ|||
+quan_he|VAI KHÁC: quan hệ.|Đ|||
+bien_doi|Từ … thành …|Đ|||
+cam_mo|Hai tay không.|Đ|||
+thoi_quen|Thói quen nhìn thấy được.|Đ|||
+dang_di|Dáng đi lúc thường và lúc căng.|Đ|||
+net_mat|Thường: 00. Vui: 42, 02. Ngại: 09.|Đ|||
+giong|Giọng kể, nhịp nói.|Đ|||
+mau|Áo xanh ngọc #1fb5a3.|Đ|||
+do_mac|Áo, quần, giày, tóc: ghi từng món.|Đ|||
+huy_hieu|Không có.|Đ|||
+xuat_hien|Có mặt từ câu … tới hết.|Đ|||
+
+@ NGUOI_LON | Người lớn | f28a1c | 4a4f55 | 2a2320 | chuan | trang_phuc=so_mi
+dang|chuan, ghi chiều cao theo dáng.|Đ|||
+tuoi|34 tuổi. Nhóm mặt trung-nien.|Đ|||
+chuc_nang|Việc của vai trong truyện, một câu.|Đ|||
+muon|Muốn gì (ghi cụ thể).|Đ|||
+so|Sợ gì.|Đ|||
+thiet|Chỗ thiệt của vai.|Đ|||
+bi_mat|Bí mật, hoặc 'Không có.'|Đ|||
+quan_he|VAI KHÁC: quan hệ.|Đ|||
+bien_doi|Từ … thành …|Đ|||
+cam_mo|Hai tay không.|Đ|||
+thoi_quen|Thói quen nhìn thấy được.|Đ|||
+dang_di|Dáng đi lúc thường và lúc căng.|Đ|||
+net_mat|Thường: 00. Vui: 42, 02. Ngại: 09.|Đ|||
+giong|Giọng kể, nhịp nói.|Đ|||
+mau|Áo cam #f28a1c.|Đ|||
+do_mac|Áo, quần, giày, tóc: ghi từng món.|Đ|||
+huy_hieu|Không có.|Đ|||
+xuat_hien|Có mặt từ câu … tới hết.|Đ|||

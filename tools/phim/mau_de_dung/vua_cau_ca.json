@@ -1,0 +1,534 @@
+{
+ "mo_ta": "Bài mẫu ĐẠT luật DD (người dùng chốt 04/12): lời \"Vua câu cá\" / thị trấn câu cá (bao_test_v32/b0/dau_vao/KICH_BAN_Vua_cau_ca.md mục 3). Nhịp: A=1, B–C=2, D=3, E=4, F=5, G=6, H=7, I=8, J=9, K=10, L=11. Đạo cụ, bối cảnh, vai ghi tay theo mục 4–5.",
+ "cau": [
+  [
+   1,
+   1,
+   0,
+   "Ở thị trấn bất ổn này, ai ai cũng là cao thủ câu cá khổng lồ."
+  ],
+  [
+   2,
+   2,
+   0,
+   "Giữa làng có một cái hồ, cá trong hồ to bằng cả căn nhà."
+  ],
+  [
+   3,
+   2,
+   0,
+   "Nên cả làng sống bằng nghề câu."
+  ],
+  [
+   4,
+   2,
+   0,
+   "Đứa trẻ nào đầy tháng cũng được tặng một cây cần."
+  ],
+  [
+   5,
+   2,
+   0,
+   "Trường học có môn câu cá."
+  ],
+  [
+   6,
+   2,
+   0,
+   "Đám cưới thì cô dâu chú rể thi câu."
+  ],
+  [
+   7,
+   2,
+   0,
+   "Nhà nào cũng treo một con cá to trước cửa."
+  ],
+  [
+   8,
+   2,
+   0,
+   "Bà bán bún câu cá vàng siêu bự bằng một sợi bún, vì bún nhà bà dai nhất làng."
+  ],
+  [
+   9,
+   2,
+   0,
+   "Ông cắt tóc vừa cạo râu cho cá trê khổng lồ vừa câu."
+  ],
+  [
+   10,
+   2,
+   0,
+   "Cụ chín mươi tuổi ngồi xe lăn, câu được con cá to hơn cả xe lăn."
+  ],
+  [
+   11,
+   2,
+   0,
+   "Thị trưởng giữ kỷ lục ba năm liền."
+  ],
+  [
+   12,
+   2,
+   0,
+   "Còn Tí Nị, bạn cùng lớp tôi, chưa trượt con nào."
+  ],
+  [
+   13,
+   3,
+   0,
+   "Còn tôi là Gà."
+  ],
+  [
+   14,
+   3,
+   0,
+   "Nhà tôi là nhà duy nhất không treo cá."
+  ],
+  [
+   15,
+   3,
+   0,
+   "Bố tôi là người duy nhất trong làng không biết câu."
+  ],
+  [
+   16,
+   3,
+   0,
+   "Bố chỉ bán mồi, ngủ gật cả ngày, và còn sợ nước."
+  ],
+  [
+   17,
+   4,
+   0,
+   "Bố cấm tôi lại gần hồ."
+  ],
+  [
+   18,
+   4,
+   0,
+   "Mùa câu nào bố cũng đóng cửa tiệm."
+  ],
+  [
+   19,
+   4,
+   0,
+   "Năm ngoái tôi lén đi thi, bố lôi tôi về giữa cả làng."
+  ],
+  [
+   20,
+   4,
+   0,
+   "Ai cũng cười."
+  ],
+  [
+   21,
+   4,
+   0,
+   "Từ đó tôi gọi bố là \"ông bán giun\"."
+  ],
+  [
+   22,
+   5,
+   0,
+   "Tôi tập câu lén."
+  ],
+  [
+   23,
+   5,
+   0,
+   "Lần một, câu được chiếc dép."
+  ],
+  [
+   24,
+   5,
+   0,
+   "Lần hai, lốp xe."
+  ],
+  [
+   25,
+   5,
+   0,
+   "Lần ba, câu được Bắp."
+  ],
+  [
+   26,
+   5,
+   0,
+   "Từ đó Bắp ngồi luôn trên balo tôi."
+  ],
+  [
+   27,
+   5,
+   0,
+   "Tí Nị dán lên bảng tin: \"Cá to nhất của Gà: một chiếc dép.\""
+  ],
+  [
+   28,
+   5,
+   0,
+   "Trên bảng xếp hạng, tên tôi đứng chót: không ký."
+  ],
+  [
+   29,
+   5,
+   0,
+   "Nhà tôi có một cái kho, bố khóa kín."
+  ],
+  [
+   30,
+   5,
+   0,
+   "Đêm nào bố cũng đứng nhìn ra hồ, lẩm bẩm: \"Cá to không sợ người kéo mạnh."
+  ],
+  [
+   31,
+   5,
+   0,
+   "Nó sợ người biết chờ.\""
+  ],
+  [
+   32,
+   5,
+   0,
+   "Còn cả làng thì hay kể về Vua Câu Cá, người biến mất từ hai mươi năm trước."
+  ],
+  [
+   33,
+   6,
+   0,
+   "Rồi tới ngày hội câu."
+  ],
+  [
+   34,
+   6,
+   0,
+   "Tôi lén lấy chìa khóa, mở kho."
+  ],
+  [
+   35,
+   6,
+   0,
+   "Bên trong có một hũ mồi lạ, thơm đến chóng mặt."
+  ],
+  [
+   36,
+   6,
+   0,
+   "Tôi mang ra hồ."
+  ],
+  [
+   37,
+   6,
+   0,
+   "Vừa thả xuống, mặt hồ sủi bọt."
+  ],
+  [
+   38,
+   6,
+   0,
+   "Một con cá to hơn cả bến thuyền nổi lên."
+  ],
+  [
+   39,
+   6,
+   0,
+   "Cả làng hét: \"Cá Mặt Quỷ Bóng Đêm!\""
+  ],
+  [
+   40,
+   6,
+   0,
+   "Nó nuốt trọn bến thuyền."
+  ],
+  [
+   41,
+   7,
+   0,
+   "Sợi bún của bà đứt."
+  ],
+  [
+   42,
+   7,
+   0,
+   "Lược của ông cắt tóc gãy."
+  ],
+  [
+   43,
+   7,
+   0,
+   "Thị trưởng bị kéo tuột xuống nước."
+  ],
+  [
+   44,
+   7,
+   0,
+   "Tí Nị khóc thét."
+  ],
+  [
+   45,
+   7,
+   0,
+   "Cả làng bỏ chạy."
+  ],
+  [
+   46,
+   8,
+   0,
+   "Tôi chạy về tìm bố."
+  ],
+  [
+   47,
+   8,
+   0,
+   "Bố đóng sập cửa tiệm, chạy thẳng lên đồi."
+  ],
+  [
+   48,
+   8,
+   0,
+   "\"Bố đúng là… kẻ hèn.\""
+  ],
+  [
+   49,
+   9,
+   0,
+   "Chỉ còn tôi với cây cần tre."
+  ],
+  [
+   50,
+   9,
+   0,
+   "Cá Mặt Quỷ Bóng Đêm giật dây, kéo tôi trượt tới mép bến."
+  ],
+  [
+   51,
+   9,
+   0,
+   "Tôi nhớ câu của bố: kéo mạnh không thắng, chỉ có chờ."
+  ],
+  [
+   52,
+   9,
+   0,
+   "Một phút."
+  ],
+  [
+   53,
+   9,
+   0,
+   "Rồi mười phút."
+  ],
+  [
+   54,
+   9,
+   0,
+   "Rồi một tiếng."
+  ],
+  [
+   55,
+   9,
+   0,
+   "Dây căng như sắp đứt."
+  ],
+  [
+   56,
+   9,
+   0,
+   "Rồi phựt."
+  ],
+  [
+   57,
+   10,
+   0,
+   "Đúng lúc đó, một sợi dây bay vút từ chòi trên đồi, móc trúng Cá Mặt Quỷ Bóng Đêm."
+  ],
+  [
+   58,
+   10,
+   0,
+   "Đầu dây có một nút thắt lạ."
+  ],
+  [
+   59,
+   10,
+   0,
+   "Thị trưởng vừa bò lên bờ, run run: \"Nút này… của Vua Câu Cá.\""
+  ],
+  [
+   60,
+   10,
+   0,
+   "Năm đó ông thua Vua Câu Cá đúng một lần, ở trận chung kết."
+  ],
+  [
+   61,
+   10,
+   0,
+   "Trên đồi là bố, tay cầm cây cần giấu hai mươi năm, đứng ngay mép nước."
+  ],
+  [
+   62,
+   10,
+   0,
+   "Bố không hề sợ nước."
+  ],
+  [
+   63,
+   10,
+   0,
+   "Hóa ra Cá Mặt Quỷ Bóng Đêm chỉ nổi lên khi ngửi thấy mồi của nhà Vua."
+  ],
+  [
+   64,
+   10,
+   0,
+   "Bố khóa kho, cấm tôi ra hồ, giả vờ hèn, tất cả để Cá Mặt Quỷ Bóng Đêm không bao giờ tìm ra nhà mình."
+  ],
+  [
+   65,
+   10,
+   0,
+   "Và chính tôi đã gọi nó lên."
+  ],
+  [
+   66,
+   11,
+   0,
+   "Tôi chạy lên đồi."
+  ],
+  [
+   67,
+   11,
+   0,
+   "Bố hét: \"Đừng kéo! Chờ!\""
+  ],
+  [
+   68,
+   11,
+   0,
+   "Hai bố con cùng giữ một cây cần."
+  ],
+  [
+   69,
+   11,
+   0,
+   "Chờ tới khi Cá Mặt Quỷ Bóng Đêm đuối sức, chìm về đáy hồ."
+  ],
+  [
+   70,
+   11,
+   0,
+   "Hôm sau, nhà tôi lần đầu treo đồ trước cửa."
+  ],
+  [
+   71,
+   11,
+   0,
+   "Không phải cá, mà là hai cây cần câu."
+  ],
+  [
+   72,
+   11,
+   0,
+   "Ở thị trấn này ai cũng câu được cá khổng lồ."
+  ],
+  [
+   73,
+   11,
+   0,
+   "Còn bố tôi… câu cả đời chỉ để giữ một người."
+  ],
+  [
+   74,
+   11,
+   0,
+   "Là tôi."
+  ]
+ ],
+ "vat_luat": "cá, cần",
+ "dao_cu": [
+  {
+   "ten": "cần tre",
+   "khoi": 2
+  },
+  {
+   "ten": "sợi bún",
+   "khoi": 1
+  },
+  {
+   "ten": "lược",
+   "khoi": 1
+  },
+  {
+   "ten": "xe lăn",
+   "khoi": 4
+  },
+  {
+   "ten": "dép",
+   "khoi": 1
+  },
+  {
+   "ten": "lốp xe",
+   "khoi": 1
+  },
+  {
+   "ten": "bảng tin",
+   "khoi": 2
+  },
+  {
+   "ten": "chìa khoá",
+   "khoi": 1
+  },
+  {
+   "ten": "hũ mồi",
+   "khoi": 2
+  },
+  {
+   "ten": "dây nút thắt",
+   "khoi": 1
+  },
+  {
+   "ten": "cá treo cửa",
+   "khoi": 2
+  }
+ ],
+ "canh": [
+  "hồ và bến thuyền",
+  "tiệm mồi nhà Gà",
+  "kho",
+  "chòi trên đồi",
+  "làng (trường, tiệm bún, tiệm cắt tóc)"
+ ],
+ "vai": [
+  {
+   "ten": "Gà"
+  },
+  {
+   "ten": "Bố"
+  },
+  {
+   "ten": "Tí Nị"
+  },
+  {
+   "ten": "Thị trưởng"
+  },
+  {
+   "ten": "Bà bán bún"
+  },
+  {
+   "ten": "Ông cắt tóc"
+  },
+  {
+   "ten": "Cụ chín mươi",
+   "nen": true
+  },
+  {
+   "ten": "Bắp"
+  },
+  {
+   "ten": "Cá Mặt Quỷ Bóng Đêm"
+  }
+ ],
+ "gai": []
+}
