@@ -198,6 +198,8 @@ function M.mo(E, lich)
 			end
 			if #dong == 0 then return end
 			MH.nap(kho, dong, 1)
+			local g1 = workspace:FindFirstChild("_KhoVFX") -- p1_may đổ thư mục này ra workspace gốc: dời vào DI_<tập> (R.don vẫn xoá được vì MH.don giữ tham chiếu)
+			if g1 and g1.Parent == workspace then g1.Name = "VFX_p1" g1.Parent = DI_CF end
 			R._D.p1 = MH
 			R.so_phat += #dong
 			for _, D in ipairs(MH.ds()) do R.so_hat += #D.lop end
