@@ -1,4 +1,4 @@
-"""V3.2_Di T26.1 · tìm và chạy lune 0.11.1 (không tải lune; máy đã có).
+r"""V3.2_Di T26.1 · tìm và chạy lune 0.11.1 (không tải lune; máy đã có).
 tim() -> đường lune.exe: biến môi trường LUNE -> `lune` trên PATH -> %LOCALAPPDATA%\lune\0.11.1\lune.exe.
   Không có -> FileNotFoundError nêu đủ 3 chỗ đã tìm (không rơi về bộ đọc cũ).
 chay(script, *doi, timeout=60) -> subprocess.CompletedProcess  (text, utf-8, cwd = gốc kho)."""
