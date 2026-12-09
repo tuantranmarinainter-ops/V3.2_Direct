@@ -88,7 +88,7 @@ def kiem_cau_truc(bang, ng=None):
 NG_MAC_DINH = {"k1_dung_sai": 0.05, "k1_giay_moi_shot": 1.7, "k1_shot_min": 0.6, "k1_shot_max": 3.5, "k1_shot_dau_max": 1.5,
                "k1_cach_ngang_dau": 1.2, "k1_dau_stud": 1.36}
 _EPS = 1e-9
-BO_PHAT = frozenset({"p1", "p3"})  # bộ hiệu ứng phat_vfx.luau phát được (khớp KHO_SO_KHUC trong phat_vfx.luau)
+BO_PHAT = frozenset({"p1", "p2", "p3", "h1", "h2", "h3"})  # bộ hiệu ứng phat_vfx.luau phát được (khớp KHO_SO_KHUC trong phat_vfx.luau)
 NEO_KHONG_VAI = frozenset({"khung", "man"})  # neo của mục lục không cần vai
 _DUNG_SAI_SAU = 0.05  # stud: hai vai lệch độ sâu ≤ mức này coi là cùng độ sâu (K1-21)
 

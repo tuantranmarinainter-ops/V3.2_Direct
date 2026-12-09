@@ -386,7 +386,7 @@ def _():
 # ---------------- T24.2: luật mã K1-14..18, K1-20 ----------------
 KHO = {"may": {"dolly_in": {}, "front-medium": {}}, "can_vai": {"front-medium"},
        "khoi": {"tre_em": {}, "hoc_sinh": {}, "chuan": {}, "nguoi_gia": {}},
-       "vfx": {"p1.may_mua": {}, "h1.mat_troi": {}, "p3.khung_x": {"neo": "khung"}}, "vfx_du": {"p1.may_mua": {}, "h1.chua_duyet": {}}}
+       "vfx": {"p1.may_mua": {}, "h1.mat_troi": {}, "z9.chua_noi": {}, "p3.khung_x": {"neo": "khung"}}, "vfx_du": {"p1.may_mua": {}, "h1.chua_duyet": {}}}
 
 
 def tm():
@@ -676,11 +676,12 @@ def _():
 
 @ca("i4_vfx_bo_chua_noi_bao_k1_22")
 def _():
-    r = K.kiem_ma(_vfx_b("h1.mat_troi"), KHO, NG)
+    r = K.kiem_ma(_vfx_b("z9.chua_noi"), KHO, NG)
     assert [(l["ma"], l["muc"]) for l in r] == [("K1-22", "BAO")], r
-    assert "mã h1.mat_troi đã duyệt nhưng bộ h1 chưa nối phat_vfx" in r[0]["mo_ta"], r
-    assert K.BO_PHAT == {"p1", "p3"}
+    assert "mã z9.chua_noi đã duyệt nhưng bộ z9 chưa nối phat_vfx" in r[0]["mo_ta"], r
+    assert K.BO_PHAT == {"p1", "p2", "p3", "h1", "h2", "h3"}  # T27.1: đủ 6 bộ = 774 mã
     assert mm(_vfx_b("p1.may_mua")) == []
+    assert mm(_vfx_b("h1.mat_troi")) == []  # bộ h1 đã nối: không còn K1-22
 
 
 @ca("m3_vfx_vai_phai_co_trong_vai_dung")

@@ -223,7 +223,7 @@ def huong_dan(tap, khoi):
                "H:GetAsync((\"http://127.0.0.1:8895/chup/%s_%.2f\"):format(s.id, g)) end end; H:GetAsync(\"http://127.0.0.1:8895/xong\")",
                "Hạt VFX thật (shot.vfx; kho V4.2): nếu chưa có logs/v32di/kho_vfx_luau/ thì chạy trước python -I -X utf8 tools/v32di/tach_kho_vfx.py (tái sinh từ logs/kho_vfx/*.rbxlx); "
                "Luau Studio: local P = _G.DF_NAP(\"tools/v32di/phat_vfx.luau\"); local R = P.mo(E, P.lich(shot_tbl)); print(R.ok, R.so_phat, R.so_hat, R.loi) "
-               "(cần workspace.DI_<tập> đã dựng; chỉ p1 + p3 phát được, p2 và h1-h3 vào R.loi); mỗi Heartbeat R.chay(t, nhip); xong R.don()",
+               "(cần workspace.DI_<tập> đã dựng; đủ 6 bộ p1,p2,p3,h1,h2,h3 phát được; lỗi vào R.loi); mỗi Heartbeat R.chay(t, nhip); xong R.don()",
                "Python: python -I -X utf8 tools/v32di/luoi_di.py %s/luoi/anh %s/luoi/luoi_01.jpg  (ra luoi/ma_o.json cạnh ảnh lưới; ô giữ tỉ lệ ảnh, kể cả 9:16)" % (di, di),
                "Giao agent cham-ab với tools/v32di/brief/soat_mat.md; dán các dòng `shot | mục | mức | mã ô` vào %s/soat_mat.jsonl (bỏ dòng TỔNG)" % di,
                "Python (khi xong): chay_di.py %s k4 xong -> gộp do/*.json (mọi <shot>.json, .sang.json, .quet.json; thiếu đo shot nào thì DỪNG) + soat_mat.jsonl; "
